@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<resources>
+<!-- Sense 5.0 begin -->
+<dimen name="htc_list_item_text_top_gap">10px</dimen>
+<dimen name="htc_list_item_text_bottom_gap">14px</dimen>
+<dimen name="htc_list_item_text_center_gap">0px</dimen>
+
+<dimen name="htc_list_item_text_top_gap_popupmenu">7px</dimen>
+<dimen name="htc_list_item_text_bottom_gap_popupmenu">11px</dimen>
+<dimen name="htc_list_item_text_center_gap_popupmenu">0px</dimen>
+
+<dimen name="htc_list_item_text_top_gap_automotive">9px</dimen>
+<dimen name="htc_list_item_text_bottom_gap_automotive">20px</dimen>
+<dimen name="htc_list_item_text_center_gap_automotive">0px</dimen>
+<!-- Sense 5.0 end end-->
+
+<dimen name="htc_list_item_center_text_gap">23px</dimen>
+<dimen name="htc_list_item_single_text_top_gap">10px</dimen>
+<dimen name="htc_list_item_single_text_bottom_gap">10px</dimen>
+
+
+</resources>

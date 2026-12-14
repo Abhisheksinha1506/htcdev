@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<resources>
+	<!-- define control child attribute -->
+	<declare-styleable name="HeaderBar_Layout">
+		<attr name="panel_gravity">
+			<flag name="left_panel" value="1"/>
+			<flag name="right_panel" value="2"/>
+			<flag name="center_panel" value="3"/>
+		</attr>	
+	</declare-styleable>
+
+	<!-- define control attribute -->
+	<declare-styleable name="HeaderBar">
+		<attr name="bubble_visibility">
+			<enum name="visible" value="0"/>
+			<enum name="invisible" value="1"/>	
+		</attr>
+		
+		<attr name="progress_visibility">
+			<enum name="visible" value="0"/>
+			<enum name="invisible" value="1"/>	
+		</attr>
+
+		<attr name="bubble_count" format="integer"/>
+		<attr name="bubble_offset" format="integer"/>
+		<attr name="progress_offset" format="integer"/>
+
+		<attr name="left_divider" format="reference"/>
+		<attr name="right_divider" format="reference"/>
+	</declare-styleable>
+</resources>

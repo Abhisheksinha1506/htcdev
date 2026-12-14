@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<!-- Copyright (C) 2012 HTC Corp. All Rights Reserved. -->
+
+<!-- For HTC defined color values -->
+<resources>
+    <drawable name="common_feed_panel_dark">#ccbababa</drawable>
+    <drawable name="common_feed_panel_dark_transparent">#66bababa</drawable>
+    <drawable name="common_feed_panel_light">#ffe8e8e8</drawable>
+</resources>

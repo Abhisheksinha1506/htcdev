@@ -1,0 +1,7 @@
+PKG=CSWboincclient
+NAME=boincclient - BOINC volunteer distributed computing client 
+VERSION=7.3.2,REV=2014.04.03_r
+CATEGORY=application
+VENDOR=http://boinc.berkeley.edu/ packaged for CSW by Aska,,,
+HOTLINE=http://www.opencsw.org/
+EMAIL=aska@opencsw.org

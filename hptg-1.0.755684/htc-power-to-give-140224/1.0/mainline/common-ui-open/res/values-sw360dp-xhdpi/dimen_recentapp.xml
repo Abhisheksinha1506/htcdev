@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- RecentApp Port dimens -->
+    <dimen name="recent_item_width">244px</dimen>
+    <dimen name="recent_item_height">430px</dimen>
+    <dimen name="recent_thumbnail_width">234px</dimen>
+    <dimen name="recent_thumbnail_height">420px</dimen>
+    <dimen name="recent_gridview_vertical_spacing">0px</dimen>
+    <dimen name="recent_text_height">60px</dimen>
+    <dimen name="recent_text_margin">5px</dimen>
+    <dimen name="recent_gridview_gap">10px</dimen>
+
+    <!-- RecentApp Land dimens -->
+    <dimen name="recent_item_width_land">430px</dimen>
+    <dimen name="recent_item_height_land">244px</dimen>
+    <dimen name="recent_thumbnail_width_land">420px</dimen>
+    <dimen name="recent_thumbnail_height_land">234px</dimen>
+
+    <!-- Scale-in animation position in Port -->
+    <dimen name="thumbnail_transition_portrait_left">487px</dimen>
+    <dimen name="thumbnail_transition_portrait_top">860px</dimen>
+    <dimen name="thumbnail_transition_portrait_right">721px</dimen>
+    <dimen name="thumbnail_transition_portrait_bottom">1280px</dimen>
+
+    <!-- Scale-in animation position in Land -->
+    <dimen name="thumbnail_transition_landscape_left">860px</dimen>
+    <dimen name="thumbnail_transition_landscape_top">487px</dimen>
+    <dimen name="thumbnail_transition_landscape_right">1280px</dimen>
+    <dimen name="thumbnail_transition_landscape_bottom">721px</dimen>
+</resources>

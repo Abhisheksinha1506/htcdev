@@ -1,0 +1,286 @@
+libboinc_la-unix_util.lo: unix_util.cpp \
+ /home/aska/androidarm-tc/bin/../lib/gcc/../../include/c++/4.6/vector \
+ /home/aska/androidarm-tc/bin/../lib/gcc/../../include/c++/4.6/bits/stl_algobase.h \
+ /home/aska/androidarm-tc/bin/../lib/gcc/../../include/c++/4.6/arm-linux-androideabi/bits/c++config.h \
+ /home/aska/androidarm-tc/bin/../lib/gcc/../../include/c++/4.6/arm-linux-androideabi/bits/os_defines.h \
+ /home/aska/androidarm-tc/bin/../lib/gcc/../../include/c++/4.6/arm-linux-androideabi/bits/cpu_defines.h \
+ /home/aska/androidarm-tc/bin/../lib/gcc/../../include/c++/4.6/bits/functexcept.h \
+ /home/aska/androidarm-tc/bin/../lib/gcc/../../include/c++/4.6/bits/exception_defines.h \
+ /home/aska/androidarm-tc/bin/../lib/gcc/../../include/c++/4.6/bits/cpp_type_traits.h \
+ /home/aska/androidarm-tc/bin/../lib/gcc/../../include/c++/4.6/ext/type_traits.h \
+ /home/aska/androidarm-tc/bin/../lib/gcc/../../include/c++/4.6/ext/numeric_traits.h \
+ /home/aska/androidarm-tc/bin/../lib/gcc/../../include/c++/4.6/bits/stl_pair.h \
+ /home/aska/androidarm-tc/bin/../lib/gcc/../../include/c++/4.6/bits/move.h \
+ /home/aska/androidarm-tc/bin/../lib/gcc/../../include/c++/4.6/bits/concept_check.h \
+ /home/aska/androidarm-tc/bin/../lib/gcc/../../include/c++/4.6/bits/stl_iterator_base_types.h \
+ /home/aska/androidarm-tc/bin/../lib/gcc/../../include/c++/4.6/bits/stl_iterator_base_funcs.h \
+ /home/aska/androidarm-tc/bin/../lib/gcc/../../include/c++/4.6/bits/stl_iterator.h \
+ /home/aska/androidarm-tc/bin/../lib/gcc/../../include/c++/4.6/debug/debug.h \
+ /home/aska/androidarm-tc/bin/../lib/gcc/../../include/c++/4.6/bits/allocator.h \
+ /home/aska/androidarm-tc/bin/../lib/gcc/../../include/c++/4.6/arm-linux-androideabi/bits/c++allocator.h \
+ /home/aska/androidarm-tc/bin/../lib/gcc/../../include/c++/4.6/ext/new_allocator.h \
+ /home/aska/androidarm-tc/bin/../lib/gcc/../../include/c++/4.6/new \
+ /home/aska/androidarm-tc/bin/../lib/gcc/../../include/c++/4.6/exception \
+ /home/aska/androidarm-tc/bin/../lib/gcc/../../include/c++/4.6/bits/stl_construct.h \
+ /home/aska/androidarm-tc/bin/../lib/gcc/../../include/c++/4.6/bits/stl_uninitialized.h \
+ /home/aska/androidarm-tc/bin/../lib/gcc/../../include/c++/4.6/bits/stl_vector.h \
+ /home/aska/androidarm-tc/bin/../lib/gcc/../../include/c++/4.6/initializer_list \
+ /home/aska/androidarm-tc/bin/../lib/gcc/../../include/c++/4.6/bits/stl_bvector.h \
+ /home/aska/androidarm-tc/bin/../lib/gcc/../../include/c++/4.6/bits/range_access.h \
+ /home/aska/androidarm-tc/bin/../lib/gcc/../../include/c++/4.6/bits/vector.tcc \
+ /home/aska/androidarm-tc/bin/../lib/gcc/../../include/c++/4.6/cstring \
+ /home/aska/androidarm-tc/sysroot/usr/include/string.h \
+ /home/aska/androidarm-tc/sysroot/usr/include/sys/cdefs.h \
+ /home/aska/androidarm-tc/sysroot/usr/include/sys/cdefs_elf.h \
+ /home/aska/androidarm-tc/sysroot/usr/include/android/api-level.h \
+ /home/aska/androidarm-tc/bin/../lib/gcc/arm-linux-androideabi/4.6/include/stddef.h \
+ /home/aska/androidarm-tc/sysroot/usr/include/malloc.h \
+ /home/aska/androidarm-tc/bin/../lib/gcc/../../include/c++/4.6/cerrno \
+ /home/aska/androidarm-tc/sysroot/usr/include/errno.h \
+ /home/aska/androidarm-tc/sysroot/usr/include/linux/errno.h \
+ /home/aska/androidarm-tc/sysroot/usr/include/asm/errno.h \
+ /home/aska/androidarm-tc/sysroot/usr/include/asm-generic/errno.h \
+ /home/aska/androidarm-tc/sysroot/usr/include/asm-generic/errno-base.h \
+ /home/aska/androidarm-tc/bin/../lib/gcc/../../include/c++/4.6/cstdlib \
+ /home/aska/androidarm-tc/sysroot/usr/include/stdlib.h \
+ /home/aska/androidarm-tc/sysroot/usr/include/alloca.h \
+ /home/aska/androidarm-tc/sysroot/usr/include/strings.h \
+ /home/aska/androidarm-tc/sysroot/usr/include/sys/types.h \
+ /home/aska/androidarm-tc/bin/../lib/gcc/arm-linux-androideabi/4.6/include/stdint.h \
+ /home/aska/androidarm-tc/sysroot/usr/include/stdint.h \
+ /home/aska/androidarm-tc/sysroot/usr/include/sys/_types.h \
+ /home/aska/androidarm-tc/sysroot/usr/include/machine/_types.h \
+ /home/aska/androidarm-tc/sysroot/usr/include/linux/posix_types.h \
+ /home/aska/androidarm-tc/sysroot/usr/include/linux/stddef.h \
+ /home/aska/androidarm-tc/sysroot/usr/include/linux/compiler.h \
+ /home/aska/androidarm-tc/sysroot/usr/include/asm/posix_types.h \
+ /home/aska/androidarm-tc/sysroot/usr/include/asm/types.h \
+ /home/aska/androidarm-tc/sysroot/usr/include/linux/types.h \
+ /home/aska/androidarm-tc/sysroot/usr/include/machine/kernel.h \
+ /home/aska/androidarm-tc/sysroot/usr/include/sys/sysmacros.h \
+ /home/aska/androidarm-tc/sysroot/usr/include/memory.h \
+ /home/aska/androidarm-tc/bin/../lib/gcc/arm-linux-androideabi/4.6/include-fixed/stdio.h \
+ /home/aska/androidarm-tc/bin/../lib/gcc/arm-linux-androideabi/4.6/include/stdarg.h \
+ unix_util.h ../config.h ../version.h ../project_specific_defines.h \
+ /home/aska/androidarm-tc/sysroot/usr/include/sys/socket.h \
+ /home/aska/androidarm-tc/sysroot/usr/include/linux/socket.h \
+ /home/aska/androidarm-tc/sysroot/usr/include/asm/socket.h \
+ /home/aska/androidarm-tc/sysroot/usr/include/asm/sockios.h \
+ /home/aska/androidarm-tc/sysroot/usr/include/linux/sockios.h \
+ /home/aska/androidarm-tc/sysroot/usr/include/linux/uio.h \
+ /home/aska/androidarm-tc/sysroot/usr/include/netinet/in.h \
+ /home/aska/androidarm-tc/sysroot/usr/include/endian.h \
+ /home/aska/androidarm-tc/sysroot/usr/include/sys/endian.h \
+ /home/aska/androidarm-tc/sysroot/usr/include/machine/endian.h \
+ /home/aska/androidarm-tc/sysroot/usr/include/linux/in.h \
+ /home/aska/androidarm-tc/sysroot/usr/include/asm/byteorder.h \
+ /home/aska/androidarm-tc/sysroot/usr/include/linux/byteorder/little_endian.h \
+ /home/aska/androidarm-tc/sysroot/usr/include/linux/byteorder/swab.h \
+ /home/aska/androidarm-tc/sysroot/usr/include/linux/byteorder/generic.h \
+ /home/aska/androidarm-tc/sysroot/usr/include/linux/in6.h \
+ /home/aska/androidarm-tc/sysroot/usr/include/linux/ipv6.h \
+ /home/aska/androidarm-tc/sysroot/usr/include/netinet/in6.h \
+ /home/aska/androidarm-tc/sysroot/usr/include/arpa/inet.h \
+ /home/aska/androidarm-tc/sysroot/usr/include/net/if.h \
+ /home/aska/androidarm-tc/sysroot/usr/include/linux/if.h \
+ /home/aska/androidarm-tc/sysroot/usr/include/linux/hdlc/ioctl.h \
+ /home/aska/androidarm-tc/sysroot/usr/include/netinet/if_ether.h \
+ /home/aska/androidarm-tc/sysroot/usr/include/linux/if_ether.h \
+ /home/aska/androidarm-tc/sysroot/usr/include/linux/if_arp.h \
+ /home/aska/androidarm-tc/sysroot/usr/include/linux/netdevice.h \
+ /home/aska/androidarm-tc/sysroot/usr/include/linux/if_packet.h \
+ /home/aska/androidarm-tc/sysroot/usr/include/net/ethertypes.h \
+ /home/aska/androidarm-tc/sysroot/usr/include/netinet/ether.h \
+ /home/aska/androidarm-tc/sysroot/usr/include/net/if_ether.h
+
+/home/aska/androidarm-tc/bin/../lib/gcc/../../include/c++/4.6/vector:
+
+/home/aska/androidarm-tc/bin/../lib/gcc/../../include/c++/4.6/bits/stl_algobase.h:
+
+/home/aska/androidarm-tc/bin/../lib/gcc/../../include/c++/4.6/arm-linux-androideabi/bits/c++config.h:
+
+/home/aska/androidarm-tc/bin/../lib/gcc/../../include/c++/4.6/arm-linux-androideabi/bits/os_defines.h:
+
+/home/aska/androidarm-tc/bin/../lib/gcc/../../include/c++/4.6/arm-linux-androideabi/bits/cpu_defines.h:
+
+/home/aska/androidarm-tc/bin/../lib/gcc/../../include/c++/4.6/bits/functexcept.h:
+
+/home/aska/androidarm-tc/bin/../lib/gcc/../../include/c++/4.6/bits/exception_defines.h:
+
+/home/aska/androidarm-tc/bin/../lib/gcc/../../include/c++/4.6/bits/cpp_type_traits.h:
+
+/home/aska/androidarm-tc/bin/../lib/gcc/../../include/c++/4.6/ext/type_traits.h:
+
+/home/aska/androidarm-tc/bin/../lib/gcc/../../include/c++/4.6/ext/numeric_traits.h:
+
+/home/aska/androidarm-tc/bin/../lib/gcc/../../include/c++/4.6/bits/stl_pair.h:
+
+/home/aska/androidarm-tc/bin/../lib/gcc/../../include/c++/4.6/bits/move.h:
+
+/home/aska/androidarm-tc/bin/../lib/gcc/../../include/c++/4.6/bits/concept_check.h:
+
+/home/aska/androidarm-tc/bin/../lib/gcc/../../include/c++/4.6/bits/stl_iterator_base_types.h:
+
+/home/aska/androidarm-tc/bin/../lib/gcc/../../include/c++/4.6/bits/stl_iterator_base_funcs.h:
+
+/home/aska/androidarm-tc/bin/../lib/gcc/../../include/c++/4.6/bits/stl_iterator.h:
+
+/home/aska/androidarm-tc/bin/../lib/gcc/../../include/c++/4.6/debug/debug.h:
+
+/home/aska/androidarm-tc/bin/../lib/gcc/../../include/c++/4.6/bits/allocator.h:
+
+/home/aska/androidarm-tc/bin/../lib/gcc/../../include/c++/4.6/arm-linux-androideabi/bits/c++allocator.h:
+
+/home/aska/androidarm-tc/bin/../lib/gcc/../../include/c++/4.6/ext/new_allocator.h:
+
+/home/aska/androidarm-tc/bin/../lib/gcc/../../include/c++/4.6/new:
+
+/home/aska/androidarm-tc/bin/../lib/gcc/../../include/c++/4.6/exception:
+
+/home/aska/androidarm-tc/bin/../lib/gcc/../../include/c++/4.6/bits/stl_construct.h:
+
+/home/aska/androidarm-tc/bin/../lib/gcc/../../include/c++/4.6/bits/stl_uninitialized.h:
+
+/home/aska/androidarm-tc/bin/../lib/gcc/../../include/c++/4.6/bits/stl_vector.h:
+
+/home/aska/androidarm-tc/bin/../lib/gcc/../../include/c++/4.6/initializer_list:
+
+/home/aska/androidarm-tc/bin/../lib/gcc/../../include/c++/4.6/bits/stl_bvector.h:
+
+/home/aska/androidarm-tc/bin/../lib/gcc/../../include/c++/4.6/bits/range_access.h:
+
+/home/aska/androidarm-tc/bin/../lib/gcc/../../include/c++/4.6/bits/vector.tcc:
+
+/home/aska/androidarm-tc/bin/../lib/gcc/../../include/c++/4.6/cstring:
+
+/home/aska/androidarm-tc/sysroot/usr/include/string.h:
+
+/home/aska/androidarm-tc/sysroot/usr/include/sys/cdefs.h:
+
+/home/aska/androidarm-tc/sysroot/usr/include/sys/cdefs_elf.h:
+
+/home/aska/androidarm-tc/sysroot/usr/include/android/api-level.h:
+
+/home/aska/androidarm-tc/bin/../lib/gcc/arm-linux-androideabi/4.6/include/stddef.h:
+
+/home/aska/androidarm-tc/sysroot/usr/include/malloc.h:
+
+/home/aska/androidarm-tc/bin/../lib/gcc/../../include/c++/4.6/cerrno:
+
+/home/aska/androidarm-tc/sysroot/usr/include/errno.h:
+
+/home/aska/androidarm-tc/sysroot/usr/include/linux/errno.h:
+
+/home/aska/androidarm-tc/sysroot/usr/include/asm/errno.h:
+
+/home/aska/androidarm-tc/sysroot/usr/include/asm-generic/errno.h:
+
+/home/aska/androidarm-tc/sysroot/usr/include/asm-generic/errno-base.h:
+
+/home/aska/androidarm-tc/bin/../lib/gcc/../../include/c++/4.6/cstdlib:
+
+/home/aska/androidarm-tc/sysroot/usr/include/stdlib.h:
+
+/home/aska/androidarm-tc/sysroot/usr/include/alloca.h:
+
+/home/aska/androidarm-tc/sysroot/usr/include/strings.h:
+
+/home/aska/androidarm-tc/sysroot/usr/include/sys/types.h:
+
+/home/aska/androidarm-tc/bin/../lib/gcc/arm-linux-androideabi/4.6/include/stdint.h:
+
+/home/aska/androidarm-tc/sysroot/usr/include/stdint.h:
+
+/home/aska/androidarm-tc/sysroot/usr/include/sys/_types.h:
+
+/home/aska/androidarm-tc/sysroot/usr/include/machine/_types.h:
+
+/home/aska/androidarm-tc/sysroot/usr/include/linux/posix_types.h:
+
+/home/aska/androidarm-tc/sysroot/usr/include/linux/stddef.h:
+
+/home/aska/androidarm-tc/sysroot/usr/include/linux/compiler.h:
+
+/home/aska/androidarm-tc/sysroot/usr/include/asm/posix_types.h:
+
+/home/aska/androidarm-tc/sysroot/usr/include/asm/types.h:
+
+/home/aska/androidarm-tc/sysroot/usr/include/linux/types.h:
+
+/home/aska/androidarm-tc/sysroot/usr/include/machine/kernel.h:
+
+/home/aska/androidarm-tc/sysroot/usr/include/sys/sysmacros.h:
+
+/home/aska/androidarm-tc/sysroot/usr/include/memory.h:
+
+/home/aska/androidarm-tc/bin/../lib/gcc/arm-linux-androideabi/4.6/include-fixed/stdio.h:
+
+/home/aska/androidarm-tc/bin/../lib/gcc/arm-linux-androideabi/4.6/include/stdarg.h:
+
+unix_util.h:
+
+../config.h:
+
+../version.h:
+
+../project_specific_defines.h:
+
+/home/aska/androidarm-tc/sysroot/usr/include/sys/socket.h:
+
+/home/aska/androidarm-tc/sysroot/usr/include/linux/socket.h:
+
+/home/aska/androidarm-tc/sysroot/usr/include/asm/socket.h:
+
+/home/aska/androidarm-tc/sysroot/usr/include/asm/sockios.h:
+
+/home/aska/androidarm-tc/sysroot/usr/include/linux/sockios.h:
+
+/home/aska/androidarm-tc/sysroot/usr/include/linux/uio.h:
+
+/home/aska/androidarm-tc/sysroot/usr/include/netinet/in.h:
+
+/home/aska/androidarm-tc/sysroot/usr/include/endian.h:
+
+/home/aska/androidarm-tc/sysroot/usr/include/sys/endian.h:
+
+/home/aska/androidarm-tc/sysroot/usr/include/machine/endian.h:
+
+/home/aska/androidarm-tc/sysroot/usr/include/linux/in.h:
+
+/home/aska/androidarm-tc/sysroot/usr/include/asm/byteorder.h:
+
+/home/aska/androidarm-tc/sysroot/usr/include/linux/byteorder/little_endian.h:
+
+/home/aska/androidarm-tc/sysroot/usr/include/linux/byteorder/swab.h:
+
+/home/aska/androidarm-tc/sysroot/usr/include/linux/byteorder/generic.h:
+
+/home/aska/androidarm-tc/sysroot/usr/include/linux/in6.h:
+
+/home/aska/androidarm-tc/sysroot/usr/include/linux/ipv6.h:
+
+/home/aska/androidarm-tc/sysroot/usr/include/netinet/in6.h:
+
+/home/aska/androidarm-tc/sysroot/usr/include/arpa/inet.h:
+
+/home/aska/androidarm-tc/sysroot/usr/include/net/if.h:
+
+/home/aska/androidarm-tc/sysroot/usr/include/linux/if.h:
+
+/home/aska/androidarm-tc/sysroot/usr/include/linux/hdlc/ioctl.h:
+
+/home/aska/androidarm-tc/sysroot/usr/include/netinet/if_ether.h:
+
+/home/aska/androidarm-tc/sysroot/usr/include/linux/if_ether.h:
+
+/home/aska/androidarm-tc/sysroot/usr/include/linux/if_arp.h:
+
+/home/aska/androidarm-tc/sysroot/usr/include/linux/netdevice.h:
+
+/home/aska/androidarm-tc/sysroot/usr/include/linux/if_packet.h:
+
+/home/aska/androidarm-tc/sysroot/usr/include/net/ethertypes.h:
+
+/home/aska/androidarm-tc/sysroot/usr/include/netinet/ether.h:
+
+/home/aska/androidarm-tc/sysroot/usr/include/net/if_ether.h:

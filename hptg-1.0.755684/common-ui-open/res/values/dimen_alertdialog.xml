@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<resources>
+    <!-- Not Use -->
+    <dimen name="alert_dialog_width">1px</dimen>
+    <dimen name="alert_dialog_textSize">@dimen/list_primary_xs</dimen>
+    <dimen name="alert_dialog_itemHeight">@dimen/htc_list_item_height</dimen>
+    <dimen name="alert_dialog_buttonHeight">1px</dimen>
+    <dimen name="alert_dialog_buttonPadding">2px</dimen>
+    <dimen name="alert_dialog_parent_padding_left">@dimen/margin_xs</dimen>
+    <dimen name="alert_dialog_parent_padding_right">@dimen/margin_xs</dimen>
+    <dimen name="alert_dialog_content_margin_left">@dimen/margin_m</dimen>
+    <dimen name="alert_dialog_content_margin_right">@dimen/margin_m</dimen>
+    <dimen name="alert_dialog_content_margin_top">@dimen/margin_m</dimen>
+    <dimen name="alert_dialog_content_margin_bottom">@dimen/margin_m</dimen>
+</resources>

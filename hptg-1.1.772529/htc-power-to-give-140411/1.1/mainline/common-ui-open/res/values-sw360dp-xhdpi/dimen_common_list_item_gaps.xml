@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<resources>
+<!-- Sense 5.5 begin -->
+<!-- Generic mode top_gap and bottom_gap are fine tune manually-->
+<!-- top_gap + bottom_gap + PriamryTextViewHeight + SecondaryTextViewHeight = UIGL Default Height-->
+<dimen name="htc_list_item_text_top_gap">16px</dimen>
+<dimen name="htc_list_item_text_bottom_gap">21px</dimen>
+<dimen name="htc_list_item_text_center_gap">14px</dimen>
+
+<!-- Popupmenu mode top_gap and bottom_gap are fine tune manually-->
+<!-- top_gap + bottom_gap + PriamryTextViewHeight + SecondaryTextViewHeight = UIGL Default Height-->
+<dimen name="htc_list_item_text_top_gap_popupmenu">11px</dimen>
+<dimen name="htc_list_item_text_bottom_gap_popupmenu">16px</dimen>
+<dimen name="htc_list_item_text_center_gap_popupmenu">14px</dimen>
+
+<!-- Automotive mode top_gap and bottom_gap are fine tune manually-->
+<!-- top_gap + bottom_gap + PriamryTextViewHeight + SecondaryTextViewHeight = UIGL Default Height-->
+<dimen name="htc_list_item_text_top_gap_automotive">16px</dimen>
+<dimen name="htc_list_item_text_bottom_gap_automotive">23px</dimen>
+<dimen name="htc_list_item_text_center_gap_automotive">18px</dimen>
+<!-- Sense 5.5 end end-->
+
+<dimen name="htc_list_item_center_text_gap">23px</dimen>
+<dimen name="htc_list_item_single_text_top_gap">10px</dimen>
+<dimen name="htc_list_item_single_text_bottom_gap">10px</dimen>
+
+
+</resources>

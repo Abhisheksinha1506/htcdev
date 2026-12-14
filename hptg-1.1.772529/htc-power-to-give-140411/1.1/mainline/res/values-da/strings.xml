@@ -1,0 +1,375 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- This file is part of BOINC. http://boinc.berkeley.edu Copyright (C) 2012 University of California  BOINC is free software; you can redistribute it and/or modify it under the terms of the GNU Lesser General Public License as published by the Free Software Foundation, either version 3 of the License, or (at your option) any later version.  BOINC is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the GNU Lesser General Public License for more details.  You should have received a copy of the GNU Lesser General Public License along with BOINC.  If not, see <http://www.gnu.org/licenses/>. -->
+<resources>
+<!-- Do not translate -->
+	<!--<string name="app_name">HTC Power To Give</string>-->
+<!-- Do not translate -->
+	<!--<string name="app_name_in_launcher">Power To Give</string>-->
+
+<!-- generic. used by multiple Activities/tabs -->
+    <string name="generic_loading">Indlæser! Vent…</string><!--Loading! Please wait&#8230;-->
+
+<!-- attach project -->
+<!-- project list -->
+    <string name="attachproject_list_header">Vælg et projekt</string><!--Choose a project-->
+    <string name="attachproject_list_manual_button">Tilføj projekt via URL</string><!--Add project by URL-->
+    <string name="attachproject_list_manual_dialog_title">Indtast projektets URL</string><!--Enter project URL-->
+    <string name="attachproject_list_manual_dialog_button">Tilføj projekt</string><!--Add project-->
+    <string name="attachproject_list_manual_no_url">Indtast projektets URL</string><!--Please enter project URL-->
+    <string name="attachproject_list_acctmgr_button">Tilføj kontoadministrator</string><!--Add account manager-->
+    <string name="attachproject_list_no_internet">Ingen internetforbindelse</string><!--No Internet connection-->
+
+<!-- project login -->
+    <string name="attachproject_login_loading">Kontakter projektserver...</string><!--Contacting project server&#8230;-->
+    <string name="attachproject_login_image_description">Projektlogo.</string><!--Project logo.-->
+    <string name="attachproject_login_header_general_area">Generelt område:</string><!--General area:-->
+    <string name="attachproject_login_header_specific_area">Specifikt område:</string><!--Specific area:-->
+    <string name="attachproject_login_header_description">Beskrivelse</string><!--Description-->
+    <string name="attachproject_login_header_categories">Kategorier</string><!--Categories-->
+    <string name="attachproject_login_header_home">Startside:</string><!--Home:-->
+    <string name="attachproject_login_header_url">Websted:</string><!--Website:-->
+    <string name="attachproject_login_header_platform">Android:</string><!--Android:-->
+    <string name="attachproject_login_platform_supported">Enhedstype understøttes af dette projekt.</string><!--Device type is supported by this project-->
+    <string name="attachproject_login_platform_not_supported">Enhed understøttes ikke af dette projekt</string><!--Device is not supported by this project-->
+    <string name="attachproject_login_category_terms_of_use">Vilkår for anvendelse for</string><!--Terms of use for-->
+    <string name="attachproject_login_accept_terms_of_use">Ved oprettelse af konto med dette projekt accepterer du de ovenfor viste vilkår for anvendelse.</string><!--By creating an account with this project, you accept the terms of use as shown above.-->
+    <string name="attachproject_login_category_login">Log på med eksisterende konto</string><!--Sign in with existing account-->
+    <string name="attachproject_login_header_id_email">E-mail</string><!--Email-->
+    <string name="attachproject_login_header_id_name">Navn</string><!--Name-->
+    <string name="attachproject_login_header_id_username">Brugernavn</string><!--Username-->
+    <string name="attachproject_login_header_pwd">Adgangskode</string><!--Password-->
+<!-- ex. New to Einstein project?-->
+    <string name="attachproject_login_category_creation">Ny til</string><!--New to -->
+    <string name="attachproject_login_header_creation_enabled">Registrer en konto, så du kan deltage:</string><!--Register an account to participate:-->
+    <string name="attachproject_login_header_creation_client_disabled">Besøg projektwebstedet for at oprette en konto:</string><!--Visit project website to create an account:-->
+    <string name="attachproject_login_header_creation_disabled">Projekt tillader ikke for øjeblikket oprettelse af nye konti!</string><!--Project does currently not allow creation of new accounts!-->
+    <string name="attachproject_login_button_registration">Registrer</string><!--Register-->
+    <string name="attachproject_login_button_login">Log ind</string><!--Sign in-->
+    <string name="attachproject_login_button_forgotpw">Har du glemt din adgangskode</string><!--Forgot Password-->
+    <string name="attachproject_login_error_toast">Oprettelse af projekt mislykkedes!</string><!--Contacting project failed!-->
+    <string name="attachproject_login_attached">Vedhæftet</string><!--Attached-->
+<!-- project registration -->
+<!-- ex. Account registration for Einstein project?-->
+    <string name="attachproject_registration_header">Registrering af konto for</string><!--Account registration for -->
+    <string name="attachproject_registration_header_url">Projekt</string><!--Project-->
+    <string name="attachproject_registration_header_email">E-mail</string><!--Email-->
+    <string name="attachproject_registration_header_username">Navn</string><!--Name-->
+    <string name="attachproject_registration_header_teamname">Hold</string><!--Team-->
+    <string name="attachproject_registration_header_pwd">Adgangskode</string><!--Password-->
+<!-- Retype password -->
+    <string name="attachproject_registration_header_pwd_confirm">Genindtast</string><!--Retype-->
+<!-- Create account -->
+    <string name="attachproject_registration_button">Opret</string><!--Create-->
+<!-- account manager -->
+    <string name="attachproject_acctmgr_header">Tilføj kontoadministrator</string><!--Add account manager-->
+    <string name="attachproject_acctmgr_header_url">URL</string><!--URL-->
+    <string name="attachproject_acctmgr_header_name">Bruger</string><!--User-->
+    <string name="attachproject_acctmgr_header_pwd">Adgangskode</string><!--Password-->
+    <string name="attachproject_acctmgr_header_pwd_confirm">Genindtast</string><!--Retype-->
+    <string name="attachproject_acctmgr_button">Tilføj</string><!--Add-->
+<!-- error strings -->
+    <string name="attachproject_error_wrong_name">Bruger ikke fundet</string><!--User not found-->
+    <string name="attachproject_error_short_pwd">Adgangskode for kort</string><!--Password too short-->
+    <string name="attachproject_error_no_internet">Mislykket forbindelse</string><!--Connection failure-->
+    <string name="attachproject_error_pwd_no_match">Adgangskoder passer ikke</string><!--Passwords do not match-->
+    <string name="attachproject_error_no_url">Indtast URL</string><!--Please enter URL-->
+    <string name="attachproject_error_no_email">Indtast e-mailadresse</string><!--Please enter Email address-->
+    <string name="attachproject_error_no_pwd">Indtast en adgangskode</string><!--Please enter a password-->
+    <string name="attachproject_error_no_name">Indtast brugernavn</string><!--Please enter user name-->
+    <string name="attachproject_error_unknown">mislykkedes</string><!--failed-->
+    <string name="attachproject_error_bad_username">Brugernavn afvist</string><!--User name refused-->
+    <string name="attachproject_error_email_in_use">E-mail er allerede i brug</string><!--Email is already in use-->
+    <string name="attachproject_error_project_down">Projekt er offline</string><!--Project is offline-->
+    <string name="attachproject_error_email_bad_syntax">E-mail afvist</string><!--Email refused-->
+    <string name="attachproject_error_bad_pwd">Adgangskode afvist</string><!--Password refused-->
+    <string name="attachproject_error_creation_disabled">Oprettelse af konto er deaktiveret for dette projekt</string><!--Account creation is disabled on this project-->
+    <string name="attachproject_error_invalid_url">Ugyldig URL</string><!--Invalid URL-->
+<!-- working activity -->
+    <string name="attachproject_working_back_button">Tilbage</string><!--Back-->
+    <string name="attachproject_working_finish_button">Udfør</string><!--Finish-->
+    <string name="attachproject_working_check_desc">Lykkedes</string><!--Successful-->
+    <string name="attachproject_working_failed_desc">Mislykkedes</string><!--Failed-->
+    <string name="attachproject_working_ongoing">&#8230;</string>
+    <string name="attachproject_working_finished">.</string>
+    <string name="attachproject_working_description">:</string>
+    <string name="attachproject_working_connect">Tilslut</string><!--Connect-->
+    <string name="attachproject_working_verify">Kontrollér konto</string><!--Verify account-->
+    <string name="attachproject_working_register">Registrér konto</string><!--Register account-->
+    <string name="attachproject_working_login">Log ind</string><!--Log in-->
+    <string name="attachproject_working_acctmgr">Tilføj kontoadministrator</string><!--Add account manager-->
+    <string name="attachproject_working_acctmgr_sync">Synkroniser</string><!--Synchronize-->
+
+<!-- tab names -->
+    <string name="tab_status">Status</string><!--Status-->
+    <string name="tab_projects">Projekter</string><!--Projects-->
+    <string name="tab_tasks">Opgaver</string><!--Tasks-->
+    <string name="tab_transfers">Overførsler</string><!--Transfers-->
+    <string name="tab_preferences">Præferencer</string><!--Preferences-->
+    <string name="tab_notices">Bemærkninger</string><!--Notices-->
+    <string name="tab_desc">Navigation</string><!--Navigation-->
+
+<!-- status strings -->
+    <string name="status_running">Beregner</string><!--Computing-->
+    <string name="status_running_long">Tak fordi du deltager.</string><!--Thank you for participating.-->
+    <string name="status_paused">Afbrudt</string><!--Suspended-->
+    <string name="status_idle">Intet af gøre</string><!--Nothing to do-->
+    <string name="status_idle_long">Venter på opgaver...</string><!--Waiting for tasks&#8230;-->
+    <string name="status_computing_disabled">Afbrudt</string><!--Suspended-->
+    <string name="status_computing_disabled_long">Tryk på afspil for at genoptage netværk og beregning.</string><!--Press play to resume network and computation.-->
+    <string name="status_launching">Starter...</string><!--Starting&#8230;-->
+    <string name="status_noproject">Vælg et projekt, du vil deltage i.</string><!--Choose a project to participate in.-->
+    <string name="status_closing">Lukker...</string><!--Closing&#8230;-->
+    <string name="status_benchmarking">Benchmarker...</string><!--Benchmarking&#8230;-->
+    <string name="status_image_description">projektbillede</string><!--project image-->
+    <string name="status_task_paused">Opgaver afbrudt.</string><!--Tasks suspended.-->
+    <string name="status_task_idle">Intet af gøre.</string><!--Nothing to do.-->
+    <string name="status_task_computing_disabled">Opgaver afbrudt.</string><!--Tasks suspended.-->
+    
+<!-- preferences tab strings -->
+    <string name="prefs_loading">Læser præferencer...</string><!--Reading preferences&#8230;-->
+    <string name="prefs_submit_button">Gem</string><!--Save-->
+    <string name="prefs_dialog_title">Indtast ny værdi</string><!--Enter new value-->
+    <string name="prefs_dialog_title_selection">Vælg</string><!--Select-->
+    <string name="prefs_category_general">Generelt</string><!--General-->
+    <string name="prefs_category_network">Netværk</string><!--Network-->
+    <string name="prefs_category_power">Strøm</string><!--Power-->
+    <string name="prefs_category_cpu">CPU</string><!--CPU-->
+    <string name="prefs_category_storage">Hukommelse</string><!--Storage-->
+    <string name="prefs_category_memory">Hukommelse</string><!--Memory-->
+    <string name="prefs_category_debug">Ret fejlen.</string><!--Debug-->
+    <string name="prefs_show_advanced_header">Vis avancerede indstillinger og knapper...</string><!--Show advanced preferences and controls&#8230;-->
+    <string name="prefs_suspend_when_screen_on">Sæt beregning på pause, når skærmen er tændt</string><!--Pause computation when screen is on-->
+	<string name="prefs_stationary_device_mode_header">Tilstand for stationær enhed</string><!--Stationary device mode-->
+	<string name="prefs_stationary_device_mode_description">Tillader beregning uanset indstillinger for strøm. Aktiver kun hvis enheden ikke har et batteri.</string><!--Allows computation regardless of Power preferences. Only enable if device does not have a battery.-->
+    <string name="prefs_power_source_header">Strømkilder til beregning</string><!--Power sources for computation-->
+<!-- Not translate HTC Power To Give -->
+    <string name="prefs_power_source_description">Vælger strømkilder HTC Power To Give er tilladt til beregning.</string><!--Selects power sources HTC Power To Give is allowed to use for computation.-->
+    <string name="prefs_power_source_ac">Stikkontakt</string><!--Wall socket-->
+    <string name="prefs_power_source_usb">USB-stik</string><!--USB connection-->
+    <string name="prefs_power_source_wireless">Trådløs oplader</string><!--Wireless charger-->
+    <string name="prefs_power_source_battery">Batteri</string><!--Battery-->
+    <string name="battery_charge_min_pct_header">Min. batteriniveau</string><!--Min. battery level-->
+<!-- Not translate HTC Power To Give -->
+    <string name="battery_charge_min_pct_description">HTC Power To Give afbryder beregning, når batteriniveauet kommer under et defineret niveau.</string><!--HTC Power To Give suspends computation below defined battery charge level.-->
+    <string name="battery_temperature_max_header">Maks. batteritemperatur</string><!--Max. battery temperature-->
+<!-- Not translate HTC Power To Give -->
+    <string name="battery_temperature_max_description">HTC Power To Give afbryder beregning over defineret batteritemperatur. Det anbefales ikke at ændre denne værdi.</string><!--HTC Power To Give suspends computation above defined battery temperature. It is not recommended to change this value.-->
+    <string name="prefs_disk_max_pct_header">Maks. anvendt lagerplads</string><!--Max. used storage space-->
+<!-- Not translate HTC Power To Give -->
+    <string name="prefs_disk_max_pct_description">Hvor mange procent af din enheds lagerplads må HTC Power To Give bruge?</string><!--How many percent of your device\'s storage space is HTC Power To Give allowed to use?-->
+    <string name="prefs_disk_min_free_gb_header">Min. tilbageværende lagerplads</string><!--Min. spare storage-->
+    <string name="prefs_disk_min_free_gb_description">Hvor meget af din enheds lagerplads skal forblive ledig?</string><!--How much of your device\'s storage space shall stay free?-->
+    <string name="prefs_disk_access_interval_header">Interval for adgang</string><!--Access interval-->
+    <string name="prefs_disk_access_interval_description">Foreslår et interval imellem diskadgang</string><!--Suggests an interval between disk accesses-->
+    <string name="prefs_network_daily_xfer_limit_mb_header">Daglig overførselsgrænse</string><!--Daily transfer limit-->
+<!-- Not translate HTC Power To Give -->
+    <string name="prefs_network_daily_xfer_limit_mb_description">Begrænser den daglige trafik, der stammer fra HTC Power To Give.</string><!--Limits the daily data traffic caused by HTC Power To Give.-->
+    <string name="prefs_network_wifi_only_header">Overfør kun opgaver på Wi-Fi</string><!--Transfer tasks on WiFi only-->
+    <string name="prefs_autostart_header">Autostart</string><!--Autostart-->
+    <string name="prefs_show_notification_header">Vis meddelelse når afbrudt</string><!--Show notification when suspended-->
+    <string name="prefs_cpu_number_cpus_header">Anvendte CPU-kerner</string><!--Used CPU cores-->
+<!-- Not translate HTC Power To Give -->
+    <string name="prefs_cpu_number_cpus_description">Begrænser antallet af CPU-kerner, HTC Power To Give bruger til beregning.</string><!--Limits the number of CPU cores HTC Power To Give uses for computation.-->
+    <string name="prefs_cpu_other_load_suspension_header">Gå på pause ved CPU-forbrug over</string><!--Pause at CPU usage above-->
+<!-- Not translate HTC Power To Give -->
+    <string name="prefs_cpu_other_load_suspension_description">Fastlægger hvornår HTC Power To Give sætter beregning på pause på grund af andre programmers brug af CPU.</string><!--Determines when HTC Power To Give pauses computation due to other app\'s CPU usage.-->
+    <string name="prefs_cpu_time_max_header">CPU-grænse</string><!--CPU limit-->
+<!-- Not translate HTC Power To Give -->
+    <string name="prefs_cpu_time_max_description">Begrænser den CPU-tid, HTC Power To Give bruger til beregning.</string><!--Limits the CPU time HTC Power To Give uses for computation.-->
+    <string name="prefs_memory_max_idle_header">RAM-grænse</string><!--RAM limit-->
+    <string name="prefs_memory_max_idle_description">Begrænser mængden af RAM, opgaver må bruge.</string><!--Limits the amount of RAM tasks are allowed to occupy.-->
+<!-- Do not translate -->
+	<!--<string name="prefs_client_log_flags_header">HTC Power To Give Client log flags</string>-->
+<!-- Do not translate -->
+	<!--<string name="prefs_gui_log_level_header">GUI log level</string>-->
+<!-- Do not translate -->
+	<!--<string name="prefs_gui_log_level_description">Specifies verbosity of GUI log messages.</string>-->
+<!-- Do not translate -->
+	<!--<string name="prefs_unit_mb">MB</string>-->
+<!-- Do not translate -->
+	<!--<string name="prefs_unit_gb">GB</string>-->
+<!-- Do not translate -->
+	<!--<string name="prefs_unit_pct">%</string>-->
+<!-- Do not translate -->
+	<!--<string name="prefs_unit_celcius">&#0176;C</string>-->
+<!-- seconds -->
+    <string name="prefs_unit_seconds">s</string><!--s-->
+    <string name="prefs_romaing_option_alert">Der kan påløbe yderligere gebyrer alt efter dataabonnementet.</string><!--Additional charges may apply per data plan.-->
+<!-- preferences confirm dialog -->
+    <string name="prefs_confirm_uncheck_wifi_only_title">Advarsel om dataomkostninger</string><!--Data fee warning-->
+    <string name="prefs_confirm_uncheck_wifi_only_message">Brug af denne tjeneste over din mobile netværksforbindelse kan medføre yderligere omkostninger til udbyderen af trådløs tjeneste, hvis du ikke har abonnement med ubegrænset data. Vil du fortsætte?</string><!--Using this service over your mobile network connection may result in additional fees from your wireless provider if you do not have an unlimited data plan. Do you want to continue?-->
+
+<!-- projects tab strings -->
+    <string name="projects_loading">Læser projekter...</string><!--Reading projects&#8230;-->
+    <string name="projects_add">Tilføj projekt</string><!--Add project-->
+    <string name="projects_icon">Projektikon</string><!--Project icon-->
+    <string name="projects_credits_header">Credit:</string><!--Credit:-->
+    <string name="projects_credits_host_header">(på denne enhed)</string><!--(on this device)-->
+    <string name="projects_credits_user_header">(total)</string><!--(total)-->
+<!-- project status strings -->
+    <string name="projects_status_suspendedviagui">Afbrudt af bruger</string><!--Suspended by user-->
+    <string name="projects_status_dontrequestmorework">Vil ikke hente nye opgaver</string><!--Won\'t get new tasks-->
+    <string name="projects_status_ended">Projekt afsluttet - OK at fjerne</string><!--Project ended -/ OK to remove-->
+    <string name="projects_status_detachwhendone">Vil fjerne, når opgaver udført</string><!--Will remove when tasks done-->
+    <string name="projects_status_schedrpcpending">Anmodning fra tidsplan afventer</string><!--Scheduler request pending-->
+    <string name="projects_status_schedrpcinprogress">Anmodning fra tidsplan igangværende</string><!--Scheduler request in progress-->
+    <string name="projects_status_trickleuppending">Detailmeddelelse afventer</string><!--Trickle up message pending-->
+    <string name="projects_status_backoff">Kommunikation planlagt om:</string><!--Communication scheduled in:-->
+<!-- project controls -->
+    <string name="projects_control_dialog_title">Projektkommandoer:</string><!--Project commands:-->
+    <string name="projects_control_visit_website">Besøg websted</string><!--Visit website-->
+    <string name="projects_control_update">Opdater</string><!--Update-->
+    <string name="projects_control_remove">Fjern</string><!--Remove-->
+    <string name="projects_control_suspend">Ophæv</string><!--Suspend-->
+    <string name="projects_control_resume">Genoptag</string><!--Resume-->
+    <string name="projects_control_nonewtasks">Ingen nye opgaver</string><!--No new tasks-->
+    <string name="projects_control_allownewtasks">Tillad nye opgaver</string><!--Allow new tasks-->
+    <string name="projects_control_reset">Nulstil</string><!--Reset-->
+    <string name="projects_control_dialog_title_acctmgr">Kommandoer for kontoadministrator:</string><!--Account manager commands:-->
+    <string name="projects_control_sync_acctmgr">Synkroniser</string><!--Synchronize-->
+    <string name="projects_control_remove_acctmgr">Deaktiver</string><!--Disable-->
+<!-- project confirm dialog -->
+    <string name="projects_confirm_detach_title">Fjern projekt?</string><!--Remove project?-->
+<!-- Not translate HTC Power To Give -->
+    <string name="projects_confirm_detach_message">Er du sikker på, at du vil fjerne %1$s fra HTC Power To Give?</string><!--Are you sure you want to remove %1$s from HTC Power To Give?-->
+    <string name="projects_confirm_detach_confirm">Fjern</string><!--Remove-->
+    <string name="projects_confirm_reset_title">Nulstil projekt</string><!--Reset project-->
+    <string name="projects_confirm_reset_message">Er du sikker på, at du vil nulstille %1$s\?</string><!--Are you sure you want to reset %1$s\?-->
+    <string name="projects_confirm_reset_confirm">Nulstil</string><!--Reset-->
+    <string name="projects_confirm_remove_acctmgr_title">Deaktiver kontoadministrator</string><!--Disable account manager-->
+    <string name="projects_confirm_remove_acctmgr_message">Er du sikker på, at du vil stoppe med at bruge %1$s\?</string><!--Are you sure you want to stop using %1$s\?-->
+    <string name="projects_confirm_remove_acctmgr_confirm">Deaktiver</string><!--Disable-->
+
+<!-- tasks tab strings -->
+    <string name="tasks_header_name">Opgavenavn:</string><!--Task Name:-->
+    <string name="tasks_header_elapsed_time">Forbrugt tid:</string><!--Elapsed time:-->
+    <string name="tasks_header_project_paused">(afbrudt)</string><!--(suspended)-->
+    <string name="tasks_header_deadline">Deadline:</string><!--Deadline:-->
+    <string name="tasks_result_new">ny</string><!--new-->
+    <string name="tasks_result_files_downloading">venter på download</string><!--waiting for download-->
+    <string name="tasks_result_files_downloaded">download afsluttet</string><!--download complete-->
+    <string name="tasks_result_compute_error">beregningsfejl</string><!--computation error-->
+    <string name="tasks_result_files_uploading">overfører</string><!--uploading-->
+    <string name="tasks_result_files_uploaded">overførsel udført</string><!--upload complete-->
+    <string name="tasks_result_aborted">afbrudt</string><!--aborted-->
+    <string name="tasks_result_upload_failed">overførsel mislykkedes</string><!--upload failed-->
+    <string name="tasks_result_overdue">overdue</string>
+    <string name="tasks_active_uninitialized">parat</string><!--ready-->
+    <string name="tasks_active_executing">kører</string><!--running-->
+    <string name="tasks_active_suspended">afbrudt</string><!--suspended-->
+    <string name="tasks_active_abort_pending">afbryder</string><!--suspending-->
+    <string name="tasks_active_quit_pending">afbryder</string><!--suspending-->
+    <string name="tasks_custom_suspended_via_gui">afbrudt</string><!--suspended-->
+    <string name="tasks_custom_project_suspended_via_gui">projekt afbrudt</string><!--project suspended-->
+    <string name="tasks_custom_ready_to_report">klar til at rapportere</string><!--ready to report-->
+    <string name="tasks_cmd_pause_task">Sæt opgave på pause</string><!--Pause Task-->
+    <string name="tasks_cmd_resume_task">Genoptag opgave</string><!--Resume Task-->
+    <string name="tasks_cmd_delete_task">Slet opgave</string><!--Delete Task-->
+
+<!-- confirmation dialog -->
+    <string name="confirm_abort_task_title">Afbryd opgave?</string><!--Abort task?-->
+    <string name="confirm_abort_task_message">Afbryd opgave:</string><!--Abort task:-->
+    <string name="confirm_abort_task_confirm">Afbryd</string><!--Abort-->
+    <string name="confirm_cancel">Annullér</string><!--Cancel-->
+    <string name="confirm_image_desc">Bekræftelsesdialog</string><!--Confirmation dialog-->
+
+<!-- transfers tab strings -->
+    <string name="trans_loading">Læser overførsler...</string><!--Reading transfers&#8230;-->
+    <string name="trans_upload">Overfør</string><!--Upload-->
+    <string name="trans_download">Download</string><!--Download-->
+    <string name="trans_retryin">prøv igen om</string><!--retry in-->
+    <string name="trans_failed">mislykkedes</string><!--failed-->
+    <string name="trans_suspended">afbrudt</string><!--suspended-->
+    <string name="trans_active">aktiv</string><!--active-->
+    <string name="trans_pending">afventer</string><!--pending-->
+    <string name="trans_projectbackoff">projekt trukket tilbage</string><!--project backoff-->
+    <string name="trans_header_name">Fil:</string><!--File:-->
+    <string name="trans_control_retry">Prøv overførsler igen</string><!--Retry transfers-->
+    <string name="confirm_abort_trans_title">Afbryd overførsel?</string><!--Abort transfer?-->
+    <string name="confirm_abort_trans_message">Afbryd fil:</string><!--Abort File:-->
+    <string name="confirm_abort_trans_confirm">Afbryd</string><!--Abort-->
+
+<!-- notices tab strings -->
+    <string name="notices_loading">Læser bemærkninger...</string><!--Reading notices&#8230;-->
+
+<!-- eventlog tab strings -->
+    <string name="eventlog_loading">Indlæser logmeddelelser...</string><!--Loading log messages&#8230;-->
+<!-- Do not translate -->
+	<!--<string name="eventlog_client_header">Client Messages</string>-->
+<!-- Do not translate -->
+	<!--<string name="eventlog_gui_header">GUI Messages</string>-->
+    <string name="eventlog_copy_toast">Log kopieret til udklipsholder.</string><!--Log copied to clipboard.-->
+<!-- Not translate HTC Power To Give, Android -->
+    <string name="eventlog_email_subject">Begivenhedslog for HTC Power To Give på Android:</string><!--Event Log for HTC Power To Give on Android:-->
+
+<!-- suspend reasons -->
+    <string name="suspend_unknown">Beregning afbrudt.</string><!--Computation suspended.-->
+    <string name="suspend_batteries">Tilslut din enhed til en oplader, hvis du vil fortsætte beregning.</string><!--Connect your device to a charger to continue computing.-->
+    <string name="suspend_screen_on">Slå skærmen fra, hvis du vil fortsætte beregning.</string><!--Turn screen off to continue computing.-->
+    <string name="suspend_useractive">Bruger er aktiv.</string><!--User is active.-->
+    <string name="suspend_tod">Løbet tør for tidsramme for beregning.</string><!--Out of computation time-/frame.-->
+<!-- Not translate HTC Power To Give -->
+    <string name="suspend_bm">HTC Power To Give benchmarker din enhed...</string><!--HTC Power To Give is benchmarking your device&#8230;-->
+    <string name="suspend_disksize">Løbet tør for diskplads.</string><!--Out of disk space.-->
+    <string name="suspend_cputhrottle">Planlagt CPU-speeder.</string><!--Scheduled CPU throttle.-->
+    <string name="suspend_noinput">Ingen nylig brugeraktivitet.</string><!--No recent user activity.-->
+    <string name="suspend_delay">Forsinkelse i initialisering.</string><!--Initialization delay.-->
+    <string name="suspend_exclusiveapp">Et program med eksklusivadgang kører.</string><!--An exclusive app is running.-->
+    <string name="suspend_cpu">Din enhed er optaget af andre programmer.</string><!--Your device is busy with other apps.-->
+<!-- Not translate HTC Power To Give -->
+    <string name="suspend_network_quota">HTC Power To Give har nået grænsen for netværksoverførsel.</string><!--HTC Power To Give reached network transfer limit.-->
+    <string name="suspend_os">Stoppet af Android.</string><!--Stopped by Android.-->
+    <string name="suspend_wifi">Ikke tilsluttet Wi-Fi.</string><!--Not connected to WiFi.-->
+    <string name="suspend_battery_charging">Batteriet skal oplades, før beregningen genoptages.</string><!--Battery needs to charge before resuming computation.-->
+    <string name="suspend_battery_charging_long">Beregning vil genoptages, når batteriets opladning når %1$d%% (aktuelt %2$d%%)</string><!--Computing will resume when battery charge reaches %1$d%% (currently %2$d%%)-->
+    <string name="suspend_battery_overheating">Venter på at batteriet køler af</string><!--Waiting for battery to cool down-->
+    <string name="suspend_user_req">Genoptager beregning...</string><!--Resuming computation&#8230;-->
+    <string name="suspend_network_user_req">manuelt.</string><!--manually.-->
+
+<!-- rpc reasons -->
+    <string name="rpcreason_userreq">Anmodet om af bruger</string><!--Requested by user-->
+    <string name="rpcreason_needwork">At hente arbejde</string><!--To fetch work-->
+    <string name="rpcreason_resultsdue">At rapportere afsluttede opgaver</string><!--To report completed tasks-->
+    <string name="rpcreason_trickleup">At sende detailmeddelelser</string><!--To send trickle-/up message-->
+    <string name="rpcreason_acctmgrreq">Anmodet om af kontoadministrator</string><!--Requested by account manager-->
+    <string name="rpcreason_init">Projektinitialisering</string><!--Project initialization-->
+    <string name="rpcreason_projectreq">Anmodet om af projekt</string><!--Requested by project-->
+    <string name="rpcreason_unknown">Ukendt årsag</string><!--Unknown reason-->
+
+<!-- menu -->
+    <string name="menu_refresh">Opdater</string><!--Refresh-->
+    <string name="menu_emailto">Send som e-mail</string><!--Send as Email-->
+    <string name="menu_copy">Kopiér til udklipsholder</string><!--Copy to Clipboard-->
+    <string name="menu_eventlog">Begivenhedslog</string><!--Event Log-->
+    <string name="menu_exit">Forlad</string><!--Exit-->
+    <string name="menu_run_mode_disable">Ophæv</string><!--Suspend-->
+    <string name="menu_run_mode_enable">Genoptag</string><!--Resume-->
+    <string name="menu_about">Om</string><!--About-->
+    <string name="menu_help">Hjælp</string><!--Help-->
+
+<!-- about dialog -->
+    <string name="about_button">Vend tilbage</string><!--Return-->
+    <string name="about_title">Om</string><!--About-->
+<!-- Do not translate -->
+	<!--<string name="about_name">HTC Power To Give</string>-->
+    <string name="about_version">Version</string><!--Version-->
+<!-- Not translate HTC Power To Give, BOINC -->
+    <string name="about_name_desc">HTC, HTC-logoet og HTC Power To Give er varemærker tilhørende HTC Corporation.\n\nHTC Power To Give er udviklet ved brug af BOINC (Berkeley Open Infrastructure for Network Computing), open source-software, udviklet på University of California, Berkeley, USA med finansiering fra National Science Foundation.</string><!--HTC, the HTC logo, and HTC Power To Give are trademarks of HTC Corporation.\n\nHTC Power To Give was built using BOINC (Berkeley Open Infrastructure for Network Computing), open source software developed at University of California, Berkeley, USA with funding from the National Science Foundation.-->
+    <string name="about_copyright">Copyright \u00A9 2014 HTC Corporation. Alle rettigheder forbeholdes.</string><!--Copyright \u00A9 2014 HTC Corporation. All Rights Reserved.-->
+    
+<!-- welcome -->
+    <string name="welcome_title">Velkommen</string><!--Welcome-->
+<!-- Not translate HTC Power To Give, Web Url -->
+    <string name="welcome_message">Velkommen til HTC Power To Give-programmet. Du er nu en del af verdens største distribuerede, frivillige computernetværk.\n\nMed din deltagelse i HTC Power To Give gør du noget fantastisk.\n\nMed dette program kan du bidrage med din overskydende processorkraft til projekter over hele verden som f.eks. forskningsprojekter indenfor videnskab, miljø og medicin, som kan få helt grundlæggende betydning for vores fremtid.\n\nDet eneste, du skal gøre, er at vælge de projekter, du vil støtte, registrere dig hos dem, så vil din telefon - når den er forbundet til Wi-Fi og en oplader - begynde at modtage små dele af store forskningsprojekter, arbejde på dem og sende dem tilbage.\n\nDu kan holde dig orienteret om de seneste nyheder ved at følge HTC\'s kanaler, og her kan du også opdage nye projekter, du kan deltage i på HTC Power To Give-platformen, og du kan se de fantastiske resultater indenfor forskning og udvikling, vores fælles indsats skaber muligheden for.\n\nSå hop på vognen og bliv en del af fremtiden.\n\nDu kan få yderligere oplysninger på <a href="http://www.htc.com/ptg">www.htc.com/ptg/</a>.</string><!--Welcome to the HTC Power To Give app. You are now part of the world\'s largest distributed volunteer computing network.\n\nBy participating in HTC Power To Give you are doing something amazing.\n\nThis app allows you to contribute your spare processing power to projects all around the world, including scientific, environmental and medical research, which could have a profound effect on all of our futures.\n\nAll you need to do now is choose the projects you want to support, register with them, and -/ once your phone is connected to WiFi and being charged -/ it will start receiving small pieces of big research projects, works them out and sends them back.\n\nBy following the latest news on HTC\'s channels, you can keep up to date on the latest news, discover new projects available through the HTC Power To Give platform, and see the amazing developments in research that without our collective efforts wouldn\'t be possible.\n\nSo please, plug in and be a part of the future.\n\nFor more information, please visit <a href="http://www.htc.com/ptg">www.htc.com/ptg/</a>.-->
+    <string name="welcome_begin">START</string><!--BEGIN-->
+    
+<!-- terms of use -->
+    <string name="terms_of_use_title">Anvendelsesbetingelser</string><!--Terms of Use-->
+    <string name="terms_of_use_agree">ACCEPTERER</string><!--AGREE-->
+    <string name="terms_of_use_disagree">ACCEPTERER IKKE</string><!--DISAGREE-->
+    
+<!-- generic -->
+    <string name="generic_yes">JA</string><!--YES-->
+    <string name="generic_no">NO</string><!--NO-->
+
+</resources>

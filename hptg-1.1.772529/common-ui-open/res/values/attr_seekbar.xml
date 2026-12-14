@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+ <resources>
+	 <attr name="seek_bar_display_mode">
+		 <enum name="mode_default" value="0x00" />
+		 <enum name="mode_thick" value="0x01" />
+		 <enum name="mode_thin" value="0x00" />
+		 <enum name="mode_white" value="0x00" />
+		 <enum name="mode_black" value="0x01" />
+	 </attr>
+	<declare-styleable name="HtcSeekBar">
+		<attr name="seek_bar_display_mode"/>
+	</declare-styleable>
+	<declare-styleable name="HtcProgressBar">
+		<attr name="seek_bar_display_mode"/>
+	</declare-styleable>
+</resources> 

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- basic measurement -->
+    <dimen name="margin_l">18px</dimen>
+    <dimen name="margin_m">14px</dimen>
+    <dimen name="margin_s">10px</dimen>
+    <dimen name="margin_xs">8px</dimen>
+    <dimen name="spacing">6px</dimen>
+    <dimen name="leading">4px</dimen>
+    <!-- double basic measurement -->
+    <dimen name="margin_l_2">36px</dimen>
+    <dimen name="margin_m_2">28px</dimen>
+    <dimen name="margin_s_2">20px</dimen>
+    <dimen name="margin_xs_2">16px</dimen>
+    <dimen name="spacing_2">12px</dimen>
+    <dimen name="leading_2">8px</dimen>
+    <!-- triple basic measurement -->
+    <dimen name="margin_l_3">54px</dimen>
+    <dimen name="margin_m_3">42px</dimen>
+    <dimen name="margin_s_3">30px</dimen>
+    <dimen name="margin_xs_3">24px</dimen>
+    <dimen name="spacing_3">18px</dimen>
+    <dimen name="leading_3">12px</dimen>
+</resources>

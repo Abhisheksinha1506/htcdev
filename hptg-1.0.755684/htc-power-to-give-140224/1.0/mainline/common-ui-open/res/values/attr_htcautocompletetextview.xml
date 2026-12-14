@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<resources xmlns:android="http://schemas.android.com/apk/res/android"
+    
+>
+   
+    <declare-styleable name="HtcEditText">
+    	<attr name="android:padding"/>
+        <attr name="android:paddingLeft"/>
+        <attr name="android:paddingTop"/>
+        <attr name="android:paddingRight"/>
+        <attr name="android:paddingBottom"/>
+    	
+        <attr name="android:entries"/>
+        <attr name="overlay_color"/>
+        <attr name="backgroundMode"/>
+        
+    </declare-styleable>
+
+</resources>

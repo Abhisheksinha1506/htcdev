@@ -1,0 +1,375 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- This file is part of BOINC. http://boinc.berkeley.edu Copyright (C) 2012 University of California  BOINC is free software; you can redistribute it and/or modify it under the terms of the GNU Lesser General Public License as published by the Free Software Foundation, either version 3 of the License, or (at your option) any later version.  BOINC is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the GNU Lesser General Public License for more details.  You should have received a copy of the GNU Lesser General Public License along with BOINC.  If not, see <http://www.gnu.org/licenses/>. -->
+<resources>
+<!-- Do not translate -->
+	<!--<string name="app_name">HTC Power To Give</string>-->
+<!-- Do not translate -->
+	<!--<string name="app_name_in_launcher">Power To Give</string>-->
+
+<!-- generic. used by multiple Activities/tabs -->
+    <string name="generic_loading">लोड हो रहा है! कृपया प्रतीक्षा करें…</string><!--Loading! Please wait&#8230;-->
+
+<!-- attach project -->
+<!-- project list -->
+    <string name="attachproject_list_header">एक प्रोजेक्ट चुनें</string><!--Choose a project-->
+    <string name="attachproject_list_manual_button">URL द्वारा प्रोजेक्ट जोड़ें</string><!--Add project by URL-->
+    <string name="attachproject_list_manual_dialog_title">प्रोजेक्ट का URL डालें</string><!--Enter project URL-->
+    <string name="attachproject_list_manual_dialog_button">प्रोजेक्ट जोड़ें</string><!--Add project-->
+    <string name="attachproject_list_manual_no_url">कृपया प्रोजेक्ट का URL डालें</string><!--Please enter project URL-->
+    <string name="attachproject_list_acctmgr_button">खाता प्रबंधक जोड़ें</string><!--Add account manager-->
+    <string name="attachproject_list_no_internet">कोई इंटरनेट कनेक्शन नहीं</string><!--No Internet connection-->
+
+<!-- project login -->
+    <string name="attachproject_login_loading">प्रोजेक्ट सर्वर से संपर्क कर रहा है…</string><!--Contacting project server&#8230;-->
+    <string name="attachproject_login_image_description">प्रोजेक्ट लोगो।</string><!--Project logo.-->
+    <string name="attachproject_login_header_general_area">सामान्य क्षेत्र:</string><!--General area:-->
+    <string name="attachproject_login_header_specific_area">विशिष्ट क्षेत्र:</string><!--Specific area:-->
+    <string name="attachproject_login_header_description">विवरण</string><!--Description-->
+    <string name="attachproject_login_header_categories">श्रेणियां</string><!--Categories-->
+    <string name="attachproject_login_header_home">होम:</string><!--Home:-->
+    <string name="attachproject_login_header_url">वेबसाइट:</string><!--Website:-->
+    <string name="attachproject_login_header_platform">एंड्रॉयड:</string><!--Android:-->
+    <string name="attachproject_login_platform_supported">उपकरण प्रकार इस प्रोजेक्ट द्वारा समर्थित है</string><!--Device type is supported by this project-->
+    <string name="attachproject_login_platform_not_supported">उपकरण प्रकार इस प्रोजेक्ट द्वारा समर्थित नहीं है</string><!--Device is not supported by this project-->
+    <string name="attachproject_login_category_terms_of_use">निम्न के उपयोग की शर्तें</string><!--Terms of use for-->
+    <string name="attachproject_login_accept_terms_of_use">इस प्रोजेक्ट के साथ खाता बनाने से, आप ऊपर प्रदर्शित उपयोग की शर्तों को स्वीकार करते हैं।</string><!--By creating an account with this project, you accept the terms of use as shown above.-->
+    <string name="attachproject_login_category_login">मौजूदा खाते के साथ साइन इन करें</string><!--Sign in with existing account-->
+    <string name="attachproject_login_header_id_email">ईमेल</string><!--Email-->
+    <string name="attachproject_login_header_id_name">नाम</string><!--Name-->
+    <string name="attachproject_login_header_id_username">उपयोगकर्ता नाम</string><!--Username-->
+    <string name="attachproject_login_header_pwd">पासवर्ड</string><!--Password-->
+<!-- ex. New to Einstein project?-->
+    <string name="attachproject_login_category_creation">निम्न के लिए नया</string><!--New to -->
+    <string name="attachproject_login_header_creation_enabled">भागीदारी के लिए एक खाता पंजीकृत करें:</string><!--Register an account to participate:-->
+    <string name="attachproject_login_header_creation_client_disabled">एक खाता बनाने के लिए प्रोजेक्ट वेबसाइट पर जाएं:</string><!--Visit project website to create an account:-->
+    <string name="attachproject_login_header_creation_disabled">वर्तमान में प्रोजेक्ट नए खातों को बनाने की अनुमति नहीं देता है!</string><!--Project does currently not allow creation of new accounts!-->
+    <string name="attachproject_login_button_registration">पंजीकृत करें</string><!--Register-->
+    <string name="attachproject_login_button_login">साइन इन</string><!--Sign in-->
+    <string name="attachproject_login_button_forgotpw">पासवर्ड भूल गए</string><!--Forgot Password-->
+    <string name="attachproject_login_error_toast">प्रोजेक्ट से संपर्क करन विफल!</string><!--Contacting project failed!-->
+    <string name="attachproject_login_attached">संलग्न</string><!--Attached-->
+<!-- project registration -->
+<!-- ex. Account registration for Einstein project?-->
+    <string name="attachproject_registration_header">निम्न के लिए खाता पंजीकरण</string><!--Account registration for -->
+    <string name="attachproject_registration_header_url">प्रोजेक्ट</string><!--Project-->
+    <string name="attachproject_registration_header_email">ईमेल</string><!--Email-->
+    <string name="attachproject_registration_header_username">नाम</string><!--Name-->
+    <string name="attachproject_registration_header_teamname">दल</string><!--Team-->
+    <string name="attachproject_registration_header_pwd">पासवर्ड</string><!--Password-->
+<!-- Retype password -->
+    <string name="attachproject_registration_header_pwd_confirm">पुनः टाइप करें</string><!--Retype-->
+<!-- Create account -->
+    <string name="attachproject_registration_button">बनाएं</string><!--Create-->
+<!-- account manager -->
+    <string name="attachproject_acctmgr_header">खाता प्रबंधक जोड़ें</string><!--Add account manager-->
+    <string name="attachproject_acctmgr_header_url">URL</string><!--URL-->
+    <string name="attachproject_acctmgr_header_name">उपयोगकर्ता</string><!--User-->
+    <string name="attachproject_acctmgr_header_pwd">पासवर्ड</string><!--Password-->
+    <string name="attachproject_acctmgr_header_pwd_confirm">पुनः टाइप करें</string><!--Retype-->
+    <string name="attachproject_acctmgr_button">जोड़ें</string><!--Add-->
+<!-- error strings -->
+    <string name="attachproject_error_wrong_name">उपयोगकर्ता नहीं मिला</string><!--User not found-->
+    <string name="attachproject_error_short_pwd">पासवर्ड बहुत छोटा है</string><!--Password too short-->
+    <string name="attachproject_error_no_internet">कनेक्शन विफलता</string><!--Connection failure-->
+    <string name="attachproject_error_pwd_no_match">पासवर्ड मेल नहीं खाते</string><!--Passwords do not match-->
+    <string name="attachproject_error_no_url">कृपया URL डालें</string><!--Please enter URL-->
+    <string name="attachproject_error_no_email">कृपया ईमेल पता डालें</string><!--Please enter Email address-->
+    <string name="attachproject_error_no_pwd">कृपया पासवर्ड डालें</string><!--Please enter a password-->
+    <string name="attachproject_error_no_name">कृपया एक उपयोगकर्ता नाम डालें</string><!--Please enter user name-->
+    <string name="attachproject_error_unknown">विफल</string><!--failed-->
+    <string name="attachproject_error_bad_username">उपयोगकर्ता नाम अस्वीकृत</string><!--User name refused-->
+    <string name="attachproject_error_email_in_use">ईमेल पहले से ही उपयोग में है</string><!--Email is already in use-->
+    <string name="attachproject_error_project_down">प्रोजेक्ट ऑफ़लाइन है</string><!--Project is offline-->
+    <string name="attachproject_error_email_bad_syntax">ईमेल अस्वीकृत</string><!--Email refused-->
+    <string name="attachproject_error_bad_pwd">पासवर्ड अस्वीकृत</string><!--Password refused-->
+    <string name="attachproject_error_creation_disabled">इस प्रोजेक्ट पर खाता बनाना अक्षम है</string><!--Account creation is disabled on this project-->
+    <string name="attachproject_error_invalid_url">अमान्य URL</string><!--Invalid URL-->
+<!-- working activity -->
+    <string name="attachproject_working_back_button">वापस</string><!--Back-->
+    <string name="attachproject_working_finish_button">समाप्त</string><!--Finish-->
+    <string name="attachproject_working_check_desc">सफल</string><!--Successful-->
+    <string name="attachproject_working_failed_desc">विफल</string><!--Failed-->
+    <string name="attachproject_working_ongoing">&#8230;</string>
+    <string name="attachproject_working_finished">.</string>
+    <string name="attachproject_working_description">:</string>
+    <string name="attachproject_working_connect">कनेक्ट करें</string><!--Connect-->
+    <string name="attachproject_working_verify">खाता सत्यापित करें</string><!--Verify account-->
+    <string name="attachproject_working_register">खाता पंजीकृत करें</string><!--Register account-->
+    <string name="attachproject_working_login">लॉग इन</string><!--Log in-->
+    <string name="attachproject_working_acctmgr">खाता प्रबंधक जोड़ें</string><!--Add account manager-->
+    <string name="attachproject_working_acctmgr_sync">समन्वयित करें</string><!--Synchronize-->
+
+<!-- tab names -->
+    <string name="tab_status">स्थिति</string><!--Status-->
+    <string name="tab_projects">प्रोजेक्ट</string><!--Projects-->
+    <string name="tab_tasks">कार्य</string><!--Tasks-->
+    <string name="tab_transfers">स्थानांतरण</string><!--Transfers-->
+    <string name="tab_preferences">प्राथमिकताएं</string><!--Preferences-->
+    <string name="tab_notices">सूचनाएं</string><!--Notices-->
+    <string name="tab_desc">नेविगेशन</string><!--Navigation-->
+
+<!-- status strings -->
+    <string name="status_running">परिकलन</string><!--Computing-->
+    <string name="status_running_long">भागीदारी के लिए आपका धन्यवाद।</string><!--Thank you for participating.-->
+    <string name="status_paused">निलंबित</string><!--Suspended-->
+    <string name="status_idle">कुछ करने के लिए नहीं</string><!--Nothing to do-->
+    <string name="status_idle_long">कार्यों की प्रतीक्षा कर रहा है…</string><!--Waiting for tasks&#8230;-->
+    <string name="status_computing_disabled">निलंबित</string><!--Suspended-->
+    <string name="status_computing_disabled_long">नेटवर्क और परिकलन फिर से शुरु करने लिए चलाएं दबाएं।</string><!--Press play to resume network and computation.-->
+    <string name="status_launching">प्रारंभ कर रहा है…</string><!--Starting&#8230;-->
+    <string name="status_noproject">भागीदारी करने के लिए एक प्रोजेक्ट चुनें।</string><!--Choose a project to participate in.-->
+    <string name="status_closing">बंद कर रहा है…</string><!--Closing&#8230;-->
+    <string name="status_benchmarking">बेंचमार्क बना रहा है…</string><!--Benchmarking&#8230;-->
+    <string name="status_image_description">प्रोजेक्ट छवि</string><!--project image-->
+    <string name="status_task_paused">कार्य निलंबित।</string><!--Tasks suspended.-->
+    <string name="status_task_idle">कुछ करने के लिए नहीं।</string><!--Nothing to do.-->
+    <string name="status_task_computing_disabled">कार्य निलंबित।</string><!--Tasks suspended.-->
+    
+<!-- preferences tab strings -->
+    <string name="prefs_loading">प्राथमिकताएं पढ़ रहा है…</string><!--Reading preferences&#8230;-->
+    <string name="prefs_submit_button">सहेजें</string><!--Save-->
+    <string name="prefs_dialog_title">नया मान डालें</string><!--Enter new value-->
+    <string name="prefs_dialog_title_selection">चुनें</string><!--Select-->
+    <string name="prefs_category_general">सामान्य</string><!--General-->
+    <string name="prefs_category_network">नेटवर्क</string><!--Network-->
+    <string name="prefs_category_power">पावर</string><!--Power-->
+    <string name="prefs_category_cpu">CPU</string><!--CPU-->
+    <string name="prefs_category_storage">संग्रहण</string><!--Storage-->
+    <string name="prefs_category_memory">स्मृति</string><!--Memory-->
+    <string name="prefs_category_debug">डीबग करें</string><!--Debug-->
+    <string name="prefs_show_advanced_header">उन्नत प्राथमिकताएं और नियंत्रण प्रदर्शित करें…</string><!--Show advanced preferences and controls&#8230;-->
+    <string name="prefs_suspend_when_screen_on">स्क्रीन चालू रहने के दौरान परिकलन रोकें</string><!--Pause computation when screen is on-->
+	<string name="prefs_stationary_device_mode_header">स्थिर उपकरण मोड</string><!--Stationary device mode-->
+	<string name="prefs_stationary_device_mode_description">पावर प्राथमिकताओं पर ध्यान दिए बगैर परिकलन की अनुमति देता है। अगर उपकरण में बैटरी नहीं हो तभी सक्षम करें।</string><!--Allows computation regardless of Power preferences. Only enable if device does not have a battery.-->
+    <string name="prefs_power_source_header">परिकलन हेतु पावर स्रोत</string><!--Power sources for computation-->
+<!-- Not translate HTC Power To Give -->
+    <string name="prefs_power_source_description">HTC Power To Give को परिकलन के लिए जिन पावर स्रोतों का उपयोग करने की अनुमति है उन्हें चुनें।</string><!--Selects power sources HTC Power To Give is allowed to use for computation.-->
+    <string name="prefs_power_source_ac">वाल सॉकेट</string><!--Wall socket-->
+    <string name="prefs_power_source_usb">USB कनेक्शन</string><!--USB connection-->
+    <string name="prefs_power_source_wireless">वायरलेस चार्जर</string><!--Wireless charger-->
+    <string name="prefs_power_source_battery">बैटरी</string><!--Battery-->
+    <string name="battery_charge_min_pct_header">न्यूनतम बैटरी स्तर</string><!--Min. battery level-->
+<!-- Not translate HTC Power To Give -->
+    <string name="battery_charge_min_pct_description">निर्धारित बैटरी स्तर से नीचे होने पर HTC Power To Give परिकलन को निलंबित कर देता है।</string><!--HTC Power To Give suspends computation below defined battery charge level.-->
+    <string name="battery_temperature_max_header">अधिकतम बैटरी तापमान</string><!--Max. battery temperature-->
+<!-- Not translate HTC Power To Give -->
+    <string name="battery_temperature_max_description">निर्धारित बैटरी तापमान से ऊपर होने पर HTC Power To Give परिकलन को निलंबित कर देता है। इस मान को नहीं बदलने की अनुशंसा की जाती है।</string><!--HTC Power To Give suspends computation above defined battery temperature. It is not recommended to change this value.-->
+    <string name="prefs_disk_max_pct_header">अधिकतम प्रयुक्त संग्रहण स्थान</string><!--Max. used storage space-->
+<!-- Not translate HTC Power To Give -->
+    <string name="prefs_disk_max_pct_description">आपके उपकरण के संग्रहण स्थान का कितना प्रतिशत HTC Power To Give के उपयोग के लिए स्वीकृत है?</string><!--How many percent of your device\'s storage space is HTC Power To Give allowed to use?-->
+    <string name="prefs_disk_min_free_gb_header">न्यूनतम संग्रहण स्थान</string><!--Min. spare storage-->
+    <string name="prefs_disk_min_free_gb_description">आपके उपकरण का कितना संग्रहण स्थान खाली रहेगा?</string><!--How much of your device\'s storage space shall stay free?-->
+    <string name="prefs_disk_access_interval_header">पहुंच अंतराल</string><!--Access interval-->
+    <string name="prefs_disk_access_interval_description">डिस्क पर पहुंचने के बीच के अंतराल को प्रस्तावित करें</string><!--Suggests an interval between disk accesses-->
+    <string name="prefs_network_daily_xfer_limit_mb_header">दैनिक स्थानांतरण सीमा</string><!--Daily transfer limit-->
+<!-- Not translate HTC Power To Give -->
+    <string name="prefs_network_daily_xfer_limit_mb_description">HTC Power To Give के कारण होने वाले दैनिक ट्रैफ़िक डेटा को सीमित करता है।</string><!--Limits the daily data traffic caused by HTC Power To Give.-->
+    <string name="prefs_network_wifi_only_header">केवल WiFi पर कार्य स्थानांतरित करें</string><!--Transfer tasks on WiFi only-->
+    <string name="prefs_autostart_header">स्वतः प्रारंभ</string><!--Autostart-->
+    <string name="prefs_show_notification_header">निलंबित होने पर सूचना दर्शाएं</string><!--Show notification when suspended-->
+    <string name="prefs_cpu_number_cpus_header">प्रयुक्त CPU कोर</string><!--Used CPU cores-->
+<!-- Not translate HTC Power To Give -->
+    <string name="prefs_cpu_number_cpus_description">HTC Power To Give द्वारा परिकलन हेतु प्रयोग किए जाने वाले CPU कोर संख्या को सीमित करता है।</string><!--Limits the number of CPU cores HTC Power To Give uses for computation.-->
+    <string name="prefs_cpu_other_load_suspension_header">निम्न से अधिक CPU उपयोग पर रोकें</string><!--Pause at CPU usage above-->
+<!-- Not translate HTC Power To Give -->
+    <string name="prefs_cpu_other_load_suspension_description">निर्धारित करता है कि कब HTC Power To Give अन्य एप्लिकेशन के CPU उपयोग के कारण परिकलन को रोके।</string><!--Determines when HTC Power To Give pauses computation due to other app\'s CPU usage.-->
+    <string name="prefs_cpu_time_max_header">CPU सीमा</string><!--CPU limit-->
+<!-- Not translate HTC Power To Give -->
+    <string name="prefs_cpu_time_max_description">HTC Power To Give द्वारा परिकलन के लिए प्रयोग होने वाले CPU समय को सीमित करता है।</string><!--Limits the CPU time HTC Power To Give uses for computation.-->
+    <string name="prefs_memory_max_idle_header">RAM सीमा</string><!--RAM limit-->
+    <string name="prefs_memory_max_idle_description">कार्यों द्वारा प्रयोग होने वाले RAM की मात्रा सीमित करता है।</string><!--Limits the amount of RAM tasks are allowed to occupy.-->
+<!-- Do not translate -->
+	<!--<string name="prefs_client_log_flags_header">HTC Power To Give Client log flags</string>-->
+<!-- Do not translate -->
+	<!--<string name="prefs_gui_log_level_header">GUI log level</string>-->
+<!-- Do not translate -->
+	<!--<string name="prefs_gui_log_level_description">Specifies verbosity of GUI log messages.</string>-->
+<!-- Do not translate -->
+	<!--<string name="prefs_unit_mb">MB</string>-->
+<!-- Do not translate -->
+	<!--<string name="prefs_unit_gb">GB</string>-->
+<!-- Do not translate -->
+	<!--<string name="prefs_unit_pct">%</string>-->
+<!-- Do not translate -->
+	<!--<string name="prefs_unit_celcius">&#0176;C</string>-->
+<!-- seconds -->
+    <string name="prefs_unit_seconds">सेकंड</string><!--s-->
+    <string name="prefs_romaing_option_alert">प्रति डेटा प्लान अतिरिक्त शुल्क लिए जा सकते हैं।</string><!--Additional charges may apply per data plan.-->
+<!-- preferences confirm dialog -->
+    <string name="prefs_confirm_uncheck_wifi_only_title">डेटा शुल्क चेतावनी</string><!--Data fee warning-->
+    <string name="prefs_confirm_uncheck_wifi_only_message">यदि आपके पास असीमित डेटा प्लान नहीं है तो इस सेवा का उपयोग अपने मोबाइल नेटवर्क कनेक्शन के माध्यम से करने के फलस्वरूप आपका वायरलेस प्रदाता आपसे अतिरिक्त शुल्क ले सकता है। क्या आप जारी रखना चाहते हैं?</string><!--Using this service over your mobile network connection may result in additional fees from your wireless provider if you do not have an unlimited data plan. Do you want to continue?-->
+
+<!-- projects tab strings -->
+    <string name="projects_loading">प्रोजेक्ट पढ़ रहा है…</string><!--Reading projects&#8230;-->
+    <string name="projects_add">प्रोजेक्ट जोड़ें</string><!--Add project-->
+    <string name="projects_icon">प्रोजेक्ट आइकन</string><!--Project icon-->
+    <string name="projects_credits_header">क्रेडिट:</string><!--Credit:-->
+    <string name="projects_credits_host_header">(इस उपकरण पर)</string><!--(on this device)-->
+    <string name="projects_credits_user_header">(कुल)</string><!--(total)-->
+<!-- project status strings -->
+    <string name="projects_status_suspendedviagui">उपयोगकर्ता द्वारा निलंबित</string><!--Suspended by user-->
+    <string name="projects_status_dontrequestmorework">नए कार्य नहीं मिलेंगे</string><!--Won\'t get new tasks-->
+    <string name="projects_status_ended">प्रोजेक्ट समाप्त - निकालने के लिए ठीक</string><!--Project ended -/ OK to remove-->
+    <string name="projects_status_detachwhendone">कार्य संपन्न होने पर निकाल दिया जाएगा</string><!--Will remove when tasks done-->
+    <string name="projects_status_schedrpcpending">नियोजक अनुरोध लंबित</string><!--Scheduler request pending-->
+    <string name="projects_status_schedrpcinprogress">नियोजक अनुरोध प्रगति में है</string><!--Scheduler request in progress-->
+    <string name="projects_status_trickleuppending">धीरे-धीरे संदेश भेजना लंबित</string><!--Trickle up message pending-->
+    <string name="projects_status_backoff">संचार निम्न में निर्धारित:</string><!--Communication scheduled in:-->
+<!-- project controls -->
+    <string name="projects_control_dialog_title">प्रोजेक्ट आदेश:</string><!--Project commands:-->
+    <string name="projects_control_visit_website">वेबसाइट पर जाएं</string><!--Visit website-->
+    <string name="projects_control_update">अपडेट</string><!--Update-->
+    <string name="projects_control_remove">निकालें</string><!--Remove-->
+    <string name="projects_control_suspend">निलंबित करें</string><!--Suspend-->
+    <string name="projects_control_resume">फिर से शुरु करें</string><!--Resume-->
+    <string name="projects_control_nonewtasks">कोई नया कार्य नहीं</string><!--No new tasks-->
+    <string name="projects_control_allownewtasks">नए कार्यों की अनुमति दें</string><!--Allow new tasks-->
+    <string name="projects_control_reset">रीसेट करें</string><!--Reset-->
+    <string name="projects_control_dialog_title_acctmgr">खाता प्रबंधक आदेश:</string><!--Account manager commands:-->
+    <string name="projects_control_sync_acctmgr">समन्वयित करें</string><!--Synchronize-->
+    <string name="projects_control_remove_acctmgr">अक्षम करें</string><!--Disable-->
+<!-- project confirm dialog -->
+    <string name="projects_confirm_detach_title">प्रोजेक्ट निकालें?</string><!--Remove project?-->
+<!-- Not translate HTC Power To Give -->
+    <string name="projects_confirm_detach_message">क्या आप वाकई HTC Power To Give से %1$s निकालना चाहते हैं?</string><!--Are you sure you want to remove %1$s from HTC Power To Give?-->
+    <string name="projects_confirm_detach_confirm">निकालें</string><!--Remove-->
+    <string name="projects_confirm_reset_title">प्रोजेक्ट रीसेट करें</string><!--Reset project-->
+    <string name="projects_confirm_reset_message">क्या आप वाकई %1$s रीसेट करना चाहते हैं?</string><!--Are you sure you want to reset %1$s\?-->
+    <string name="projects_confirm_reset_confirm">रीसेट करें</string><!--Reset-->
+    <string name="projects_confirm_remove_acctmgr_title">खाता प्रबंधक अक्षम करें</string><!--Disable account manager-->
+    <string name="projects_confirm_remove_acctmgr_message">क्या आप वाकई %1$s का उपयोग रोकना चाहते हैं?</string><!--Are you sure you want to stop using %1$s\?-->
+    <string name="projects_confirm_remove_acctmgr_confirm">अक्षम करें</string><!--Disable-->
+
+<!-- tasks tab strings -->
+    <string name="tasks_header_name">कार्य नाम:</string><!--Task Name:-->
+    <string name="tasks_header_elapsed_time">व्यतीत समय:</string><!--Elapsed time:-->
+    <string name="tasks_header_project_paused">(निलंबित)</string><!--(suspended)-->
+    <string name="tasks_header_deadline">समय सीमा:</string><!--Deadline:-->
+    <string name="tasks_result_new">नया</string><!--new-->
+    <string name="tasks_result_files_downloading">डाउनलोड हेतु प्रतीक्षारत</string><!--waiting for download-->
+    <string name="tasks_result_files_downloaded">डाउनलोड संपन्न</string><!--download complete-->
+    <string name="tasks_result_compute_error">परिकलन त्रुटि</string><!--computation error-->
+    <string name="tasks_result_files_uploading">अपलोड कर रहा है</string><!--uploading-->
+    <string name="tasks_result_files_uploaded">अपलोड संपन्न</string><!--upload complete-->
+    <string name="tasks_result_aborted">रद्द किया गया</string><!--aborted-->
+    <string name="tasks_result_upload_failed">अपलोड विफल</string><!--upload failed-->
+    <string name="tasks_result_overdue">overdue</string>
+    <string name="tasks_active_uninitialized">तैयार</string><!--ready-->
+    <string name="tasks_active_executing">चालू</string><!--running-->
+    <string name="tasks_active_suspended">निलंबित</string><!--suspended-->
+    <string name="tasks_active_abort_pending">निलंबित कर रहा है</string><!--suspending-->
+    <string name="tasks_active_quit_pending">निलंबित कर रहा है</string><!--suspending-->
+    <string name="tasks_custom_suspended_via_gui">निलंबित</string><!--suspended-->
+    <string name="tasks_custom_project_suspended_via_gui">प्रोजेक्ट निलंबित</string><!--project suspended-->
+    <string name="tasks_custom_ready_to_report">रिपोर्ट करने के लिए तैयार</string><!--ready to report-->
+    <string name="tasks_cmd_pause_task">कार्य को विराम दें</string><!--Pause Task-->
+    <string name="tasks_cmd_resume_task">कार्य फिर से शुरु करें</string><!--Resume Task-->
+    <string name="tasks_cmd_delete_task">कार्य हटाएं</string><!--Delete Task-->
+
+<!-- confirmation dialog -->
+    <string name="confirm_abort_task_title">कार्य रद्द करें?</string><!--Abort task?-->
+    <string name="confirm_abort_task_message">कार्य रद्द करें:</string><!--Abort task:-->
+    <string name="confirm_abort_task_confirm">रद्द करें</string><!--Abort-->
+    <string name="confirm_cancel">रद्द करें</string><!--Cancel-->
+    <string name="confirm_image_desc">पुष्टि डायलॉग</string><!--Confirmation dialog-->
+
+<!-- transfers tab strings -->
+    <string name="trans_loading">स्थानांतरण पढ़ रहा है…</string><!--Reading transfers&#8230;-->
+    <string name="trans_upload">अपलोड करें</string><!--Upload-->
+    <string name="trans_download">डाउनलोड करें</string><!--Download-->
+    <string name="trans_retryin">निम्न के बाद पुनः प्रयास करें</string><!--retry in-->
+    <string name="trans_failed">विफल</string><!--failed-->
+    <string name="trans_suspended">निलंबित</string><!--suspended-->
+    <string name="trans_active">सक्रिय</string><!--active-->
+    <string name="trans_pending">लंबित</string><!--pending-->
+    <string name="trans_projectbackoff">प्रोजेक्ट से पीछे हटना</string><!--project backoff-->
+    <string name="trans_header_name">फ़ाइल:</string><!--File:-->
+    <string name="trans_control_retry">स्थानांतरणों का पुनः प्रयास करें</string><!--Retry transfers-->
+    <string name="confirm_abort_trans_title">स्थानांतरण रद्द करें?</string><!--Abort transfer?-->
+    <string name="confirm_abort_trans_message">फ़ाइल रद्द करें:</string><!--Abort File:-->
+    <string name="confirm_abort_trans_confirm">रद्द करें</string><!--Abort-->
+
+<!-- notices tab strings -->
+    <string name="notices_loading">सूचनाएं पढ़ रहा है…</string><!--Reading notices&#8230;-->
+
+<!-- eventlog tab strings -->
+    <string name="eventlog_loading">लॉग संदेशों को लोड कर रहा है…</string><!--Loading log messages&#8230;-->
+<!-- Do not translate -->
+	<!--<string name="eventlog_client_header">Client Messages</string>-->
+<!-- Do not translate -->
+	<!--<string name="eventlog_gui_header">GUI Messages</string>-->
+    <string name="eventlog_copy_toast">लॉग की प्रतिलिपि क्लिपबोर्ड में बनाई गई।</string><!--Log copied to clipboard.-->
+<!-- Not translate HTC Power To Give, Android -->
+    <string name="eventlog_email_subject">एंड्रॉयड पर HTC Power To Give हेतु ईवेंट लॉग:</string><!--Event Log for HTC Power To Give on Android:-->
+
+<!-- suspend reasons -->
+    <string name="suspend_unknown">परिकलन निलंबित।</string><!--Computation suspended.-->
+    <string name="suspend_batteries">परिकलन जारी रखने के लिए अपने उपकरण को चार्जर से कनेक्ट करें।</string><!--Connect your device to a charger to continue computing.-->
+    <string name="suspend_screen_on">परिकलन जारी रखने के लिए स्क्रीन बंद करें।</string><!--Turn screen off to continue computing.-->
+    <string name="suspend_useractive">उपयोगकर्ता सक्रिय है।</string><!--User is active.-->
+    <string name="suspend_tod">परिकलन समय-सीमा से बाहर।</string><!--Out of computation time-/frame.-->
+<!-- Not translate HTC Power To Give -->
+    <string name="suspend_bm">HTC Power To Give आपके उपकरण को बेंचमार्क कर रहा है…</string><!--HTC Power To Give is benchmarking your device&#8230;-->
+    <string name="suspend_disksize">डिस्क में स्थान नहीं है</string><!--Out of disk space.-->
+    <string name="suspend_cputhrottle">निर्धारित CPU थ्रॉटल।</string><!--Scheduled CPU throttle.-->
+    <string name="suspend_noinput">हाल फिलहाल कोई उपयोगकर्ता गतिविधि नहीं।</string><!--No recent user activity.-->
+    <string name="suspend_delay">प्रारंभ करने में देरी।</string><!--Initialization delay.-->
+    <string name="suspend_exclusiveapp">एक खास एप्लिकेशन चल रहा है।</string><!--An exclusive app is running.-->
+    <string name="suspend_cpu">आपका उपकरण अन्य एप्लिकेशन के साथ व्यस्त है।</string><!--Your device is busy with other apps.-->
+<!-- Not translate HTC Power To Give -->
+    <string name="suspend_network_quota">HTC Power To Give नेटवर्क स्थानांतरण सीमा तक पहुंच गया है।</string><!--HTC Power To Give reached network transfer limit.-->
+    <string name="suspend_os">एंड्रॉयड द्वारा रोका गया।</string><!--Stopped by Android.-->
+    <string name="suspend_wifi">WiFi से कनेक्ट नहीं है।</string><!--Not connected to WiFi.-->
+    <string name="suspend_battery_charging">परिकलन पुनः प्रारंभ करने से पहले बैटरी चार्ज करने की जरूरत है।</string><!--Battery needs to charge before resuming computation.-->
+    <string name="suspend_battery_charging_long">बैटरी के %1$d%% तक चार्ज होने पर कंप्यूटिंग फिर से शुरु हो जाएगा (वर्तमान में %2$d%%)</string><!--Computing will resume when battery charge reaches %1$d%% (currently %2$d%%)-->
+    <string name="suspend_battery_overheating">बैटरी के ठंडा होने की प्रतीक्षा कर रहा है</string><!--Waiting for battery to cool down-->
+    <string name="suspend_user_req">परिकलन पुनः प्रारंभ कर रहा है…</string><!--Resuming computation&#8230;-->
+    <string name="suspend_network_user_req">मैन्युअल रूप से</string><!--manually.-->
+
+<!-- rpc reasons -->
+    <string name="rpcreason_userreq">उपयोगकर्ता द्वारा अनुरोधित</string><!--Requested by user-->
+    <string name="rpcreason_needwork">कार्य प्राप्त करने के लिए</string><!--To fetch work-->
+    <string name="rpcreason_resultsdue">संपन्न कार्यों की रिपोर्ट करने हेतु</string><!--To report completed tasks-->
+    <string name="rpcreason_trickleup">धीरे-धीरे संदेश भेजने हेतु</string><!--To send trickle-/up message-->
+    <string name="rpcreason_acctmgrreq">खाता प्रबंधक द्वारा अनुरोधित</string><!--Requested by account manager-->
+    <string name="rpcreason_init">प्रोजेक्ट प्रारंभ हो रहा है</string><!--Project initialization-->
+    <string name="rpcreason_projectreq">प्रोजेक्ट द्वारा अनुरोधित</string><!--Requested by project-->
+    <string name="rpcreason_unknown">अज्ञात कारण</string><!--Unknown reason-->
+
+<!-- menu -->
+    <string name="menu_refresh">रीफ़्रेश करें</string><!--Refresh-->
+    <string name="menu_emailto">ईमेल के रूप में भेजें</string><!--Send as Email-->
+    <string name="menu_copy">क्लिपबोर्ड में प्रतिलिपि बनाएं</string><!--Copy to Clipboard-->
+    <string name="menu_eventlog">ईवेंट लॉग</string><!--Event Log-->
+    <string name="menu_exit">बाहर निकलें</string><!--Exit-->
+    <string name="menu_run_mode_disable">निलंबित करें</string><!--Suspend-->
+    <string name="menu_run_mode_enable">फिर से शुरु करें</string><!--Resume-->
+    <string name="menu_about">विवरण</string><!--About-->
+    <string name="menu_help">सहायता</string><!--Help-->
+
+<!-- about dialog -->
+    <string name="about_button">लौटें</string><!--Return-->
+    <string name="about_title">विवरण</string><!--About-->
+<!-- Do not translate -->
+	<!--<string name="about_name">HTC Power To Give</string>-->
+    <string name="about_version">संस्करण</string><!--Version-->
+<!-- Not translate HTC Power To Give, BOINC -->
+    <string name="about_name_desc">HTC, HTC लोगो, और HTC Power To Give HTC कॉरपोरेशन के ट्रेडमार्क हैं।\n\nHTC Power To Give का निर्माण BOINC (नेटवर्क कंप्यूटिंग हेतु बार्कले ओपेन इंफ़्रास्ट्रक्चर) का उपयोग करके किया गया था, एक ओपेन सोर्स सॉफ़्टवेयर जो राष्ट्रीय विज्ञान फाउंडेशन से मिली पूंजी से कैलिफोर्निया विश्वविद्यालय, बार्कले, अमेरिका में विकसित हुआ था।</string><!--HTC, the HTC logo, and HTC Power To Give are trademarks of HTC Corporation.\n\nHTC Power To Give was built using BOINC (Berkeley Open Infrastructure for Network Computing), open source software developed at University of California, Berkeley, USA with funding from the National Science Foundation.-->
+    <string name="about_copyright">कॉपीराइट \u00A9 2014 HTC कॉरपोरेशन। सर्वाधिकार सुरक्षित।</string><!--Copyright \u00A9 2014 HTC Corporation. All Rights Reserved.-->
+    
+<!-- welcome -->
+    <string name="welcome_title">स्वागतम्</string><!--Welcome-->
+<!-- Not translate HTC Power To Give, Web Url -->
+    <string name="welcome_message">आपका HTC Power To Give एप्लिकेशन में स्वागत है। अब आप विश्व के सबसे बड़े स्वैच्छिक रूप से वितरित कंप्यूटिंग नेटवर्क का हिस्सा हैं।\n\nHTC Power To Give में हिस्सा लेकर आप कुछ अद्भुत कर रहे हैं।\n\nयह एप्लिकेशन आपको वैज्ञानिक, पर्यावरणीय और चिकित्सा अनुसंधान समेत दुनिया भर के प्रोजेक्ट में आपके खाली संसाधन पावर के साथ योगदान करने देता है, जो कि हमारे पूरे भविष्य पर गहरा प्रभाव डाल सकता है।\n\nआपको बस उस प्रोजेक्ट को चुनना है जिसका आप समर्थन करना चाहते हैं, उसे पंजीकृत करें, और - एक बार जब आपका फ़ोन WiFi से कनेक्ट हो जाता है और चार्ज हो रहा होता है - यह बड़े शोध प्रोजेक्ट के छोटे हिस्से प्राप्त करने लगेगा, उन पर कार्य करेगा और उन्हें वापस भेज देगा।\n\nHTC चैनलों पर नवीनतम समाचारों को देखकर, आप नवीनतम समाचारों पर नज़र रख सकते हैं, HTC Power To Give प्लेटफ़ॉर्म के माध्यम से उपलब्ध नए प्रोजेक्ट खोज सकते हैं, और अनुसंधान के क्षेत्र में अद्भुत विकास देख सकते हैं जो कि हमारे सामूहिक प्रयासों के बगैर संभव नहीं हो पाता।\n\nइसलिए कृपया प्लग लगाएं और भविष्य का हिस्सा बन जाएं।\n\nअधिक जानकारी के लिए, कृपया <a href="http://www.htc.com/ptg">www.htc.com/ptg/ पर जाएं।</a>.</string><!--Welcome to the HTC Power To Give app. You are now part of the world\'s largest distributed volunteer computing network.\n\nBy participating in HTC Power To Give you are doing something amazing.\n\nThis app allows you to contribute your spare processing power to projects all around the world, including scientific, environmental and medical research, which could have a profound effect on all of our futures.\n\nAll you need to do now is choose the projects you want to support, register with them, and -/ once your phone is connected to WiFi and being charged -/ it will start receiving small pieces of big research projects, works them out and sends them back.\n\nBy following the latest news on HTC\'s channels, you can keep up to date on the latest news, discover new projects available through the HTC Power To Give platform, and see the amazing developments in research that without our collective efforts wouldn\'t be possible.\n\nSo please, plug in and be a part of the future.\n\nFor more information, please visit <a href="http://www.htc.com/ptg">www.htc.com/ptg/</a>.-->
+    <string name="welcome_begin">प्रारंभ करें</string><!--BEGIN-->
+    
+<!-- terms of use -->
+    <string name="terms_of_use_title">उपयोग की शर्तें</string><!--Terms of Use-->
+    <string name="terms_of_use_agree">सहमत</string><!--AGREE-->
+    <string name="terms_of_use_disagree">असहमत</string><!--DISAGREE-->
+    
+<!-- generic -->
+    <string name="generic_yes">हाँ</string><!--YES-->
+    <string name="generic_no">नहीं</string><!--NO-->
+
+</resources>

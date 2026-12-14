@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:android="http://schemas.android.com/apk/res/android">
+    <style name="htcEditTextStyleDefault" parent="@android:style/Widget.EditText">
+        <!-- skinable attribute -->
+        <item name="android:entries">@array/autocompletetextview_backgrounds</item>
+        
+        <item name="backgroundMode">light</item>
+        
+        <!-- skinable attribute -->
+        <item name="overlay_color">@color/overlay_color</item>
+        
+        <item name="android:background">@null</item>
+        <item name="android:textAppearance">@style/input_default_m</item>
+        <item name="android:textColor">@color/list_primary</item>
+        <item name="android:textColorHint">@color/light_primaryfont_disable_color</item>
+        <item name="android:textCursorDrawable">@null</item>
+    </style>
+    <style name="htcEditTextStyleDefault.Dark">
+        <item name="backgroundMode">dark</item>
+    </style>
+</resources>

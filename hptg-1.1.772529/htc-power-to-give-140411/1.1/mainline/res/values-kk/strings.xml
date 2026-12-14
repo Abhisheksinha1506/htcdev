@@ -1,0 +1,375 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- This file is part of BOINC. http://boinc.berkeley.edu Copyright (C) 2012 University of California  BOINC is free software; you can redistribute it and/or modify it under the terms of the GNU Lesser General Public License as published by the Free Software Foundation, either version 3 of the License, or (at your option) any later version.  BOINC is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the GNU Lesser General Public License for more details.  You should have received a copy of the GNU Lesser General Public License along with BOINC.  If not, see <http://www.gnu.org/licenses/>. -->
+<resources>
+<!-- Do not translate -->
+	<!--<string name="app_name">HTC Power To Give</string>-->
+<!-- Do not translate -->
+	<!--<string name="app_name_in_launcher">Power To Give</string>-->
+
+<!-- generic. used by multiple Activities/tabs -->
+    <string name="generic_loading">Жүктелуде! Күте тұрыңыз&#8230;</string><!--Loading! Please wait&#8230;-->
+
+<!-- attach project -->
+<!-- project list -->
+    <string name="attachproject_list_header">Жоба таңдаңыз</string><!--Choose a project-->
+    <string name="attachproject_list_manual_button">Жобаны URL арқылы қосу</string><!--Add project by URL-->
+    <string name="attachproject_list_manual_dialog_title">Жобаның URL мекенжайын енгізу</string><!--Enter project URL-->
+    <string name="attachproject_list_manual_dialog_button">Жоба қосу</string><!--Add project-->
+    <string name="attachproject_list_manual_no_url">Жобаның URL мекенжайын енгізіңіз</string><!--Please enter project URL-->
+    <string name="attachproject_list_acctmgr_button">Тіркелгі реттеушіні қосу</string><!--Add account manager-->
+    <string name="attachproject_list_no_internet">Интернет байланысы жоқ</string><!--No Internet connection-->
+
+<!-- project login -->
+    <string name="attachproject_login_loading">Жоба серверімен байланысуда&#8230;</string><!--Contacting project server&#8230;-->
+    <string name="attachproject_login_image_description">Жобаның логотипі.</string><!--Project logo.-->
+    <string name="attachproject_login_header_general_area">Жалпы аймақ:</string><!--General area:-->
+    <string name="attachproject_login_header_specific_area">Арнайы аймақ:</string><!--Specific area:-->
+    <string name="attachproject_login_header_description">Сипаттама</string><!--Description-->
+    <string name="attachproject_login_header_categories">Санаттар</string><!--Categories-->
+    <string name="attachproject_login_header_home">Негізгі бет:</string><!--Home:-->
+    <string name="attachproject_login_header_url">Веб-торап:</string><!--Website:-->
+    <string name="attachproject_login_header_platform">Android:</string><!--Android:-->
+    <string name="attachproject_login_platform_supported">Құрылғы түріне бұл жоба қолдау көрсетеді</string><!--Device type is supported by this project-->
+    <string name="attachproject_login_platform_not_supported">Құрылғыға бұл жоба қолдау көрсетпейді</string><!--Device is not supported by this project-->
+    <string name="attachproject_login_category_terms_of_use">Пайдалану шарттары</string><!--Terms of use for-->
+    <string name="attachproject_login_accept_terms_of_use">Осы жобамен тіркелгі жасау арқылы сіз жоғарыда көрсетілген пайдалану шарттарын қабылдайсыз.</string><!--By creating an account with this project, you accept the terms of use as shown above.-->
+    <string name="attachproject_login_category_login">Бар тіркелгімен жүйеге кіру</string><!--Sign in with existing account-->
+    <string name="attachproject_login_header_id_email">Электрондық пошта</string><!--Email-->
+    <string name="attachproject_login_header_id_name">Аты</string><!--Name-->
+    <string name="attachproject_login_header_id_username">Пайдаланушы аты</string><!--Username-->
+    <string name="attachproject_login_header_pwd">Құпия сөз</string><!--Password-->
+<!-- ex. New to Einstein project?-->
+    <string name="attachproject_login_category_creation">Жаңалығы</string><!--New to -->
+    <string name="attachproject_login_header_creation_enabled">Қатысу үшін тіркелгі тіркеңіз:</string><!--Register an account to participate:-->
+    <string name="attachproject_login_header_creation_client_disabled">Тіркелгі жасау үшін жобаның веб-торабына кіріңіз:</string><!--Visit project website to create an account:-->
+    <string name="attachproject_login_header_creation_disabled">Жоба қазір жаңа тіркелгілер жасауға мүмкіндік бермейді!</string><!--Project does currently not allow creation of new accounts!-->
+    <string name="attachproject_login_button_registration">Тіркелу</string><!--Register-->
+    <string name="attachproject_login_button_login">Кіру</string><!--Sign in-->
+    <string name="attachproject_login_button_forgotpw">Құпия сөзді ұмытып қалдым</string><!--Forgot Password-->
+    <string name="attachproject_login_error_toast">Жобаға байланысу орындалмады!</string><!--Contacting project failed!-->
+    <string name="attachproject_login_attached">Тіркелген</string><!--Attached-->
+<!-- project registration -->
+<!-- ex. Account registration for Einstein project?-->
+    <string name="attachproject_registration_header">Тіркелгіні мына үшін тіркеу</string><!--Account registration for -->
+    <string name="attachproject_registration_header_url">Жоба</string><!--Project-->
+    <string name="attachproject_registration_header_email">Электрондық пошта</string><!--Email-->
+    <string name="attachproject_registration_header_username">Аты</string><!--Name-->
+    <string name="attachproject_registration_header_teamname">Топ</string><!--Team-->
+    <string name="attachproject_registration_header_pwd">Құпия сөз</string><!--Password-->
+<!-- Retype password -->
+    <string name="attachproject_registration_header_pwd_confirm">Қайта теріңіз</string><!--Retype-->
+<!-- Create account -->
+    <string name="attachproject_registration_button">Жасау</string><!--Create-->
+<!-- account manager -->
+    <string name="attachproject_acctmgr_header">Тіркелгі реттеушіні қосу</string><!--Add account manager-->
+    <string name="attachproject_acctmgr_header_url">URL</string><!--URL-->
+    <string name="attachproject_acctmgr_header_name">Пайдаланушы</string><!--User-->
+    <string name="attachproject_acctmgr_header_pwd">Құпия сөз</string><!--Password-->
+    <string name="attachproject_acctmgr_header_pwd_confirm">Қайта теріңіз</string><!--Retype-->
+    <string name="attachproject_acctmgr_button">Қосу</string><!--Add-->
+<!-- error strings -->
+    <string name="attachproject_error_wrong_name">Пайдаланушы табылмады</string><!--User not found-->
+    <string name="attachproject_error_short_pwd">Құпия сөз тым қысқа</string><!--Password too short-->
+    <string name="attachproject_error_no_internet">Байланыс қатесі</string><!--Connection failure-->
+    <string name="attachproject_error_pwd_no_match">Құпия сөздер бірдей емес</string><!--Passwords do not match-->
+    <string name="attachproject_error_no_url">URL енгізіңіз</string><!--Please enter URL-->
+    <string name="attachproject_error_no_email">Электрондық пошта мекенжайын енгізіңіз</string><!--Please enter Email address-->
+    <string name="attachproject_error_no_pwd">Құпия сөзді енгізіңіз</string><!--Please enter a password-->
+    <string name="attachproject_error_no_name">Пайдаланушы атын енгізіңіз</string><!--Please enter user name-->
+    <string name="attachproject_error_unknown">орындалмады</string><!--failed-->
+    <string name="attachproject_error_bad_username">Пайдаланушы аты қабылданбады</string><!--User name refused-->
+    <string name="attachproject_error_email_in_use">Электрондық пошта бұрыннан қолданылуда</string><!--Email is already in use-->
+    <string name="attachproject_error_project_down">Жоба дербес күйде</string><!--Project is offline-->
+    <string name="attachproject_error_email_bad_syntax">Электрондық пошта қабылданбады</string><!--Email refused-->
+    <string name="attachproject_error_bad_pwd">Құпия сөз қабылданбады</string><!--Password refused-->
+    <string name="attachproject_error_creation_disabled">Бұл жобада тіркелгі жасау мүмкіндігі ажыратылды</string><!--Account creation is disabled on this project-->
+    <string name="attachproject_error_invalid_url">Жарамсыз URL</string><!--Invalid URL-->
+<!-- working activity -->
+    <string name="attachproject_working_back_button">Артқа</string><!--Back-->
+    <string name="attachproject_working_finish_button">Аяқтау</string><!--Finish-->
+    <string name="attachproject_working_check_desc">Орындалды</string><!--Successful-->
+    <string name="attachproject_working_failed_desc">Орындалмады</string><!--Failed-->
+    <string name="attachproject_working_ongoing">&#8230;</string>
+    <string name="attachproject_working_finished">.</string>
+    <string name="attachproject_working_description">:</string>
+    <string name="attachproject_working_connect">Қосылу</string><!--Connect-->
+    <string name="attachproject_working_verify">Тіркелгіні растау</string><!--Verify account-->
+    <string name="attachproject_working_register">Тіркелгіні тіркеу</string><!--Register account-->
+    <string name="attachproject_working_login">Кіру</string><!--Log in-->
+    <string name="attachproject_working_acctmgr">Тіркелгіні реттеуші қосу</string><!--Add account manager-->
+    <string name="attachproject_working_acctmgr_sync">Синхрондау</string><!--Synchronize-->
+
+<!-- tab names -->
+    <string name="tab_status">Күйі</string><!--Status-->
+    <string name="tab_projects">Жобалар</string><!--Projects-->
+    <string name="tab_tasks">Тапсырмалар</string><!--Tasks-->
+    <string name="tab_transfers">Тасымалдаулар</string><!--Transfers-->
+    <string name="tab_preferences">Бапталымдар</string><!--Preferences-->
+    <string name="tab_notices">Ескертпелер</string><!--Notices-->
+    <string name="tab_desc">Навигация</string><!--Navigation-->
+
+<!-- status strings -->
+    <string name="status_running">Есептеу</string><!--Computing-->
+    <string name="status_running_long">Қатысқаныңыз үшін рақмет.</string><!--Thank you for participating.-->
+    <string name="status_paused">Тоқтатылған</string><!--Suspended-->
+    <string name="status_idle">Орындайтын ешнәрсе жоқ</string><!--Nothing to do-->
+    <string name="status_idle_long">Тапсырмаларды күтуде&#8230;</string><!--Waiting for tasks&#8230;-->
+    <string name="status_computing_disabled">Тоқтатылған</string><!--Suspended-->
+    <string name="status_computing_disabled_long">Желіні және есептеуді жалғастыру үшін ойнату түймесін басыңыз.</string><!--Press play to resume network and computation.-->
+    <string name="status_launching">Басталуда&#8230;</string><!--Starting&#8230;-->
+    <string name="status_noproject">Қатысатын жоба таңдаңыз.</string><!--Choose a project to participate in.-->
+    <string name="status_closing">Жабылуда&#8230;</string><!--Closing&#8230;-->
+    <string name="status_benchmarking">Жүйенің тиімділігі тексерілуде&#8230;</string><!--Benchmarking&#8230;-->
+    <string name="status_image_description">жобаның суреті</string><!--project image-->
+    <string name="status_task_paused">Тапсырмалар тоқтатылды.</string><!--Tasks suspended.-->
+    <string name="status_task_idle">Орындайтын ешнәрсе жоқ.</string><!--Nothing to do.-->
+    <string name="status_task_computing_disabled">Тапсырмалар тоқтатылды.</string><!--Tasks suspended.-->
+    
+<!-- preferences tab strings -->
+    <string name="prefs_loading">Бапталымдарды оқу&#8230;</string><!--Reading preferences&#8230;-->
+    <string name="prefs_submit_button">Сақтау</string><!--Save-->
+    <string name="prefs_dialog_title">Жаңа мән енгізіңіз</string><!--Enter new value-->
+    <string name="prefs_dialog_title_selection">Таңдау</string><!--Select-->
+    <string name="prefs_category_general">Жалпы</string><!--General-->
+    <string name="prefs_category_network">Желі</string><!--Network-->
+    <string name="prefs_category_power">Қуат</string><!--Power-->
+    <string name="prefs_category_cpu">Процессор</string><!--CPU-->
+    <string name="prefs_category_storage">Сақтау орны</string><!--Storage-->
+    <string name="prefs_category_memory">Жад</string><!--Memory-->
+    <string name="prefs_category_debug">Жөндеу</string><!--Debug-->
+    <string name="prefs_show_advanced_header">Кеңейтілген бапталымдар мен басқару элементтерін көрсету&#8230;</string><!--Show advanced preferences and controls&#8230;-->
+    <string name="prefs_suspend_when_screen_on">Экран қосулы болған кезде есептеуді кідірту</string><!--Pause computation when screen is on-->
+	<string name="prefs_stationary_device_mode_header">Тұрақты құрылғы режимі</string><!--Stationary device mode-->
+	<string name="prefs_stationary_device_mode_description">Қуат бапталымдарына қарамастан есептеуге рұқсат етеді. Егер құрылғыда батарея болмаса ғана қосыңыз.</string><!--Allows computation regardless of Power preferences. Only enable if device does not have a battery.-->
+    <string name="prefs_power_source_header">Есептеуге арналған қуат көздері</string><!--Power sources for computation-->
+<!-- Not translate HTC Power To Give -->
+    <string name="prefs_power_source_description">Есептеуге пайдалану үшін қуат көздері HTC Power To Give таңдауға рұқсат етіледі.</string><!--Selects power sources HTC Power To Give is allowed to use for computation.-->
+    <string name="prefs_power_source_ac">Қабырға розеткасы</string><!--Wall socket-->
+    <string name="prefs_power_source_usb">USB қосылымы</string><!--USB connection-->
+    <string name="prefs_power_source_wireless">Сымсыз зарядтағыш</string><!--Wireless charger-->
+    <string name="prefs_power_source_battery">Батарея</string><!--Battery-->
+    <string name="battery_charge_min_pct_header">Ең аз батарея деңгейі</string><!--Min. battery level-->
+<!-- Not translate HTC Power To Give -->
+    <string name="battery_charge_min_pct_description">HTC Power To Give батареяның зарядтау деңгейінен төмен анықталған есептеуді тоқтатады.</string><!--HTC Power To Give suspends computation below defined battery charge level.-->
+    <string name="battery_temperature_max_header">Ең көп батарея температурасы</string><!--Max. battery temperature-->
+<!-- Not translate HTC Power To Give -->
+    <string name="battery_temperature_max_description">HTC Power To Give батареяның температурасынан жоғары анықталған есептеуді тоқтатады. Осы мәнді өзгерту үшін ұсынылмайды.</string><!--HTC Power To Give suspends computation above defined battery temperature. It is not recommended to change this value.-->
+    <string name="prefs_disk_max_pct_header">Ең көп қолданылған жад кеңістігі</string><!--Max. used storage space-->
+<!-- Not translate HTC Power To Give -->
+    <string name="prefs_disk_max_pct_description">Құрылғының жад кеңістігінің қанша пайызы HTC Power To Give арқылы пайдалану үшін рұқсат етілген?</string><!--How many percent of your device\'s storage space is HTC Power To Give allowed to use?-->
+    <string name="prefs_disk_min_free_gb_header">Ең аз қалған жад</string><!--Min. spare storage-->
+    <string name="prefs_disk_min_free_gb_description">Құрылғыңыздың қанша жад кеңістігі бос қалуы тиіс?</string><!--How much of your device\'s storage space shall stay free?-->
+    <string name="prefs_disk_access_interval_header">Қатынас аралығы</string><!--Access interval-->
+    <string name="prefs_disk_access_interval_description">Дискі қатынастары арасындағы аралықты ұсынады</string><!--Suggests an interval between disk accesses-->
+    <string name="prefs_network_daily_xfer_limit_mb_header">Күнделікті тасымалдау шегі</string><!--Daily transfer limit-->
+<!-- Not translate HTC Power To Give -->
+    <string name="prefs_network_daily_xfer_limit_mb_description">HTC Power To Give қолданған күнделікті деректер трафигін шектейді.</string><!--Limits the daily data traffic caused by HTC Power To Give.-->
+    <string name="prefs_network_wifi_only_header">Тапсырмаларды тек Wi-Fi бойынша тасымалдайды</string><!--Transfer tasks on WiFi only-->
+    <string name="prefs_autostart_header">Автоматты түрде бастау</string><!--Autostart-->
+    <string name="prefs_show_notification_header">Тоқтатылған кезде хабарландыру көрсету</string><!--Show notification when suspended-->
+    <string name="prefs_cpu_number_cpus_header">Қолданылған ОП ядролары</string><!--Used CPU cores-->
+<!-- Not translate HTC Power To Give -->
+    <string name="prefs_cpu_number_cpus_description">HTC Power To Give есептеу үшін қолданатын ОП ядроларының санын шектейді.</string><!--Limits the number of CPU cores HTC Power To Give uses for computation.-->
+    <string name="prefs_cpu_other_load_suspension_header">Жоғарыдағы ОП қолданысын кідірту</string><!--Pause at CPU usage above-->
+<!-- Not translate HTC Power To Give -->
+    <string name="prefs_cpu_other_load_suspension_description">HTC Power To Give есептеуді басқа қолданбаның ОП қолданысына байланысты кідірткен кезде анықтайды.</string><!--Determines when HTC Power To Give pauses computation due to other app\'s CPU usage.-->
+    <string name="prefs_cpu_time_max_header">ОП шегі</string><!--CPU limit-->
+<!-- Not translate HTC Power To Give -->
+    <string name="prefs_cpu_time_max_description">HTC Power To Give есептеу үшін қолданатын ОП уақытын шектейді.</string><!--Limits the CPU time HTC Power To Give uses for computation.-->
+    <string name="prefs_memory_max_idle_header">ЖЖҚ шегі</string><!--RAM limit-->
+    <string name="prefs_memory_max_idle_description">Пайда болуға рұқсат етілген ЖЖҚ тапсырмаларының көлемін шектейді.</string><!--Limits the amount of RAM tasks are allowed to occupy.-->
+<!-- Do not translate -->
+	<!--<string name="prefs_client_log_flags_header">HTC Power To Give Client log flags</string>-->
+<!-- Do not translate -->
+	<!--<string name="prefs_gui_log_level_header">GUI log level</string>-->
+<!-- Do not translate -->
+	<!--<string name="prefs_gui_log_level_description">Specifies verbosity of GUI log messages.</string>-->
+<!-- Do not translate -->
+	<!--<string name="prefs_unit_mb">MB</string>-->
+<!-- Do not translate -->
+	<!--<string name="prefs_unit_gb">GB</string>-->
+<!-- Do not translate -->
+	<!--<string name="prefs_unit_pct">%</string>-->
+<!-- Do not translate -->
+	<!--<string name="prefs_unit_celcius">&#0176;C</string>-->
+<!-- seconds -->
+    <string name="prefs_unit_seconds">с</string><!--s-->
+    <string name="prefs_romaing_option_alert">Тарифтік жоспарға үшін қосымша ақы алынуы мүмкін.</string><!--Additional charges may apply per data plan.-->
+<!-- preferences confirm dialog -->
+    <string name="prefs_confirm_uncheck_wifi_only_title">Деректер үшін ақы алу ескертуі</string><!--Data fee warning-->
+    <string name="prefs_confirm_uncheck_wifi_only_message">Сізде шексіз деректер жоспары болмаса, осы қызметті ұялы желі байланысы арқылы пайдалану нәтижесінде сымсыз желі провайдері сізден қосымша ақы алуы мүмкін. Жалғастыру керек пе?</string><!--Using this service over your mobile network connection may result in additional fees from your wireless provider if you do not have an unlimited data plan. Do you want to continue?-->
+
+<!-- projects tab strings -->
+    <string name="projects_loading">Жобаларды оқу&#8230;</string><!--Reading projects&#8230;-->
+    <string name="projects_add">Жоба қосу</string><!--Add project-->
+    <string name="projects_icon">Жобаның белгішесі</string><!--Project icon-->
+    <string name="projects_credits_header">Несие:</string><!--Credit:-->
+    <string name="projects_credits_host_header">(осы құрылғыда)</string><!--(on this device)-->
+    <string name="projects_credits_user_header">(жалпы)</string><!--(total)-->
+<!-- project status strings -->
+    <string name="projects_status_suspendedviagui">Пайдаланушы тоқтатқан</string><!--Suspended by user-->
+    <string name="projects_status_dontrequestmorework">Жаңа тапсырмалар алынбайды</string><!--Won\'t get new tasks-->
+    <string name="projects_status_ended">Жоба аяқталды - жою үшін OK</string><!--Project ended -/ OK to remove-->
+    <string name="projects_status_detachwhendone">Тапсырмалар дайын болғанда жойылады</string><!--Will remove when tasks done-->
+    <string name="projects_status_schedrpcpending">Жоспарлаушы сұрауы күтуде</string><!--Scheduler request pending-->
+    <string name="projects_status_schedrpcinprogress">Жоспарлаушы сұрауы орындалуда</string><!--Scheduler request in progress-->
+    <string name="projects_status_trickleuppending">Қолданбадан серверге алынған қызмет хабары күтуде</string><!--Trickle up message pending-->
+    <string name="projects_status_backoff">Байланыс жоспарланған уақыт:</string><!--Communication scheduled in:-->
+<!-- project controls -->
+    <string name="projects_control_dialog_title">Жоба пәрмендері:</string><!--Project commands:-->
+    <string name="projects_control_visit_website">Сайтқа кіру</string><!--Visit website-->
+    <string name="projects_control_update">Жаңарту</string><!--Update-->
+    <string name="projects_control_remove">Жою</string><!--Remove-->
+    <string name="projects_control_suspend">Тоқтату</string><!--Suspend-->
+    <string name="projects_control_resume">Жалғастыру</string><!--Resume-->
+    <string name="projects_control_nonewtasks">Жаңа тапсырмалар жоқ</string><!--No new tasks-->
+    <string name="projects_control_allownewtasks">Жаңа тапсырмаларға рұқсат ету</string><!--Allow new tasks-->
+    <string name="projects_control_reset">Қайта орнату</string><!--Reset-->
+    <string name="projects_control_dialog_title_acctmgr">Тіркелгіні реттеушінің пәрмендері:</string><!--Account manager commands:-->
+    <string name="projects_control_sync_acctmgr">Синхрондау</string><!--Synchronize-->
+    <string name="projects_control_remove_acctmgr">Ажырату</string><!--Disable-->
+<!-- project confirm dialog -->
+    <string name="projects_confirm_detach_title">Жоба жойылсын ба?</string><!--Remove project?-->
+<!-- Not translate HTC Power To Give -->
+    <string name="projects_confirm_detach_message">%1$s-ды HTC Power To Give қолданбасынан шынымен жойғыңыз келе ме?</string><!--Are you sure you want to remove %1$s from HTC Power To Give?-->
+    <string name="projects_confirm_detach_confirm">Жою</string><!--Remove-->
+    <string name="projects_confirm_reset_title">Жобаны қайта орнату</string><!--Reset project-->
+    <string name="projects_confirm_reset_message">%1$s шынымен қайта орнатқыңыз келе ме\?</string><!--Are you sure you want to reset %1$s\?-->
+    <string name="projects_confirm_reset_confirm">Қайта орнату</string><!--Reset-->
+    <string name="projects_confirm_remove_acctmgr_title">Тіркелгіні реттеушіні ажырату</string><!--Disable account manager-->
+    <string name="projects_confirm_remove_acctmgr_message">%1$s пайдалануды шынымен тоқтатқыңыз келе ме\?</string><!--Are you sure you want to stop using %1$s\?-->
+    <string name="projects_confirm_remove_acctmgr_confirm">Ажырату</string><!--Disable-->
+
+<!-- tasks tab strings -->
+    <string name="tasks_header_name">Тапсырма атауы:</string><!--Task Name:-->
+    <string name="tasks_header_elapsed_time">Өткен уақыт:</string><!--Elapsed time:-->
+    <string name="tasks_header_project_paused">(тоқтатылған)</string><!--(suspended)-->
+    <string name="tasks_header_deadline">Мерзімі:</string><!--Deadline:-->
+    <string name="tasks_result_new">жаңа</string><!--new-->
+    <string name="tasks_result_files_downloading">жүктеу үшін күтуде</string><!--waiting for download-->
+    <string name="tasks_result_files_downloaded">жүктеу аяқталды</string><!--download complete-->
+    <string name="tasks_result_compute_error">есептеу қатесі</string><!--computation error-->
+    <string name="tasks_result_files_uploading">жүктеп салуда</string><!--uploading-->
+    <string name="tasks_result_files_uploaded">керу жүктеу аяқталды</string><!--upload complete-->
+    <string name="tasks_result_aborted">доғарылды</string><!--aborted-->
+    <string name="tasks_result_upload_failed">кері жүктеу орындалмады</string><!--upload failed-->
+    <string name="tasks_result_overdue">overdue</string>
+    <string name="tasks_active_uninitialized">дайын</string><!--ready-->
+    <string name="tasks_active_executing">істеп тұр</string><!--running-->
+    <string name="tasks_active_suspended">тоқтатылған</string><!--suspended-->
+    <string name="tasks_active_abort_pending">тоқтатылуда</string><!--suspending-->
+    <string name="tasks_active_quit_pending">тоқтатылуда</string><!--suspending-->
+    <string name="tasks_custom_suspended_via_gui">тоқтатылған</string><!--suspended-->
+    <string name="tasks_custom_project_suspended_via_gui">жоба тоқтатылған</string><!--project suspended-->
+    <string name="tasks_custom_ready_to_report">есеп беру үшін дайын</string><!--ready to report-->
+    <string name="tasks_cmd_pause_task">Тапсырманы кідірту</string><!--Pause Task-->
+    <string name="tasks_cmd_resume_task">Тапсырманы жалғастыру</string><!--Resume Task-->
+    <string name="tasks_cmd_delete_task">Тапсырманы жою</string><!--Delete Task-->
+
+<!-- confirmation dialog -->
+    <string name="confirm_abort_task_title">Тапсырма доғарылсын ба?</string><!--Abort task?-->
+    <string name="confirm_abort_task_message">Тапсырманы доғару:</string><!--Abort task:-->
+    <string name="confirm_abort_task_confirm">Доғару</string><!--Abort-->
+    <string name="confirm_cancel">Бас тарту</string><!--Cancel-->
+    <string name="confirm_image_desc">Растау тілқатысуы</string><!--Confirmation dialog-->
+
+<!-- transfers tab strings -->
+    <string name="trans_loading">Тасымалдауларды оқу&#8230;</string><!--Reading transfers&#8230;-->
+    <string name="trans_upload">Жүктеп салу</string><!--Upload-->
+    <string name="trans_download">Жүктеу</string><!--Download-->
+    <string name="trans_retryin">қайталау</string><!--retry in-->
+    <string name="trans_failed">орындалмады</string><!--failed-->
+    <string name="trans_suspended">тоқтатылған</string><!--suspended-->
+    <string name="trans_active">белсенді</string><!--active-->
+    <string name="trans_pending">күтуде</string><!--pending-->
+    <string name="trans_projectbackoff">жобаның кідіруі</string><!--project backoff-->
+    <string name="trans_header_name">Файл:</string><!--File:-->
+    <string name="trans_control_retry">Тасымалдауларды қайталау</string><!--Retry transfers-->
+    <string name="confirm_abort_trans_title">Тасымалдау доғарылсын ба?</string><!--Abort transfer?-->
+    <string name="confirm_abort_trans_message">Файлды доғару:</string><!--Abort File:-->
+    <string name="confirm_abort_trans_confirm">Доғару</string><!--Abort-->
+
+<!-- notices tab strings -->
+    <string name="notices_loading">Ескертпелерді оқу&#8230;</string><!--Reading notices&#8230;-->
+
+<!-- eventlog tab strings -->
+    <string name="eventlog_loading">Журнал хабарлары жүктелуде&#8230;</string><!--Loading log messages&#8230;-->
+<!-- Do not translate -->
+	<!--<string name="eventlog_client_header">Client Messages</string>-->
+<!-- Do not translate -->
+	<!--<string name="eventlog_gui_header">GUI Messages</string>-->
+    <string name="eventlog_copy_toast">Журнал аралық сақтағышқа көшірілді.</string><!--Log copied to clipboard.-->
+<!-- Not translate HTC Power To Give, Android -->
+    <string name="eventlog_email_subject">Android жүйесіндегі HTC Power To Give үшін оқиға журналы:</string><!--Event Log for HTC Power To Give on Android:-->
+
+<!-- suspend reasons -->
+    <string name="suspend_unknown">Есептеу тоқтатылды.</string><!--Computation suspended.-->
+    <string name="suspend_batteries">Есептеуді жалғастыру үшін құрылғыңызды зарядтағышқа қосыңыз.</string><!--Connect your device to a charger to continue computing.-->
+    <string name="suspend_screen_on">Есептеуді жалғастыру үшін экранды өшіріңіз.</string><!--Turn screen off to continue computing.-->
+    <string name="suspend_useractive">Пайдаланушы белсенді.</string><!--User is active.-->
+    <string name="suspend_tod">Есептеу уақыт аралығынан тыс.</string><!--Out of computation time-/frame.-->
+<!-- Not translate HTC Power To Give -->
+    <string name="suspend_bm">HTC Power To Give құрылғыңыздың тиімділігін тексеруде&#8230;</string><!--HTC Power To Give is benchmarking your device&#8230;-->
+    <string name="suspend_disksize">Дискіде бос орын жоқ.</string><!--Out of disk space.-->
+    <string name="suspend_cputhrottle">Жоспарланған ОП оңтайландыру.</string><!--Scheduled CPU throttle.-->
+    <string name="suspend_noinput">Соңғы пайдаланушы әрекеті жоқ.</string><!--No recent user activity.-->
+    <string name="suspend_delay">Іске қосу кешіктірілді.</string><!--Initialization delay.-->
+    <string name="suspend_exclusiveapp">Айрықша қолданба істеп тұр.</string><!--An exclusive app is running.-->
+    <string name="suspend_cpu">Құрылғыңыз басқа қолданбалармен бос емес.</string><!--Your device is busy with other apps.-->
+<!-- Not translate HTC Power To Give -->
+    <string name="suspend_network_quota">HTC Power To Give желінің тасымалдау шегіне жетті.</string><!--HTC Power To Give reached network transfer limit.-->
+    <string name="suspend_os">Android арқылы тоқтатылды.</string><!--Stopped by Android.-->
+    <string name="suspend_wifi">Wi-Fi желісіне қосылмаған.</string><!--Not connected to WiFi.-->
+    <string name="suspend_battery_charging">Есептеуді жалғастырудан бұрын батареяны зарядтау қажет.</string><!--Battery needs to charge before resuming computation.-->
+    <string name="suspend_battery_charging_long">Батарея заряды %1$d%% жеткен кезде есептеу жалғасады (қазір %2$d%%)</string><!--Computing will resume when battery charge reaches %1$d%% (currently %2$d%%)-->
+    <string name="suspend_battery_overheating">Батареяның суығанын күтуде</string><!--Waiting for battery to cool down-->
+    <string name="suspend_user_req">Есептеу жалғасуда&#8230;</string><!--Resuming computation&#8230;-->
+    <string name="suspend_network_user_req">қолмен.</string><!--manually.-->
+
+<!-- rpc reasons -->
+    <string name="rpcreason_userreq">Пайдаланушы сұраған</string><!--Requested by user-->
+    <string name="rpcreason_needwork">Жұмыс алу үшін</string><!--To fetch work-->
+    <string name="rpcreason_resultsdue">Аяқталған тапсырмалар туралы есеп беру үшін</string><!--To report completed tasks-->
+    <string name="rpcreason_trickleup">Қолданбадан серверге алынған қызмет хабарын жіберу үшін</string><!--To send trickle-/up message-->
+    <string name="rpcreason_acctmgrreq">Тіркелгі реттеуіші арқылы сұралған</string><!--Requested by account manager-->
+    <string name="rpcreason_init">Жобаны іске қосу</string><!--Project initialization-->
+    <string name="rpcreason_projectreq">Жоба арқылы сұралған</string><!--Requested by project-->
+    <string name="rpcreason_unknown">Белгісіз себеп</string><!--Unknown reason-->
+
+<!-- menu -->
+    <string name="menu_refresh">Жаңарту</string><!--Refresh-->
+    <string name="menu_emailto">Электрондық пошта ретінде жіберу</string><!--Send as Email-->
+    <string name="menu_copy">Аралық сақтағышқа көшіру</string><!--Copy to Clipboard-->
+    <string name="menu_eventlog">Оқиға журналы</string><!--Event Log-->
+    <string name="menu_exit">Шығу</string><!--Exit-->
+    <string name="menu_run_mode_disable">Тоқтату</string><!--Suspend-->
+    <string name="menu_run_mode_enable">Жалғастыру</string><!--Resume-->
+    <string name="menu_about">Мәлімет</string><!--About-->
+    <string name="menu_help">Анықтама</string><!--Help-->
+
+<!-- about dialog -->
+    <string name="about_button">Қайту</string><!--Return-->
+    <string name="about_title">Мәлімет</string><!--About-->
+<!-- Do not translate -->
+	<!--<string name="about_name">HTC Power To Give</string>-->
+    <string name="about_version">Нұсқа</string><!--Version-->
+<!-- Not translate HTC Power To Give, BOINC -->
+    <string name="about_name_desc">HTC, HTC логотипі және HTC Power To Give - HTC корпорациясының сауда белгілері.\n\nHTC Power To Give қолданбасы Ұлттық ғылыми қорының қаржылық қолдауымен АҚШ-тың Беркли қаласындағы Калифорния университетінде жасақталған BOINC (Berkeley Open Infrastructure for Network Computing) ашық көз бағдарламалық жасақтамасының көмегімен жабдықталған.</string><!--HTC, the HTC logo, and HTC Power To Give are trademarks of HTC Corporation.\n\nHTC Power To Give was built using BOINC (Berkeley Open Infrastructure for Network Computing), open source software developed at University of California, Berkeley, USA with funding from the National Science Foundation.-->
+    <string name="about_copyright">Copyright \u00A9 2014 HTC корпорациясы. Барлық құқықтары қорғалған.</string><!--Copyright \u00A9 2014 HTC Corporation. All Rights Reserved.-->
+    
+<!-- welcome -->
+    <string name="welcome_title">Қош келдіңіз</string><!--Welcome-->
+<!-- Not translate HTC Power To Give, Web Url -->
+    <string name="welcome_message">HTC Power To Give қолданбасына қош келдіңіз. Сіз енді әлемнің ең үлкен таратылған ерікті есептеу желісінің бір бөлігісіз.\n\nHTC Power To Give қолданбасына қатысу арқылы сіз әлдене бір қызық нәрсе жасайсыз.\n\nБұл қолданба сізге қосалқы өңдеу қуатыңызды әлемдегі барлық жобаға, оның ішінде ғылыми, қоршаған орта және медициналық зерттеулерге қосуға мүмкіндік береді, ол болашағымызға елеулі әсер етуі мүмкін.\n\nҚазір сізге бар болғаны қолдау көрсеткіңіз келген жобаларды таңдау, оларға тіркелу және телефоныңыз Wi-Fi желісіне қосылса және зарядталса - ол үлкен зерттеу жобаларының кішкентай бөліктерін қабылдай бастайды, олармен жұмыс істейді және кері жібереді.\n\nЕң соңғы жаңа HTC арналарын бақылау арқылы сіз ең соңғы жаңалықтардан хабардар боласыз, HTC Power To Give платформасы бойынша қол жетімді жаңа жобаларды анықтайсыз және ұжымның күш-жігерісіз мүмкін болмайтын зерттеулердегі таңқаларлық оқиғаларды көресіз.\n\nСондықтан, қосылыңыз және болашақтың бір бөлігі болыңыз.\n\nҚосымша ақпарат алу үшін мына веб-торапқа өтіңіз <a href="http://www.htc.com/ptg">www.htc.com/ptg/</a>.</string><!--Welcome to the HTC Power To Give app. You are now part of the world\'s largest distributed volunteer computing network.\n\nBy participating in HTC Power To Give you are doing something amazing.\n\nThis app allows you to contribute your spare processing power to projects all around the world, including scientific, environmental and medical research, which could have a profound effect on all of our futures.\n\nAll you need to do now is choose the projects you want to support, register with them, and -/ once your phone is connected to WiFi and being charged -/ it will start receiving small pieces of big research projects, works them out and sends them back.\n\nBy following the latest news on HTC\'s channels, you can keep up to date on the latest news, discover new projects available through the HTC Power To Give platform, and see the amazing developments in research that without our collective efforts wouldn\'t be possible.\n\nSo please, plug in and be a part of the future.\n\nFor more information, please visit <a href="http://www.htc.com/ptg">www.htc.com/ptg/</a>.-->
+    <string name="welcome_begin">БАСТАҢЫЗ</string><!--BEGIN-->
+    
+<!-- terms of use -->
+    <string name="terms_of_use_title">Пайдалану шарттары</string><!--Terms of Use-->
+    <string name="terms_of_use_agree">КЕЛІСЕМІН</string><!--AGREE-->
+    <string name="terms_of_use_disagree">КЕЛІСПЕЙМІН</string><!--DISAGREE-->
+    
+<!-- generic -->
+    <string name="generic_yes">ИӘ</string><!--YES-->
+    <string name="generic_no">ЖОҚ</string><!--NO-->
+
+</resources>

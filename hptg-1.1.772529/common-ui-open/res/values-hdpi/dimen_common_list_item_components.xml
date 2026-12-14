@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<resources>
+
+    <!-- Sense 4.0 start -->
+    <dimen name="htc_list_item_height">96px</dimen>
+    <dimen name="htc_list_item_height_auto_motive">120px</dimen>
+    <dimen name="htc_list_item_height_popup_menu">84px</dimen>
+    <dimen name="htc_list_item_divider_height">2px</dimen>
+        <dimen name="htc_list_item_bottom_body_text_top_margin">8px</dimen>
+        <dimen name="htc_list_item_bottom_body_text_bottom_margin">8px</dimen>
+        <dimen name="htc_list_item_color_bar_width">9px</dimen>
+    <dimen name="htc_list_item_color_bar_bold_width">12px</dimen>
+        <dimen name="htc_list_item_color_icon_left_margin">8px</dimen>
+        <dimen name="htc_list_item_color_icon_component_width">94px</dimen>
+        <dimen name="htc_list_item_color_icon_size">64px</dimen>
+        <dimen name="htc_list_item_image_icon_left_margin">12px</dimen>
+        <dimen name="htc_list_item_image_component_width">94px</dimen>
+    <dimen name="htc_list_item_indicator_left_shift">2px</dimen>
+    <dimen name="htc_list_item_notification_ball_dimen">38px</dimen>
+    <dimen name="htc_list_item_notification_indicator_dimen">38px</dimen>
+    <dimen name="htc_list_item_stock_board_text_right_margin">5px</dimen>
+    <dimen name="htc_list_item_stock_board_top_down_margin">5px</dimen>
+    <dimen name="htc_list_item_stock_board_front_text_right_margin">8px</dimen>
+    <dimen name="htc_list_item_stock_board_right_margin">8px</dimen>
+    <!-- Sense 4.0 end -->    
+        
+        <dimen name="htc_list_item_quick_contacts_size">74px</dimen>
+        <dimen name="htc_list_item_quick_contacts_img_size">44px</dimen>
+        <dimen name="htc_list_item_stamp_right_margin">8px</dimen>
+        <dimen name="htc_list_item_text_right_margin">8px</dimen>
+        <dimen name="htc_list_item_text_left_margin">14px</dimen>
+        <dimen name="htc_list_item_small_badge_size">36px</dimen>
+        <dimen name="htc_list_item_small_badges_right_margin">8px</dimen>
+        <dimen name="htc_list_item_small_badge_positionY">5px</dimen>
+        <dimen name="htc_list_item_head_control_left_margin">14px</dimen>
+        <dimen name="htc_list_item_control_right_margin">-4px</dimen>
+        <dimen name="htc_list_item_control_left_margin">8px</dimen>
+        <dimen name="htc_list_item_bottom_body_text_right_margin">8px</dimen>
+        <dimen name="htc_list_item_mail_checkbox_top_margin">2px</dimen>
+        <dimen name="htc_list_item_mail_checkbox_left_margin">14px</dimen>
+	<dimen name="htc_list_item_single_text_top_margin">24px</dimen>
+	<dimen name="htc_list_item_single_text_bottom_margin">6px</dimen>
+	
+</resources>

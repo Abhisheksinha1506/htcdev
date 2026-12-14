@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <array name="htcfastscroller_drawables">
+        <!-- Vertical Style -->
+        <item>@drawable/common_scroller</item>                                 <!-- 0 -->
+        <item>@drawable/common_scroller_grip</item>                            <!-- 1 -->
+        <item>@drawable/common_dialogbox_full_dark</item>                      <!-- 2 -->
+
+        <!-- Automotive Vertical Style -->
+        <item>@drawable/automotive_common_scroller</item>                      <!-- 3 -->
+        <item>@drawable/automotive_common_scroller_grip</item>                 <!-- 4 -->
+    </array>
+</resources>

@@ -1,0 +1,375 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- This file is part of BOINC. http://boinc.berkeley.edu Copyright (C) 2012 University of California  BOINC is free software; you can redistribute it and/or modify it under the terms of the GNU Lesser General Public License as published by the Free Software Foundation, either version 3 of the License, or (at your option) any later version.  BOINC is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the GNU Lesser General Public License for more details.  You should have received a copy of the GNU Lesser General Public License along with BOINC.  If not, see <http://www.gnu.org/licenses/>. -->
+<resources>
+<!-- Do not translate -->
+	<!--<string name="app_name">HTC Power To Give</string>-->
+<!-- Do not translate -->
+	<!--<string name="app_name_in_launcher">Power To Give</string>-->
+
+<!-- generic. used by multiple Activities/tabs -->
+    <string name="generic_loading">Memuat! Harap tunggu&#8230;</string><!--Loading! Please wait&#8230;-->
+
+<!-- attach project -->
+<!-- project list -->
+    <string name="attachproject_list_header">Pilih proyek</string><!--Choose a project-->
+    <string name="attachproject_list_manual_button">Tambahkan proyek dengan URL</string><!--Add project by URL-->
+    <string name="attachproject_list_manual_dialog_title">Masukkan URL proyek</string><!--Enter project URL-->
+    <string name="attachproject_list_manual_dialog_button">Tambahkan proyek</string><!--Add project-->
+    <string name="attachproject_list_manual_no_url">Masukkan URL proyek</string><!--Please enter project URL-->
+    <string name="attachproject_list_acctmgr_button">Tambahkan manajer akun</string><!--Add account manager-->
+    <string name="attachproject_list_no_internet">Tak ada sbngn Intrnt</string><!--No Internet connection-->
+
+<!-- project login -->
+    <string name="attachproject_login_loading">Menghubungi server proyek&#8230;</string><!--Contacting project server&#8230;-->
+    <string name="attachproject_login_image_description">Logo proyek.</string><!--Project logo.-->
+    <string name="attachproject_login_header_general_area">Area umum:</string><!--General area:-->
+    <string name="attachproject_login_header_specific_area">Area khusus:</string><!--Specific area:-->
+    <string name="attachproject_login_header_description">Uraian</string><!--Description-->
+    <string name="attachproject_login_header_categories">Kategori</string><!--Categories-->
+    <string name="attachproject_login_header_home">Layar Utama:</string><!--Home:-->
+    <string name="attachproject_login_header_url">Situs web:</string><!--Website:-->
+    <string name="attachproject_login_header_platform">Android:</string><!--Android:-->
+    <string name="attachproject_login_platform_supported">Jenis perangkat didukung oleh proyek ini</string><!--Device type is supported by this project-->
+    <string name="attachproject_login_platform_not_supported">Perangkat tidak didukung oleh proyek ini</string><!--Device is not supported by this project-->
+    <string name="attachproject_login_category_terms_of_use">Persyaratan penggunaan untuk</string><!--Terms of use for-->
+    <string name="attachproject_login_accept_terms_of_use">Dengan membuat akun dengan proyek ini, Anda menerima persyaratan penggunaan yang ditampilkan di atas.</string><!--By creating an account with this project, you accept the terms of use as shown above.-->
+    <string name="attachproject_login_category_login">Masuk dengan akun yang ada</string><!--Sign in with existing account-->
+    <string name="attachproject_login_header_id_email">Email</string><!--Email-->
+    <string name="attachproject_login_header_id_name">Nama</string><!--Name-->
+    <string name="attachproject_login_header_id_username">Nama Pengguna</string><!--Username-->
+    <string name="attachproject_login_header_pwd">Sandi</string><!--Password-->
+<!-- ex. New to Einstein project?-->
+    <string name="attachproject_login_category_creation">Baru dengan</string><!--New to -->
+    <string name="attachproject_login_header_creation_enabled">Daftarkan sebuah akun untuk berpartisipasi:</string><!--Register an account to participate:-->
+    <string name="attachproject_login_header_creation_client_disabled">Kunjungi situs web proyek untuk membuat akun:</string><!--Visit project website to create an account:-->
+    <string name="attachproject_login_header_creation_disabled">Proyek sekarang tidak mengizinkan pembuatan akun baru!</string><!--Project does currently not allow creation of new accounts!-->
+    <string name="attachproject_login_button_registration">Daftarkan</string><!--Register-->
+    <string name="attachproject_login_button_login">Masuk</string><!--Sign in-->
+    <string name="attachproject_login_button_forgotpw">Lupa Sandi</string><!--Forgot Password-->
+    <string name="attachproject_login_error_toast">Gagal menghubungi proyek!</string><!--Contacting project failed!-->
+    <string name="attachproject_login_attached">Dilampirkan</string><!--Attached-->
+<!-- project registration -->
+<!-- ex. Account registration for Einstein project?-->
+    <string name="attachproject_registration_header">Pendaftaran akun untuk</string><!--Account registration for -->
+    <string name="attachproject_registration_header_url">Proyek</string><!--Project-->
+    <string name="attachproject_registration_header_email">Email</string><!--Email-->
+    <string name="attachproject_registration_header_username">Nama</string><!--Name-->
+    <string name="attachproject_registration_header_teamname">Tim</string><!--Team-->
+    <string name="attachproject_registration_header_pwd">Sandi</string><!--Password-->
+<!-- Retype password -->
+    <string name="attachproject_registration_header_pwd_confirm">Ketik ulang</string><!--Retype-->
+<!-- Create account -->
+    <string name="attachproject_registration_button">Buat</string><!--Create-->
+<!-- account manager -->
+    <string name="attachproject_acctmgr_header">Tambahkan manajer akun</string><!--Add account manager-->
+    <string name="attachproject_acctmgr_header_url">URL</string><!--URL-->
+    <string name="attachproject_acctmgr_header_name">Pengguna</string><!--User-->
+    <string name="attachproject_acctmgr_header_pwd">Sandi</string><!--Password-->
+    <string name="attachproject_acctmgr_header_pwd_confirm">Ketik ulang</string><!--Retype-->
+    <string name="attachproject_acctmgr_button">Tambahkan</string><!--Add-->
+<!-- error strings -->
+    <string name="attachproject_error_wrong_name">Pengguna tidak ditemukan</string><!--User not found-->
+    <string name="attachproject_error_short_pwd">Sandi terlalu pendek</string><!--Password too short-->
+    <string name="attachproject_error_no_internet">Sambungan gagal</string><!--Connection failure-->
+    <string name="attachproject_error_pwd_no_match">Sandi tidak cocok</string><!--Passwords do not match-->
+    <string name="attachproject_error_no_url">Masukkan URL</string><!--Please enter URL-->
+    <string name="attachproject_error_no_email">Masukkan alamat Email</string><!--Please enter Email address-->
+    <string name="attachproject_error_no_pwd">Masukkan sandi</string><!--Please enter a password-->
+    <string name="attachproject_error_no_name">Masukkan nama pengguna</string><!--Please enter user name-->
+    <string name="attachproject_error_unknown">gagal</string><!--failed-->
+    <string name="attachproject_error_bad_username">Nama pengguna ditolak</string><!--User name refused-->
+    <string name="attachproject_error_email_in_use">Email sudah dipakai</string><!--Email is already in use-->
+    <string name="attachproject_error_project_down">Proyek sedang offline</string><!--Project is offline-->
+    <string name="attachproject_error_email_bad_syntax">Email ditolak</string><!--Email refused-->
+    <string name="attachproject_error_bad_pwd">Sandi ditolak</string><!--Password refused-->
+    <string name="attachproject_error_creation_disabled">Pembuatan akun dinonaktifkan pada proyek ini</string><!--Account creation is disabled on this project-->
+    <string name="attachproject_error_invalid_url">URL tidak valid</string><!--Invalid URL-->
+<!-- working activity -->
+    <string name="attachproject_working_back_button">Kembali</string><!--Back-->
+    <string name="attachproject_working_finish_button">Selesai</string><!--Finish-->
+    <string name="attachproject_working_check_desc">Berhasil</string><!--Successful-->
+    <string name="attachproject_working_failed_desc">Gagal</string><!--Failed-->
+    <string name="attachproject_working_ongoing">&#8230;</string>
+    <string name="attachproject_working_finished">.</string>
+    <string name="attachproject_working_description">:</string>
+    <string name="attachproject_working_connect">Sambungkan</string><!--Connect-->
+    <string name="attachproject_working_verify">Verifikasi akun</string><!--Verify account-->
+    <string name="attachproject_working_register">Daftarkan akun</string><!--Register account-->
+    <string name="attachproject_working_login">Masuk</string><!--Log in-->
+    <string name="attachproject_working_acctmgr">Tambahkan manajer akun</string><!--Add account manager-->
+    <string name="attachproject_working_acctmgr_sync">Sinkronkan</string><!--Synchronize-->
+
+<!-- tab names -->
+    <string name="tab_status">Status</string><!--Status-->
+    <string name="tab_projects">Proyek</string><!--Projects-->
+    <string name="tab_tasks">Tugas</string><!--Tasks-->
+    <string name="tab_transfers">Transfer</string><!--Transfers-->
+    <string name="tab_preferences">Preferensi</string><!--Preferences-->
+    <string name="tab_notices">Pemberitahuan</string><!--Notices-->
+    <string name="tab_desc">Navigasi</string><!--Navigation-->
+
+<!-- status strings -->
+    <string name="status_running">Menghitung</string><!--Computing-->
+    <string name="status_running_long">Terima kasih atas partisipasi Anda.</string><!--Thank you for participating.-->
+    <string name="status_paused">Ditangguhkan</string><!--Suspended-->
+    <string name="status_idle">Tidak ada yang dapat dilakukan</string><!--Nothing to do-->
+    <string name="status_idle_long">Menunggu tugas&#8230;</string><!--Waiting for tasks&#8230;-->
+    <string name="status_computing_disabled">Ditangguhkan</string><!--Suspended-->
+    <string name="status_computing_disabled_long">Tekan untuk melanjutkan kembali jaringan dan komputasi.</string><!--Press play to resume network and computation.-->
+    <string name="status_launching">Memulai&#8230;</string><!--Starting&#8230;-->
+    <string name="status_noproject">Pilih proyek yang Anda akan berpartisipasi.</string><!--Choose a project to participate in.-->
+    <string name="status_closing">Menutup&#8230;</string><!--Closing&#8230;-->
+    <string name="status_benchmarking">Tolok ukur&#8230;</string><!--Benchmarking&#8230;-->
+    <string name="status_image_description">gambar proyek</string><!--project image-->
+    <string name="status_task_paused">Tugas ditangguhkan.</string><!--Tasks suspended.-->
+    <string name="status_task_idle">Tidak ada yang dapat dilakukan.</string><!--Nothing to do.-->
+    <string name="status_task_computing_disabled">Tugas ditangguhkan.</string><!--Tasks suspended.-->
+    
+<!-- preferences tab strings -->
+    <string name="prefs_loading">Membaca preferensi&#8230;</string><!--Reading preferences&#8230;-->
+    <string name="prefs_submit_button">Simpan</string><!--Save-->
+    <string name="prefs_dialog_title">Masukkan nilai baru</string><!--Enter new value-->
+    <string name="prefs_dialog_title_selection">Pilih</string><!--Select-->
+    <string name="prefs_category_general">Umum</string><!--General-->
+    <string name="prefs_category_network">Jaringan</string><!--Network-->
+    <string name="prefs_category_power">Daya</string><!--Power-->
+    <string name="prefs_category_cpu">CPU</string><!--CPU-->
+    <string name="prefs_category_storage">Penyimpanan</string><!--Storage-->
+    <string name="prefs_category_memory">Memori</string><!--Memory-->
+    <string name="prefs_category_debug">Debug</string><!--Debug-->
+    <string name="prefs_show_advanced_header">Tampilkan preferensi dan kontrol lanjutan&#8230;</string><!--Show advanced preferences and controls&#8230;-->
+    <string name="prefs_suspend_when_screen_on">Jeda komputasi ketika layar menyala</string><!--Pause computation when screen is on-->
+	<string name="prefs_stationary_device_mode_header">Mode perangkat stasioner</string><!--Stationary device mode-->
+	<string name="prefs_stationary_device_mode_description">Mengizinkan komputasi dengan mengabaikan preferensi Daya. Hanya tersedia jika perangkat tidak mempunyai baterai.</string><!--Allows computation regardless of Power preferences. Only enable if device does not have a battery.-->
+    <string name="prefs_power_source_header">Sumber daya untuk komputasi</string><!--Power sources for computation-->
+<!-- Not translate HTC Power To Give -->
+    <string name="prefs_power_source_description">Memilih sumber daya yang diizinkan untuk digunakan HTC Power To Give untuk komputasi.</string><!--Selects power sources HTC Power To Give is allowed to use for computation.-->
+    <string name="prefs_power_source_ac">Stopkontak</string><!--Wall socket-->
+    <string name="prefs_power_source_usb">Sambungan USB</string><!--USB connection-->
+    <string name="prefs_power_source_wireless">Pengisi daya nirkabel</string><!--Wireless charger-->
+    <string name="prefs_power_source_battery">Baterai</string><!--Battery-->
+    <string name="battery_charge_min_pct_header">Tingkat baterai min.</string><!--Min. battery level-->
+<!-- Not translate HTC Power To Give -->
+    <string name="battery_charge_min_pct_description">HTC Power To Give menangguhkan komputasi di bawah tingkat pengisian baterai yang ditentukan.</string><!--HTC Power To Give suspends computation below defined battery charge level.-->
+    <string name="battery_temperature_max_header">Suhu baterai maks.</string><!--Max. battery temperature-->
+<!-- Not translate HTC Power To Give -->
+    <string name="battery_temperature_max_description">HTC Power To Give menangguhkan komputasi di atas suhu baterai yang ditentukan. Direkomendasikan untuk tidak mengubah nilai ini.</string><!--HTC Power To Give suspends computation above defined battery temperature. It is not recommended to change this value.-->
+    <string name="prefs_disk_max_pct_header">Ruang penyimpanan maks. yang digunakan</string><!--Max. used storage space-->
+<!-- Not translate HTC Power To Give -->
+    <string name="prefs_disk_max_pct_description">Berapa persen ruang penyimpanan ruang perangkat Anda yang diizinkan untuk digunakan HTC Power To Give?</string><!--How many percent of your device\'s storage space is HTC Power To Give allowed to use?-->
+    <string name="prefs_disk_min_free_gb_header">Penyimpanan cadangan min</string><!--Min. spare storage-->
+    <string name="prefs_disk_min_free_gb_description">Seberapa besar ruang penyimpanan perangkat Anda harus tetap bebas?</string><!--How much of your device\'s storage space shall stay free?-->
+    <string name="prefs_disk_access_interval_header">Interval akses</string><!--Access interval-->
+    <string name="prefs_disk_access_interval_description">Menyarankan interval di antara pengaksesan disk</string><!--Suggests an interval between disk accesses-->
+    <string name="prefs_network_daily_xfer_limit_mb_header">Batas transfer harian</string><!--Daily transfer limit-->
+<!-- Not translate HTC Power To Give -->
+    <string name="prefs_network_daily_xfer_limit_mb_description">Membatasi lalu lintas data harian yang disebabkan oleh HTC Power To Give.</string><!--Limits the daily data traffic caused by HTC Power To Give.-->
+    <string name="prefs_network_wifi_only_header">Mentransfer tugas pada Wi-Fi saja</string><!--Transfer tasks on WiFi only-->
+    <string name="prefs_autostart_header">Mulai otomatis</string><!--Autostart-->
+    <string name="prefs_show_notification_header">Tampilkan pemberitahuan ketika ditangguhkan</string><!--Show notification when suspended-->
+    <string name="prefs_cpu_number_cpus_header">Core CPU terpakai</string><!--Used CPU cores-->
+<!-- Not translate HTC Power To Give -->
+    <string name="prefs_cpu_number_cpus_description">Membatasi jumlah core CPU yang digunakan HTC Power To Give untuk komputasi.</string><!--Limits the number of CPU cores HTC Power To Give uses for computation.-->
+    <string name="prefs_cpu_other_load_suspension_header">Jeda pada penggunaan CPU di atas</string><!--Pause at CPU usage above-->
+<!-- Not translate HTC Power To Give -->
+    <string name="prefs_cpu_other_load_suspension_description">Menentukan kapan HTC Power To Give menjeda komputasi karena penggunaan CPU aplikasi lainnya.</string><!--Determines when HTC Power To Give pauses computation due to other app\'s CPU usage.-->
+    <string name="prefs_cpu_time_max_header">Batas CPU</string><!--CPU limit-->
+<!-- Not translate HTC Power To Give -->
+    <string name="prefs_cpu_time_max_description">Membatasi lama CPU yang digunakan HTC Power To Give untuk komputasi.</string><!--Limits the CPU time HTC Power To Give uses for computation.-->
+    <string name="prefs_memory_max_idle_header">Batas RAM</string><!--RAM limit-->
+    <string name="prefs_memory_max_idle_description">Membatasi jumlah tugas RAM yang diizinkan untuk ditempati.</string><!--Limits the amount of RAM tasks are allowed to occupy.-->
+<!-- Do not translate -->
+	<!--<string name="prefs_client_log_flags_header">HTC Power To Give Client log flags</string>-->
+<!-- Do not translate -->
+	<!--<string name="prefs_gui_log_level_header">GUI log level</string>-->
+<!-- Do not translate -->
+	<!--<string name="prefs_gui_log_level_description">Specifies verbosity of GUI log messages.</string>-->
+<!-- Do not translate -->
+	<!--<string name="prefs_unit_mb">MB</string>-->
+<!-- Do not translate -->
+	<!--<string name="prefs_unit_gb">GB</string>-->
+<!-- Do not translate -->
+	<!--<string name="prefs_unit_pct">%</string>-->
+<!-- Do not translate -->
+	<!--<string name="prefs_unit_celcius">&#0176;C</string>-->
+<!-- seconds -->
+    <string name="prefs_unit_seconds">dtk</string><!--s-->
+    <string name="prefs_romaing_option_alert">Biaya tambahan mungkin berlaku sesuai paket data.</string><!--Additional charges may apply per data plan.-->
+<!-- preferences confirm dialog -->
+    <string name="prefs_confirm_uncheck_wifi_only_title">Peringatan biaya data</string><!--Data fee warning-->
+    <string name="prefs_confirm_uncheck_wifi_only_message">Jika Anda tidak mempunyai paket data yang tidak terbatas, Anda mungkin akan dikenai biaya tambahan oleh penyedia layanan nirkabel apabila Anda menggunakan layanan melalui sambungan jaringan seluler. Anda ingin melanjutkan?</string><!--Using this service over your mobile network connection may result in additional fees from your wireless provider if you do not have an unlimited data plan. Do you want to continue?-->
+
+<!-- projects tab strings -->
+    <string name="projects_loading">Membaca proyek&#8230;</string><!--Reading projects&#8230;-->
+    <string name="projects_add">Tambahkan proyek</string><!--Add project-->
+    <string name="projects_icon">Ikon proyek</string><!--Project icon-->
+    <string name="projects_credits_header">Kredit:</string><!--Credit:-->
+    <string name="projects_credits_host_header">(pada perangkat ini)</string><!--(on this device)-->
+    <string name="projects_credits_user_header">(total)</string><!--(total)-->
+<!-- project status strings -->
+    <string name="projects_status_suspendedviagui">Ditangguhkan oleh pengguna</string><!--Suspended by user-->
+    <string name="projects_status_dontrequestmorework">Tidak akan mendapatkan tugas baru</string><!--Won\'t get new tasks-->
+    <string name="projects_status_ended">Proyek berakhir - OK untuk menghapus</string><!--Project ended -/ OK to remove-->
+    <string name="projects_status_detachwhendone">Akan menghapus ketika tugas selesai</string><!--Will remove when tasks done-->
+    <string name="projects_status_schedrpcpending">Permintaan penjadwal tertunda</string><!--Scheduler request pending-->
+    <string name="projects_status_schedrpcinprogress">Permintaan penjadwal sedang berlangsung</string><!--Scheduler request in progress-->
+    <string name="projects_status_trickleuppending">Pesan mengalir ke atas tertunda</string><!--Trickle up message pending-->
+    <string name="projects_status_backoff">Komunikasi dijadwalkan pada:</string><!--Communication scheduled in:-->
+<!-- project controls -->
+    <string name="projects_control_dialog_title">Perintah proyek:</string><!--Project commands:-->
+    <string name="projects_control_visit_website">Kunjungi situs web</string><!--Visit website-->
+    <string name="projects_control_update">Perbarui</string><!--Update-->
+    <string name="projects_control_remove">Hapus</string><!--Remove-->
+    <string name="projects_control_suspend">Tangguhkan</string><!--Suspend-->
+    <string name="projects_control_resume">Lanjutkan kembali</string><!--Resume-->
+    <string name="projects_control_nonewtasks">Tidak ada tugas baru</string><!--No new tasks-->
+    <string name="projects_control_allownewtasks">Izinkan tugas baru</string><!--Allow new tasks-->
+    <string name="projects_control_reset">Setel ulang</string><!--Reset-->
+    <string name="projects_control_dialog_title_acctmgr">Perintah manajer akun:</string><!--Account manager commands:-->
+    <string name="projects_control_sync_acctmgr">Sinkronkan</string><!--Synchronize-->
+    <string name="projects_control_remove_acctmgr">Nonaktifkan</string><!--Disable-->
+<!-- project confirm dialog -->
+    <string name="projects_confirm_detach_title">Hapus proyek?</string><!--Remove project?-->
+<!-- Not translate HTC Power To Give -->
+    <string name="projects_confirm_detach_message">Anda yakin ingin menghapus %1$s dari HTC Power To Give?</string><!--Are you sure you want to remove %1$s from HTC Power To Give?-->
+    <string name="projects_confirm_detach_confirm">Hapus</string><!--Remove-->
+    <string name="projects_confirm_reset_title">Setel ulang proyek</string><!--Reset project-->
+    <string name="projects_confirm_reset_message">Anda yakin ingin menyetel ulang %1$s\?</string><!--Are you sure you want to reset %1$s\?-->
+    <string name="projects_confirm_reset_confirm">Setel ulang</string><!--Reset-->
+    <string name="projects_confirm_remove_acctmgr_title">Nonaktifkan manajer akun</string><!--Disable account manager-->
+    <string name="projects_confirm_remove_acctmgr_message">Anda yakin ingin berhenti menggunakan %1$s\?</string><!--Are you sure you want to stop using %1$s\?-->
+    <string name="projects_confirm_remove_acctmgr_confirm">Nonaktifkan</string><!--Disable-->
+
+<!-- tasks tab strings -->
+    <string name="tasks_header_name">Nama Tugas:</string><!--Task Name:-->
+    <string name="tasks_header_elapsed_time">Waktu yang telah dilalui:</string><!--Elapsed time:-->
+    <string name="tasks_header_project_paused">(ditangguhkan)</string><!--(suspended)-->
+    <string name="tasks_header_deadline">Tenggat waktu:</string><!--Deadline:-->
+    <string name="tasks_result_new">baru</string><!--new-->
+    <string name="tasks_result_files_downloading">menunggu untuk mengunduh</string><!--waiting for download-->
+    <string name="tasks_result_files_downloaded">unduhan selesai</string><!--download complete-->
+    <string name="tasks_result_compute_error">kesalahan komputasi</string><!--computation error-->
+    <string name="tasks_result_files_uploading">mengunggah</string><!--uploading-->
+    <string name="tasks_result_files_uploaded">unggahan selesai</string><!--upload complete-->
+    <string name="tasks_result_aborted">dibatalkan</string><!--aborted-->
+    <string name="tasks_result_upload_failed">unggahan gagal</string><!--upload failed-->
+    <string name="tasks_result_overdue">overdue</string>
+    <string name="tasks_active_uninitialized">siap</string><!--ready-->
+    <string name="tasks_active_executing">berjalan</string><!--running-->
+    <string name="tasks_active_suspended">ditangguhkan</string><!--suspended-->
+    <string name="tasks_active_abort_pending">menangguhkan</string><!--suspending-->
+    <string name="tasks_active_quit_pending">menangguhkan</string><!--suspending-->
+    <string name="tasks_custom_suspended_via_gui">ditangguhkan</string><!--suspended-->
+    <string name="tasks_custom_project_suspended_via_gui">proyek ditangguhkan</string><!--project suspended-->
+    <string name="tasks_custom_ready_to_report">siap untuk melaporkan</string><!--ready to report-->
+    <string name="tasks_cmd_pause_task">Jeda Tugas</string><!--Pause Task-->
+    <string name="tasks_cmd_resume_task">Lanjutkan Tugas Kembali</string><!--Resume Task-->
+    <string name="tasks_cmd_delete_task">Hapus Tugas</string><!--Delete Task-->
+
+<!-- confirmation dialog -->
+    <string name="confirm_abort_task_title">Batalkan tugas?</string><!--Abort task?-->
+    <string name="confirm_abort_task_message">Batalkan tugas:</string><!--Abort task:-->
+    <string name="confirm_abort_task_confirm">Batalkan</string><!--Abort-->
+    <string name="confirm_cancel">Batal</string><!--Cancel-->
+    <string name="confirm_image_desc">Dialog konfirmasi</string><!--Confirmation dialog-->
+
+<!-- transfers tab strings -->
+    <string name="trans_loading">Membaca transfer&#8230;</string><!--Reading transfers&#8230;-->
+    <string name="trans_upload">Unggah</string><!--Upload-->
+    <string name="trans_download">Unduh</string><!--Download-->
+    <string name="trans_retryin">coba lagi dalam</string><!--retry in-->
+    <string name="trans_failed">gagal</string><!--failed-->
+    <string name="trans_suspended">ditangguhkan</string><!--suspended-->
+    <string name="trans_active">aktif</string><!--active-->
+    <string name="trans_pending">tertunda</string><!--pending-->
+    <string name="trans_projectbackoff">proyek tertunda</string><!--project backoff-->
+    <string name="trans_header_name">Berkas:</string><!--File:-->
+    <string name="trans_control_retry">Coba lagi mentransfer</string><!--Retry transfers-->
+    <string name="confirm_abort_trans_title">Batalkan transfer?</string><!--Abort transfer?-->
+    <string name="confirm_abort_trans_message">Batalkan Berkas:</string><!--Abort File:-->
+    <string name="confirm_abort_trans_confirm">Batalkan</string><!--Abort-->
+
+<!-- notices tab strings -->
+    <string name="notices_loading">Membaca pemberitahuan&#8230;</string><!--Reading notices&#8230;-->
+
+<!-- eventlog tab strings -->
+    <string name="eventlog_loading">Memuat pesan log&#8230;</string><!--Loading log messages&#8230;-->
+<!-- Do not translate -->
+	<!--<string name="eventlog_client_header">Client Messages</string>-->
+<!-- Do not translate -->
+	<!--<string name="eventlog_gui_header">GUI Messages</string>-->
+    <string name="eventlog_copy_toast">Log disalin ke clipboard.</string><!--Log copied to clipboard.-->
+<!-- Not translate HTC Power To Give, Android -->
+    <string name="eventlog_email_subject">Log Kejadian untuk HTC Power To Give on Android:</string><!--Event Log for HTC Power To Give on Android:-->
+
+<!-- suspend reasons -->
+    <string name="suspend_unknown">Komputasi ditangguhkan.</string><!--Computation suspended.-->
+    <string name="suspend_batteries">Hubungkan pengisi daya ke pengisi daya untuk melanjutkan komputasi.</string><!--Connect your device to a charger to continue computing.-->
+    <string name="suspend_screen_on">Matikan layar untuk melanjutkan komputasi.</string><!--Turn screen off to continue computing.-->
+    <string name="suspend_useractive">Pengguna aktif.</string><!--User is active.-->
+    <string name="suspend_tod">Di luar batas waktu komputasi.</string><!--Out of computation time-/frame.-->
+<!-- Not translate HTC Power To Give -->
+    <string name="suspend_bm">HTC Power To Give melakukan tolok ukur pada perangkat Anda&#8230;</string><!--HTC Power To Give is benchmarking your device&#8230;-->
+    <string name="suspend_disksize">Kehabisan ruang penyimpanan disk.</string><!--Out of disk space.-->
+    <string name="suspend_cputhrottle">CPU throttle terjadwal.</string><!--Scheduled CPU throttle.-->
+    <string name="suspend_noinput">Tidak ada aktivitas pengguna terbaru.</string><!--No recent user activity.-->
+    <string name="suspend_delay">Penundaan permulaan.</string><!--Initialization delay.-->
+    <string name="suspend_exclusiveapp">Apl eksklusif sedang berjalan.</string><!--An exclusive app is running.-->
+    <string name="suspend_cpu">Perangkat sibuk dengan apl lainnya.</string><!--Your device is busy with other apps.-->
+<!-- Not translate HTC Power To Give -->
+    <string name="suspend_network_quota">HTC Power To Give mencapai batas transfer jaringan.</string><!--HTC Power To Give reached network transfer limit.-->
+    <string name="suspend_os">Dihentikan oleh Android.</string><!--Stopped by Android.-->
+    <string name="suspend_wifi">Tidak terhubung ke Wi-Fi.</string><!--Not connected to WiFi.-->
+    <string name="suspend_battery_charging">Baterai harus diisi sebelum melanjutkan komputasi.</string><!--Battery needs to charge before resuming computation.-->
+    <string name="suspend_battery_charging_long">Komputasi akan dilanjutkan ketika pengisian baterai mencapai %1$d%% (sekarang %2$d%%)</string><!--Computing will resume when battery charge reaches %1$d%% (currently %2$d%%)-->
+    <string name="suspend_battery_overheating">Menunggu baterai mendingin</string><!--Waiting for battery to cool down-->
+    <string name="suspend_user_req">Melanjutkan komputasi&#8230;</string><!--Resuming computation&#8230;-->
+    <string name="suspend_network_user_req">secara manual.</string><!--manually.-->
+
+<!-- rpc reasons -->
+    <string name="rpcreason_userreq">Diminta oleh pengguna</string><!--Requested by user-->
+    <string name="rpcreason_needwork">Untuk membaca instruksi pekerjaan</string><!--To fetch work-->
+    <string name="rpcreason_resultsdue">Untuk melaporkan tugas yang selesai</string><!--To report completed tasks-->
+    <string name="rpcreason_trickleup">Untuk mengirim pesan mengalir ke atas</string><!--To send trickle-/up message-->
+    <string name="rpcreason_acctmgrreq">Diminta oleh manajer akun</string><!--Requested by account manager-->
+    <string name="rpcreason_init">Permulaan proyek</string><!--Project initialization-->
+    <string name="rpcreason_projectreq">Diminta oleh proyek</string><!--Requested by project-->
+    <string name="rpcreason_unknown">Alasan tidak diketahui</string><!--Unknown reason-->
+
+<!-- menu -->
+    <string name="menu_refresh">Segarkan</string><!--Refresh-->
+    <string name="menu_emailto">Kirim sebagai Email</string><!--Send as Email-->
+    <string name="menu_copy">Salin ke Clipboard</string><!--Copy to Clipboard-->
+    <string name="menu_eventlog">Log Kejadian</string><!--Event Log-->
+    <string name="menu_exit">Keluar</string><!--Exit-->
+    <string name="menu_run_mode_disable">Tangguhkan</string><!--Suspend-->
+    <string name="menu_run_mode_enable">Lanjutkan kembali</string><!--Resume-->
+    <string name="menu_about">Tentang</string><!--About-->
+    <string name="menu_help">Bantuan</string><!--Help-->
+
+<!-- about dialog -->
+    <string name="about_button">Kembali</string><!--Return-->
+    <string name="about_title">Tentang</string><!--About-->
+<!-- Do not translate -->
+	<!--<string name="about_name">HTC Power To Give</string>-->
+    <string name="about_version">Versi</string><!--Version-->
+<!-- Not translate HTC Power To Give, BOINC -->
+    <string name="about_name_desc">HTC, logo HTC, dan HTC Power To Give adalah merek dagang HTC Corporation.\n\nHTC Power To Give dibangun menggunakan BOINC (Berkeley Open Infrastructure for Network Computing), perangkat lunak sumber terbuka yang dikembangkan di University of California, Berkeley, AS dengan penandaan dari National Science Foundation.</string><!--HTC, the HTC logo, and HTC Power To Give are trademarks of HTC Corporation.\n\nHTC Power To Give was built using BOINC (Berkeley Open Infrastructure for Network Computing), open source software developed at University of California, Berkeley, USA with funding from the National Science Foundation.-->
+    <string name="about_copyright">Hak cipta \u00A9 2014 HTC Corporation. Hak Cipta Dilindungi Undang-Undang.</string><!--Copyright \u00A9 2014 HTC Corporation. All Rights Reserved.-->
+    
+<!-- welcome -->
+    <string name="welcome_title">Selamat datang</string><!--Welcome-->
+<!-- Not translate HTC Power To Give, Web Url -->
+    <string name="welcome_message">Selamat Datang di Aplikasi HTC Power To Give. Anda sekarang merupakan bagian dari jaringan komputasi sukarela terdistribusi yang terbesar di dunia.\n\nDengan berpartisipasi dalam HTC Power To Give Anda melakukan sesuatu yang mengagumkan.\n\nDengan aplikasi ini Anda dapat menyumbangkan daya pemrosesan cadangan Anda ke proyek-proyek di seluruh dunia, termasuk riset ilmiah, lingkungan hidup dan medis, yang dapat berdampak sangat besar pada semua aspek masa depan kita.\n\nYang perlu Anda lakukan hanyalah memilih proyek yang ngin Anda dukung, mendaftar ke proyek tersebut, dan - setelah telepon terhubung ke Wi-Fi dan terisi - telepon akan mulai menerima bagian-bagian kecil dari proyek-proyek besar, mengerjakannya dan mengirimkannya kembali.\n\nDengan mengikuti berita terbaru di saluran HTC, Anda senantiasa dapat mengetahui berita terbaru, menemukan proyek baru yang tersedia melalui platform HTC Power To Give, dan mengetahui perkembangan yang mengagumkan dalam riset yang tidak akan terwujud tanpa upaya kolektif kita.\n\nJadi, colokkan dan jadilah bagian dari masa depan.\n\nUntuk informasi lainnya, kunjungi <a href="http://www.htc.com/ptg">www.htc.com/ptg/</a>.</string><!--Welcome to the HTC Power To Give app. You are now part of the world\'s largest distributed volunteer computing network.\n\nBy participating in HTC Power To Give you are doing something amazing.\n\nThis app allows you to contribute your spare processing power to projects all around the world, including scientific, environmental and medical research, which could have a profound effect on all of our futures.\n\nAll you need to do now is choose the projects you want to support, register with them, and -/ once your phone is connected to WiFi and being charged -/ it will start receiving small pieces of big research projects, works them out and sends them back.\n\nBy following the latest news on HTC\'s channels, you can keep up to date on the latest news, discover new projects available through the HTC Power To Give platform, and see the amazing developments in research that without our collective efforts wouldn\'t be possible.\n\nSo please, plug in and be a part of the future.\n\nFor more information, please visit <a href="http://www.htc.com/ptg">www.htc.com/ptg/</a>.-->
+    <string name="welcome_begin">MULAI</string><!--BEGIN-->
+    
+<!-- terms of use -->
+    <string name="terms_of_use_title">Persyaratan Penggunaan</string><!--Terms of Use-->
+    <string name="terms_of_use_agree">SETUJU</string><!--AGREE-->
+    <string name="terms_of_use_disagree">TIDAK SETUJU</string><!--DISAGREE-->
+    
+<!-- generic -->
+    <string name="generic_yes">YA</string><!--YES-->
+    <string name="generic_no">TIDAK</string><!--NO-->
+
+</resources>

@@ -1,0 +1,375 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- This file is part of BOINC. http://boinc.berkeley.edu Copyright (C) 2012 University of California  BOINC is free software; you can redistribute it and/or modify it under the terms of the GNU Lesser General Public License as published by the Free Software Foundation, either version 3 of the License, or (at your option) any later version.  BOINC is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the GNU Lesser General Public License for more details.  You should have received a copy of the GNU Lesser General Public License along with BOINC.  If not, see <http://www.gnu.org/licenses/>. -->
+<resources>
+<!-- Do not translate -->
+	<!--<string name="app_name">HTC Power To Give</string>-->
+<!-- Do not translate -->
+	<!--<string name="app_name_in_launcher">Power To Give</string>-->
+
+<!-- generic. used by multiple Activities/tabs -->
+    <string name="generic_loading">読み込んでいます! お待ちください&#8230;</string><!--Loading! Please wait&#8230;-->
+
+<!-- attach project -->
+<!-- project list -->
+    <string name="attachproject_list_header">プロジェクトの選択</string><!--Choose a project-->
+    <string name="attachproject_list_manual_button">URL でプロジェクトを追加</string><!--Add project by URL-->
+    <string name="attachproject_list_manual_dialog_title">プロジェクトの URL を入力</string><!--Enter project URL-->
+    <string name="attachproject_list_manual_dialog_button">プロジェクトを追加</string><!--Add project-->
+    <string name="attachproject_list_manual_no_url">プロジェクトの URL を入力してください</string><!--Please enter project URL-->
+    <string name="attachproject_list_acctmgr_button">アカウント マネージャを追加</string><!--Add account manager-->
+    <string name="attachproject_list_no_internet">インターネット接続なし</string><!--No Internet connection-->
+
+<!-- project login -->
+    <string name="attachproject_login_loading">プロジェクトのサーバーにログインしています&#8230;</string><!--Contacting project server&#8230;-->
+    <string name="attachproject_login_image_description">プロジェクト ロゴ</string><!--Project logo.-->
+    <string name="attachproject_login_header_general_area">一般エリア:</string><!--General area:-->
+    <string name="attachproject_login_header_specific_area">特定エリア:</string><!--Specific area:-->
+    <string name="attachproject_login_header_description">説明</string><!--Description-->
+    <string name="attachproject_login_header_categories">分類項目</string><!--Categories-->
+    <string name="attachproject_login_header_home">ホーム:</string><!--Home:-->
+    <string name="attachproject_login_header_url">ウェブサイト:</string><!--Website:-->
+    <string name="attachproject_login_header_platform">Android:</string><!--Android:-->
+    <string name="attachproject_login_platform_supported">デバイスタイプはこのプロジェクトでサポートされています</string><!--Device type is supported by this project-->
+    <string name="attachproject_login_platform_not_supported">デバイスはこのプロジェクトでサポートされていません</string><!--Device is not supported by this project-->
+    <string name="attachproject_login_category_terms_of_use">使用条件</string><!--Terms of use for-->
+    <string name="attachproject_login_accept_terms_of_use">このプロジェクトでアカウントを作成すると、下記の使用条件に同意したものとみなされます。</string><!--By creating an account with this project, you accept the terms of use as shown above.-->
+    <string name="attachproject_login_category_login">既存のアカウントでサインイン</string><!--Sign in with existing account-->
+    <string name="attachproject_login_header_id_email">電子メール</string><!--Email-->
+    <string name="attachproject_login_header_id_name">名前</string><!--Name-->
+    <string name="attachproject_login_header_id_username">ユーザー名</string><!--Username-->
+    <string name="attachproject_login_header_pwd">パスワード</string><!--Password-->
+<!-- ex. New to Einstein project?-->
+    <string name="attachproject_login_category_creation">このプロジェクトを詳しく知りたい?</string><!--New to -->
+    <string name="attachproject_login_header_creation_enabled">参加するにはアカウント登録が必要です:</string><!--Register an account to participate:-->
+    <string name="attachproject_login_header_creation_client_disabled">プロジェクトのウェブサイトを開いてアカウントを作成してください:</string><!--Visit project website to create an account:-->
+    <string name="attachproject_login_header_creation_disabled">このプロジェクトは新しいアカウントの作成を受け付けていません!</string><!--Project does currently not allow creation of new accounts!-->
+    <string name="attachproject_login_button_registration">登録</string><!--Register-->
+    <string name="attachproject_login_button_login">サインイン</string><!--Sign in-->
+    <string name="attachproject_login_button_forgotpw">パスワードを忘れた場合</string><!--Forgot Password-->
+    <string name="attachproject_login_error_toast">プロジェクトにログインできませんでした。</string><!--Contacting project failed!-->
+    <string name="attachproject_login_attached">添付</string><!--Attached-->
+<!-- project registration -->
+<!-- ex. Account registration for Einstein project?-->
+    <string name="attachproject_registration_header">このプロジェクトのためアカウント登録:</string><!--Account registration for -->
+    <string name="attachproject_registration_header_url">プロジェクト</string><!--Project-->
+    <string name="attachproject_registration_header_email">電子メール</string><!--Email-->
+    <string name="attachproject_registration_header_username">名前</string><!--Name-->
+    <string name="attachproject_registration_header_teamname">チーム</string><!--Team-->
+    <string name="attachproject_registration_header_pwd">パスワード</string><!--Password-->
+<!-- Retype password -->
+    <string name="attachproject_registration_header_pwd_confirm">再入力</string><!--Retype-->
+<!-- Create account -->
+    <string name="attachproject_registration_button">作成</string><!--Create-->
+<!-- account manager -->
+    <string name="attachproject_acctmgr_header">アカウント マネージャを追加</string><!--Add account manager-->
+    <string name="attachproject_acctmgr_header_url">URL</string><!--URL-->
+    <string name="attachproject_acctmgr_header_name">ユーザー</string><!--User-->
+    <string name="attachproject_acctmgr_header_pwd">パスワード</string><!--Password-->
+    <string name="attachproject_acctmgr_header_pwd_confirm">再入力</string><!--Retype-->
+    <string name="attachproject_acctmgr_button">追加</string><!--Add-->
+<!-- error strings -->
+    <string name="attachproject_error_wrong_name">ユーザーが見つかりません</string><!--User not found-->
+    <string name="attachproject_error_short_pwd">パスワードが短すぎます</string><!--Password too short-->
+    <string name="attachproject_error_no_internet">接続できませんでした</string><!--Connection failure-->
+    <string name="attachproject_error_pwd_no_match">パスワードが一致しません</string><!--Passwords do not match-->
+    <string name="attachproject_error_no_url">URL を入力してください</string><!--Please enter URL-->
+    <string name="attachproject_error_no_email">メール アドレスを入力してください</string><!--Please enter Email address-->
+    <string name="attachproject_error_no_pwd">パスワードを入力してください</string><!--Please enter a password-->
+    <string name="attachproject_error_no_name">ユーザー名を入力してください</string><!--Please enter user name-->
+    <string name="attachproject_error_unknown">失敗</string><!--failed-->
+    <string name="attachproject_error_bad_username">ユーザー名が拒否されました</string><!--User name refused-->
+    <string name="attachproject_error_email_in_use">メールは既に使用されています</string><!--Email is already in use-->
+    <string name="attachproject_error_project_down">プロジェクトはオフラインです</string><!--Project is offline-->
+    <string name="attachproject_error_email_bad_syntax">メールが拒否されました</string><!--Email refused-->
+    <string name="attachproject_error_bad_pwd">パスワードが拒否されました</string><!--Password refused-->
+    <string name="attachproject_error_creation_disabled">このプロジェクトでアカウント作成は無効になっています</string><!--Account creation is disabled on this project-->
+    <string name="attachproject_error_invalid_url">無効な URL</string><!--Invalid URL-->
+<!-- working activity -->
+    <string name="attachproject_working_back_button">戻る</string><!--Back-->
+    <string name="attachproject_working_finish_button">完了</string><!--Finish-->
+    <string name="attachproject_working_check_desc">成功</string><!--Successful-->
+    <string name="attachproject_working_failed_desc">失敗</string><!--Failed-->
+    <string name="attachproject_working_ongoing">&#8230;</string>
+    <string name="attachproject_working_finished">.</string>
+    <string name="attachproject_working_description">:</string>
+    <string name="attachproject_working_connect">接続</string><!--Connect-->
+    <string name="attachproject_working_verify">アカウントの確認</string><!--Verify account-->
+    <string name="attachproject_working_register">アカウントの登録</string><!--Register account-->
+    <string name="attachproject_working_login">ログイン</string><!--Log in-->
+    <string name="attachproject_working_acctmgr">アカウント マネージャを追加</string><!--Add account manager-->
+    <string name="attachproject_working_acctmgr_sync">同期</string><!--Synchronize-->
+
+<!-- tab names -->
+    <string name="tab_status">状態</string><!--Status-->
+    <string name="tab_projects">プロジェクト</string><!--Projects-->
+    <string name="tab_tasks">タスク</string><!--Tasks-->
+    <string name="tab_transfers">転送</string><!--Transfers-->
+    <string name="tab_preferences">環境設定</string><!--Preferences-->
+    <string name="tab_notices">注意</string><!--Notices-->
+    <string name="tab_desc">ナビ</string><!--Navigation-->
+
+<!-- status strings -->
+    <string name="status_running">処理中</string><!--Computing-->
+    <string name="status_running_long">ご参加ありがとうございます。</string><!--Thank you for participating.-->
+    <string name="status_paused">保留中</string><!--Suspended-->
+    <string name="status_idle">アイドル中</string><!--Nothing to do-->
+    <string name="status_idle_long">タスク待ち&#8230;</string><!--Waiting for tasks&#8230;-->
+    <string name="status_computing_disabled">保留中</string><!--Suspended-->
+    <string name="status_computing_disabled_long">[再生] を押してネットワークと処理を再開。</string><!--Press play to resume network and computation.-->
+    <string name="status_launching">開始しています&#8230;</string><!--Starting&#8230;-->
+    <string name="status_noproject">参加するプロジェクトを選択してください。</string><!--Choose a project to participate in.-->
+    <string name="status_closing">終了しています&#8230;</string><!--Closing&#8230;-->
+    <string name="status_benchmarking">ベンチマーク中&#8230;</string><!--Benchmarking&#8230;-->
+    <string name="status_image_description">プロジェクト イメージ</string><!--project image-->
+    <string name="status_task_paused">タスクが保留されています。</string><!--Tasks suspended.-->
+    <string name="status_task_idle">アイドル中。</string><!--Nothing to do.-->
+    <string name="status_task_computing_disabled">タスクが保留されています。</string><!--Tasks suspended.-->
+    
+<!-- preferences tab strings -->
+    <string name="prefs_loading">環境設定を読み取り中&#8230;</string><!--Reading preferences&#8230;-->
+    <string name="prefs_submit_button">保存</string><!--Save-->
+    <string name="prefs_dialog_title">新しい値を入力</string><!--Enter new value-->
+    <string name="prefs_dialog_title_selection">選択</string><!--Select-->
+    <string name="prefs_category_general">一般</string><!--General-->
+    <string name="prefs_category_network">ネットワーク</string><!--Network-->
+    <string name="prefs_category_power">電源</string><!--Power-->
+    <string name="prefs_category_cpu">CPU</string><!--CPU-->
+    <string name="prefs_category_storage">ストレージ</string><!--Storage-->
+    <string name="prefs_category_memory">メモリ</string><!--Memory-->
+    <string name="prefs_category_debug">デバッグ</string><!--Debug-->
+    <string name="prefs_show_advanced_header">詳細な環境設定とコントロールを表示&#8230;</string><!--Show advanced preferences and controls&#8230;-->
+    <string name="prefs_suspend_when_screen_on">画面がオンのときには処理を停止</string><!--Pause computation when screen is on-->
+	<string name="prefs_stationary_device_mode_header">ステーショナリー デバイスモード</string><!--Stationary device mode-->
+	<string name="prefs_stationary_device_mode_description">電源設定に関係なく処理を行います。デバイスにバッテリーが残っていない場合にのみ有効です。</string><!--Allows computation regardless of Power preferences. Only enable if device does not have a battery.-->
+    <string name="prefs_power_source_header">処理用電源</string><!--Power sources for computation-->
+<!-- Not translate HTC Power To Give -->
+    <string name="prefs_power_source_description">HTC Power To Give が処理に使用できる電源を選択する。</string><!--Selects power sources HTC Power To Give is allowed to use for computation.-->
+    <string name="prefs_power_source_ac">コンセント</string><!--Wall socket-->
+    <string name="prefs_power_source_usb">USB 接続</string><!--USB connection-->
+    <string name="prefs_power_source_wireless">ワイヤレス充電器</string><!--Wireless charger-->
+    <string name="prefs_power_source_battery">バッテリー</string><!--Battery-->
+    <string name="battery_charge_min_pct_header">最低限のバッテリー レベル</string><!--Min. battery level-->
+<!-- Not translate HTC Power To Give -->
+    <string name="battery_charge_min_pct_description">HTC Power To Give は定義した充電レベルを下回ると処理を保留します。</string><!--HTC Power To Give suspends computation below defined battery charge level.-->
+    <string name="battery_temperature_max_header">最高バッテリー温度</string><!--Max. battery temperature-->
+<!-- Not translate HTC Power To Give -->
+    <string name="battery_temperature_max_description">HTC Power To Give は定義したバッテリー温度を上回ると処理を保留します。この値は変更しないでください。</string><!--HTC Power To Give suspends computation above defined battery temperature. It is not recommended to change this value.-->
+    <string name="prefs_disk_max_pct_header">ストレージの最大使用量</string><!--Max. used storage space-->
+<!-- Not translate HTC Power To Give -->
+    <string name="prefs_disk_max_pct_description">HTC Power To Give にデバイスのストレージをどの程度使用させますか?</string><!--How many percent of your device\'s storage space is HTC Power To Give allowed to use?-->
+    <string name="prefs_disk_min_free_gb_header">最低予備ストレージ</string><!--Min. spare storage-->
+    <string name="prefs_disk_min_free_gb_description">デバイスのストレージをどの程度空けておきますか?</string><!--How much of your device\'s storage space shall stay free?-->
+    <string name="prefs_disk_access_interval_header">アクセス間隔</string><!--Access interval-->
+    <string name="prefs_disk_access_interval_description">ディスク アクセスの間隔を推奨</string><!--Suggests an interval between disk accesses-->
+    <string name="prefs_network_daily_xfer_limit_mb_header">1 日の転送制限</string><!--Daily transfer limit-->
+<!-- Not translate HTC Power To Give -->
+    <string name="prefs_network_daily_xfer_limit_mb_description">HTC Power To Give による 1 日のデータ転送量を制限します。</string><!--Limits the daily data traffic caused by HTC Power To Give.-->
+    <string name="prefs_network_wifi_only_header">WiFi 使用時のみタスクを転送</string><!--Transfer tasks on WiFi only-->
+    <string name="prefs_autostart_header">自動スタート</string><!--Autostart-->
+    <string name="prefs_show_notification_header">保留時に通知を表示</string><!--Show notification when suspended-->
+    <string name="prefs_cpu_number_cpus_header">使用中の CPU コア</string><!--Used CPU cores-->
+<!-- Not translate HTC Power To Give -->
+    <string name="prefs_cpu_number_cpus_description">HTC Power To Give が処理に使う CPU コアの数を制限します。</string><!--Limits the number of CPU cores HTC Power To Give uses for computation.-->
+    <string name="prefs_cpu_other_load_suspension_header">CPU の使用量がこの値を上回ると一時停止:</string><!--Pause at CPU usage above-->
+<!-- Not translate HTC Power To Give -->
+    <string name="prefs_cpu_other_load_suspension_description">他のアプリが CPU を使用したことで HTC Power To Give が処理を一時停止するタイミングを定義します。</string><!--Determines when HTC Power To Give pauses computation due to other app\'s CPU usage.-->
+    <string name="prefs_cpu_time_max_header">CPU 制限</string><!--CPU limit-->
+<!-- Not translate HTC Power To Give -->
+    <string name="prefs_cpu_time_max_description">HTC Power To Give が処理に使う CPU 時間を制限します。</string><!--Limits the CPU time HTC Power To Give uses for computation.-->
+    <string name="prefs_memory_max_idle_header">RAM 制限</string><!--RAM limit-->
+    <string name="prefs_memory_max_idle_description">タスクが占有できる RAM の量を制限します。</string><!--Limits the amount of RAM tasks are allowed to occupy.-->
+<!-- Do not translate -->
+	<!--<string name="prefs_client_log_flags_header">HTC Power To Give Client log flags</string>-->
+<!-- Do not translate -->
+	<!--<string name="prefs_gui_log_level_header">GUI log level</string>-->
+<!-- Do not translate -->
+	<!--<string name="prefs_gui_log_level_description">Specifies verbosity of GUI log messages.</string>-->
+<!-- Do not translate -->
+	<!--<string name="prefs_unit_mb">MB</string>-->
+<!-- Do not translate -->
+	<!--<string name="prefs_unit_gb">GB</string>-->
+<!-- Do not translate -->
+	<!--<string name="prefs_unit_pct">%</string>-->
+<!-- Do not translate -->
+	<!--<string name="prefs_unit_celcius">&#0176;C</string>-->
+<!-- seconds -->
+    <string name="prefs_unit_seconds">秒</string><!--s-->
+    <string name="prefs_romaing_option_alert">データプランによっては追加料金が課金される場合があります。</string><!--Additional charges may apply per data plan.-->
+<!-- preferences confirm dialog -->
+    <string name="prefs_confirm_uncheck_wifi_only_title">データ料金についての警告</string><!--Data fee warning-->
+    <string name="prefs_confirm_uncheck_wifi_only_message">このサービスをモバイルネットワークで使用すると、無制限のデータプランを契約されていない場合は、ワイヤレス通信サービス会社から追加料金が課金される場合があります。よろしいですか？</string><!--Using this service over your mobile network connection may result in additional fees from your wireless provider if you do not have an unlimited data plan. Do you want to continue?-->
+
+<!-- projects tab strings -->
+    <string name="projects_loading">プロジェクトを読み取り中&#8230;</string><!--Reading projects&#8230;-->
+    <string name="projects_add">プロジェクトを追加</string><!--Add project-->
+    <string name="projects_icon">プロジェクト アイコン</string><!--Project icon-->
+    <string name="projects_credits_header">クレジット:</string><!--Credit:-->
+    <string name="projects_credits_host_header">(このデバイス)</string><!--(on this device)-->
+    <string name="projects_credits_user_header">(合計)</string><!--(total)-->
+<!-- project status strings -->
+    <string name="projects_status_suspendedviagui">ユーザーにより保留</string><!--Suspended by user-->
+    <string name="projects_status_dontrequestmorework">新しいタスクを取得できません</string><!--Won\'t get new tasks-->
+    <string name="projects_status_ended">プロジェクトが終了しました - 取り外せます</string><!--Project ended -/ OK to remove-->
+    <string name="projects_status_detachwhendone">タスク完了時に削除</string><!--Will remove when tasks done-->
+    <string name="projects_status_schedrpcpending">スケジューラ リクエスト保留中</string><!--Scheduler request pending-->
+    <string name="projects_status_schedrpcinprogress">スケジューラ リクエスト進行中</string><!--Scheduler request in progress-->
+    <string name="projects_status_trickleuppending">サーバーへのメッセージ保留中</string><!--Trickle up message pending-->
+    <string name="projects_status_backoff">コミュニケーションの予約時間:</string><!--Communication scheduled in:-->
+<!-- project controls -->
+    <string name="projects_control_dialog_title">プロジェクト コマンド:</string><!--Project commands:-->
+    <string name="projects_control_visit_website">ウェブサイトを開く</string><!--Visit website-->
+    <string name="projects_control_update">更新</string><!--Update-->
+    <string name="projects_control_remove">削除</string><!--Remove-->
+    <string name="projects_control_suspend">保留</string><!--Suspend-->
+    <string name="projects_control_resume">再開</string><!--Resume-->
+    <string name="projects_control_nonewtasks">新しいタスクなし</string><!--No new tasks-->
+    <string name="projects_control_allownewtasks">新しいタスクを許可する</string><!--Allow new tasks-->
+    <string name="projects_control_reset">リセット</string><!--Reset-->
+    <string name="projects_control_dialog_title_acctmgr">アカウントマネージャのコマンド:</string><!--Account manager commands:-->
+    <string name="projects_control_sync_acctmgr">同期</string><!--Synchronize-->
+    <string name="projects_control_remove_acctmgr">無効にする</string><!--Disable-->
+<!-- project confirm dialog -->
+    <string name="projects_confirm_detach_title">プロジェクトを削除?</string><!--Remove project?-->
+<!-- Not translate HTC Power To Give -->
+    <string name="projects_confirm_detach_message">%1$s を HTC Power To Give から削除しますか?</string><!--Are you sure you want to remove %1$s from HTC Power To Give?-->
+    <string name="projects_confirm_detach_confirm">削除</string><!--Remove-->
+    <string name="projects_confirm_reset_title">プロジェクトをリセット</string><!--Reset project-->
+    <string name="projects_confirm_reset_message">%1$s\ をリセットしますか?</string><!--Are you sure you want to reset %1$s\?-->
+    <string name="projects_confirm_reset_confirm">リセット</string><!--Reset-->
+    <string name="projects_confirm_remove_acctmgr_title">アカウントマネージャを無効にする</string><!--Disable account manager-->
+    <string name="projects_confirm_remove_acctmgr_message">%1$s\ の使用を中止しますか?</string><!--Are you sure you want to stop using %1$s\?-->
+    <string name="projects_confirm_remove_acctmgr_confirm">無効にする</string><!--Disable-->
+
+<!-- tasks tab strings -->
+    <string name="tasks_header_name">タスク名:</string><!--Task Name:-->
+    <string name="tasks_header_elapsed_time">経過時間:</string><!--Elapsed time:-->
+    <string name="tasks_header_project_paused">(保留中)</string><!--(suspended)-->
+    <string name="tasks_header_deadline">締切:</string><!--Deadline:-->
+    <string name="tasks_result_new">新規</string><!--new-->
+    <string name="tasks_result_files_downloading">ダウンロード待ち</string><!--waiting for download-->
+    <string name="tasks_result_files_downloaded">ダウンロードが完了しました</string><!--download complete-->
+    <string name="tasks_result_compute_error">処理エラー</string><!--computation error-->
+    <string name="tasks_result_files_uploading">アップロード中</string><!--uploading-->
+    <string name="tasks_result_files_uploaded">アップロードが完了しました</string><!--upload complete-->
+    <string name="tasks_result_aborted">中止しました</string><!--aborted-->
+    <string name="tasks_result_upload_failed">アップロードできませんでした</string><!--upload failed-->
+    <string name="tasks_result_overdue">overdue</string>
+    <string name="tasks_active_uninitialized">準備完了</string><!--ready-->
+    <string name="tasks_active_executing">実行中</string><!--running-->
+    <string name="tasks_active_suspended">保留中</string><!--suspended-->
+    <string name="tasks_active_abort_pending">保留中です</string><!--suspending-->
+    <string name="tasks_active_quit_pending">保留中です</string><!--suspending-->
+    <string name="tasks_custom_suspended_via_gui">保留中</string><!--suspended-->
+    <string name="tasks_custom_project_suspended_via_gui">プロジェクトは保留されています</string><!--project suspended-->
+    <string name="tasks_custom_ready_to_report">レポート準備完了</string><!--ready to report-->
+    <string name="tasks_cmd_pause_task">タスクを一時停止</string><!--Pause Task-->
+    <string name="tasks_cmd_resume_task">タスクを再開</string><!--Resume Task-->
+    <string name="tasks_cmd_delete_task">タスクを削除</string><!--Delete Task-->
+
+<!-- confirmation dialog -->
+    <string name="confirm_abort_task_title">タスクを中止?</string><!--Abort task?-->
+    <string name="confirm_abort_task_message">タスクを中止:</string><!--Abort task:-->
+    <string name="confirm_abort_task_confirm">中止</string><!--Abort-->
+    <string name="confirm_cancel">キャンセル</string><!--Cancel-->
+    <string name="confirm_image_desc">確認ダイアログ</string><!--Confirmation dialog-->
+
+<!-- transfers tab strings -->
+    <string name="trans_loading">転送を読み取り中&#8230;</string><!--Reading transfers&#8230;-->
+    <string name="trans_upload">アップロード</string><!--Upload-->
+    <string name="trans_download">ダウンロード</string><!--Download-->
+    <string name="trans_retryin">この後再試行:</string><!--retry in-->
+    <string name="trans_failed">失敗</string><!--failed-->
+    <string name="trans_suspended">保留中</string><!--suspended-->
+    <string name="trans_active">アクティブ</string><!--active-->
+    <string name="trans_pending">保留</string><!--pending-->
+    <string name="trans_projectbackoff">プロジェクト バックオフ</string><!--project backoff-->
+    <string name="trans_header_name">ファイル:</string><!--File:-->
+    <string name="trans_control_retry">転送を再試行</string><!--Retry transfers-->
+    <string name="confirm_abort_trans_title">転送を中止?</string><!--Abort transfer?-->
+    <string name="confirm_abort_trans_message">ファイルを中止:</string><!--Abort File:-->
+    <string name="confirm_abort_trans_confirm">中止</string><!--Abort-->
+
+<!-- notices tab strings -->
+    <string name="notices_loading">注意を読み取り中&#8230;</string><!--Reading notices&#8230;-->
+
+<!-- eventlog tab strings -->
+    <string name="eventlog_loading">ログ メッセージを読み込み中&#8230;</string><!--Loading log messages&#8230;-->
+<!-- Do not translate -->
+	<!--<string name="eventlog_client_header">Client Messages</string>-->
+<!-- Do not translate -->
+	<!--<string name="eventlog_gui_header">GUI Messages</string>-->
+    <string name="eventlog_copy_toast">ログがクリップボードにコピーされました。</string><!--Log copied to clipboard.-->
+<!-- Not translate HTC Power To Give, Android -->
+    <string name="eventlog_email_subject">Android 上の HTC Power To Give のイベント ログ:</string><!--Event Log for HTC Power To Give on Android:-->
+
+<!-- suspend reasons -->
+    <string name="suspend_unknown">処理は保留されています。</string><!--Computation suspended.-->
+    <string name="suspend_batteries">デバイスに充電器を繋ぎ、処理を続行してください。</string><!--Connect your device to a charger to continue computing.-->
+    <string name="suspend_screen_on">スクリーンを切って処理を続行してください。</string><!--Turn screen off to continue computing.-->
+    <string name="suspend_useractive">ユーザーはアクティブです。</string><!--User is active.-->
+    <string name="suspend_tod">処理の時間枠外。</string><!--Out of computation time-/frame.-->
+<!-- Not translate HTC Power To Give -->
+    <string name="suspend_bm">HTC Power To Give があなたのデバイスをベンチマーク中です&#8230;</string><!--HTC Power To Give is benchmarking your device&#8230;-->
+    <string name="suspend_disksize">ディスクスペース不足。</string><!--Out of disk space.-->
+    <string name="suspend_cputhrottle">予約された CPU スロットル。</string><!--Scheduled CPU throttle.-->
+    <string name="suspend_noinput">最近のユーザー アクティビティはありません。</string><!--No recent user activity.-->
+    <string name="suspend_delay">初期化の遅れです。</string><!--Initialization delay.-->
+    <string name="suspend_exclusiveapp">専用アプリが実行中です。</string><!--An exclusive app is running.-->
+    <string name="suspend_cpu">このデバイスは別のアプリによりビジー状態です。</string><!--Your device is busy with other apps.-->
+<!-- Not translate HTC Power To Give -->
+    <string name="suspend_network_quota">HTC Power To Give はネットワーク転送制限に達しました。</string><!--HTC Power To Give reached network transfer limit.-->
+    <string name="suspend_os">Android により停止。</string><!--Stopped by Android.-->
+    <string name="suspend_wifi">WiFi に接続されていません。</string><!--Not connected to WiFi.-->
+    <string name="suspend_battery_charging">処理を再開する前に、バッテリーを充電する必要があります。</string><!--Battery needs to charge before resuming computation.-->
+    <string name="suspend_battery_charging_long">バッテリーの充電量が %1$d%% に達したら処理を再開 (現在 %2$d%%)</string><!--Computing will resume when battery charge reaches %1$d%% (currently %2$d%%)-->
+    <string name="suspend_battery_overheating">バッテリーの冷却待ち</string><!--Waiting for battery to cool down-->
+    <string name="suspend_user_req">処理を再開しています&#8230;</string><!--Resuming computation&#8230;-->
+    <string name="suspend_network_user_req">手動。</string><!--manually.-->
+
+<!-- rpc reasons -->
+    <string name="rpcreason_userreq">ユーザーからのリクエスト</string><!--Requested by user-->
+    <string name="rpcreason_needwork">仕事を取得するには</string><!--To fetch work-->
+    <string name="rpcreason_resultsdue">完了したタスクを報告するには</string><!--To report completed tasks-->
+    <string name="rpcreason_trickleup">サーバーへのメッセージを送信するには</string><!--To send trickle-/up message-->
+    <string name="rpcreason_acctmgrreq">アカウントマネージャからのリクエスト</string><!--Requested by account manager-->
+    <string name="rpcreason_init">プロジェクトの初期化</string><!--Project initialization-->
+    <string name="rpcreason_projectreq">プロジェクトからのリクエスト</string><!--Requested by project-->
+    <string name="rpcreason_unknown">不明な理由</string><!--Unknown reason-->
+
+<!-- menu -->
+    <string name="menu_refresh">更新</string><!--Refresh-->
+    <string name="menu_emailto">メールで送信</string><!--Send as Email-->
+    <string name="menu_copy">クリップボードにコピー</string><!--Copy to Clipboard-->
+    <string name="menu_eventlog">イベント ログ</string><!--Event Log-->
+    <string name="menu_exit">終了</string><!--Exit-->
+    <string name="menu_run_mode_disable">保留</string><!--Suspend-->
+    <string name="menu_run_mode_enable">再開</string><!--Resume-->
+    <string name="menu_about">バージョン情報</string><!--About-->
+    <string name="menu_help">ヘルプ</string><!--Help-->
+
+<!-- about dialog -->
+    <string name="about_button">戻る</string><!--Return-->
+    <string name="about_title">バージョン情報</string><!--About-->
+<!-- Do not translate -->
+	<!--<string name="about_name">HTC Power To Give</string>-->
+    <string name="about_version">バージョン</string><!--Version-->
+<!-- Not translate HTC Power To Give, BOINC -->
+    <string name="about_name_desc">HTC、HTC ロゴ、HTC Power To Give は HTC Corporation の商標です。\n\nHTC Power To Give は BOINC (Berkeley Open Infrastructure for Network Computing) を使用し、National Science Foundation より資金を提供され、カリフォルニア大学バークレー校にて開発されたオープンソースのソフトウェアです。</string><!--HTC, the HTC logo, and HTC Power To Give are trademarks of HTC Corporation.\n\nHTC Power To Give was built using BOINC (Berkeley Open Infrastructure for Network Computing), open source software developed at University of California, Berkeley, USA with funding from the National Science Foundation.-->
+    <string name="about_copyright">Copyright \u00A9 2014 HTC Corporation.無断転載を禁止します。</string><!--Copyright \u00A9 2014 HTC Corporation. All Rights Reserved.-->
+    
+<!-- welcome -->
+    <string name="welcome_title">ようこそ</string><!--Welcome-->
+<!-- Not translate HTC Power To Give, Web Url -->
+    <string name="welcome_message">HTC Power To Give アプリへようこそ。あなたは今、世界最大のボランティア分散コンピューティング ネットワークの一部になっています。\n\nHTC Power To Give に参加すると、とてもすばらしいことに出会えます。\n\nこのアプリは、あなたの予備のプロセッシング能力を科学、環境リサーチ、医療リサーチをはじめ、私たちの将来に深淵なる影響をもたらす世界中のプロジェクトに貢献することを可能にします。\n\nあなたがしなければならないことは、サポートしたいプロジェクトを選択し、登録することです。そして、電話が WiFi に接続され充電を開始すると、巨大なリサーチ プロジェクトのほんの一部を受け取り、それらを処理した後で送り返します。\n\nHTC のチャンネルの最新ニュースをご覧になると、常に最新のニュースを知ることができます。新しいプロジェクトの有無は、HTC Power To Give プラットフォームから見つけ出せます。そして、私たちが協働しなければ実現しなかったリサーチの素晴らしい発展を確認することができます。\n\nさあ、早速接続して未来に貢献しましょう。\n\n詳しくは、このサイトをご覧ください: <a href="http://www.htc.com/ptg">www.htc.com/ptg/</a>.</string><!--Welcome to the HTC Power To Give app. You are now part of the world\'s largest distributed volunteer computing network.\n\nBy participating in HTC Power To Give you are doing something amazing.\n\nThis app allows you to contribute your spare processing power to projects all around the world, including scientific, environmental and medical research, which could have a profound effect on all of our futures.\n\nAll you need to do now is choose the projects you want to support, register with them, and -/ once your phone is connected to WiFi and being charged -/ it will start receiving small pieces of big research projects, works them out and sends them back.\n\nBy following the latest news on HTC\'s channels, you can keep up to date on the latest news, discover new projects available through the HTC Power To Give platform, and see the amazing developments in research that without our collective efforts wouldn\'t be possible.\n\nSo please, plug in and be a part of the future.\n\nFor more information, please visit <a href="http://www.htc.com/ptg">www.htc.com/ptg/</a>.-->
+    <string name="welcome_begin">始める</string><!--BEGIN-->
+    
+<!-- terms of use -->
+    <string name="terms_of_use_title">使用条件</string><!--Terms of Use-->
+    <string name="terms_of_use_agree">同意する</string><!--AGREE-->
+    <string name="terms_of_use_disagree">同意しない</string><!--DISAGREE-->
+    
+<!-- generic -->
+    <string name="generic_yes">はい</string><!--YES-->
+    <string name="generic_no">いいえ</string><!--NO-->
+
+</resources>

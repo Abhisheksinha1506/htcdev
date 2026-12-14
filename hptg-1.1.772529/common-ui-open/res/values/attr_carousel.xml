@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<resources>
+    <attr name="attr_common_subnav_selector_tab" format="color|reference"/>
+    <attr name="tabSwitchBackgroundStyle" format="reference" />
+
+    <declare-styleable name="Carousel">
+        <attr name="android:drawable" />
+        <attr name="android:color" />
+    </declare-styleable>
+</resources>

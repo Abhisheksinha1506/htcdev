@@ -1,0 +1,375 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- This file is part of BOINC. http://boinc.berkeley.edu Copyright (C) 2012 University of California  BOINC is free software; you can redistribute it and/or modify it under the terms of the GNU Lesser General Public License as published by the Free Software Foundation, either version 3 of the License, or (at your option) any later version.  BOINC is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the GNU Lesser General Public License for more details.  You should have received a copy of the GNU Lesser General Public License along with BOINC.  If not, see <http://www.gnu.org/licenses/>. -->
+<resources>
+<!-- Do not translate -->
+	<!--<string name="app_name">HTC Power To Give</string>-->
+<!-- Do not translate -->
+	<!--<string name="app_name_in_launcher">Power To Give</string>-->
+
+<!-- generic. used by multiple Activities/tabs -->
+    <string name="generic_loading">Wordt geladen! Een ogenblik geduld...</string><!--Loading! Please wait&#8230;-->
+
+<!-- attach project -->
+<!-- project list -->
+    <string name="attachproject_list_header">Kies een project</string><!--Choose a project-->
+    <string name="attachproject_list_manual_button">Project op URL toevoegen</string><!--Add project by URL-->
+    <string name="attachproject_list_manual_dialog_title">URL project invoeren</string><!--Enter project URL-->
+    <string name="attachproject_list_manual_dialog_button">Project toevoegen</string><!--Add project-->
+    <string name="attachproject_list_manual_no_url">Voer de URL van het project in</string><!--Please enter project URL-->
+    <string name="attachproject_list_acctmgr_button">Account manager toevoegen</string><!--Add account manager-->
+    <string name="attachproject_list_no_internet">Geen internetverbinding</string><!--No Internet connection-->
+
+<!-- project login -->
+    <string name="attachproject_login_loading">Contact maken met projectserver....</string><!--Contacting project server&#8230;-->
+    <string name="attachproject_login_image_description">Projectlogo.</string><!--Project logo.-->
+    <string name="attachproject_login_header_general_area">Algemeen gebied:</string><!--General area:-->
+    <string name="attachproject_login_header_specific_area">Specifiek gebied:</string><!--Specific area:-->
+    <string name="attachproject_login_header_description">Beschrijving</string><!--Description-->
+    <string name="attachproject_login_header_categories">Categorieën</string><!--Categories-->
+    <string name="attachproject_login_header_home">Start:</string><!--Home:-->
+    <string name="attachproject_login_header_url">Website:</string><!--Website:-->
+    <string name="attachproject_login_header_platform">Android:</string><!--Android:-->
+    <string name="attachproject_login_platform_supported">Apparaattype wordt ondersteund door dit project</string><!--Device type is supported by this project-->
+    <string name="attachproject_login_platform_not_supported">Apparaat wordt niet ondersteund door dit project</string><!--Device is not supported by this project-->
+    <string name="attachproject_login_category_terms_of_use">Gebruiksvoorwaarden voor</string><!--Terms of use for-->
+    <string name="attachproject_login_accept_terms_of_use">Door een account met dit project te maken, accepteer je de bovenstaande gebruiksvoorwaarden.</string><!--By creating an account with this project, you accept the terms of use as shown above.-->
+    <string name="attachproject_login_category_login">Meld je aan met een bestaande account</string><!--Sign in with existing account-->
+    <string name="attachproject_login_header_id_email">E-mail</string><!--Email-->
+    <string name="attachproject_login_header_id_name">Naam</string><!--Name-->
+    <string name="attachproject_login_header_id_username">Gebruikersnaam</string><!--Username-->
+    <string name="attachproject_login_header_pwd">Wachtwoord</string><!--Password-->
+<!-- ex. New to Einstein project?-->
+    <string name="attachproject_login_category_creation">Nieuw bij</string><!--New to -->
+    <string name="attachproject_login_header_creation_enabled">Registreer een account om deel te nemen:</string><!--Register an account to participate:-->
+    <string name="attachproject_login_header_creation_client_disabled">Bezoek de projectwebsite om een account te maken:</string><!--Visit project website to create an account:-->
+    <string name="attachproject_login_header_creation_disabled">Dit project staat op dit moment het maken van nieuwe accounts niet toe!</string><!--Project does currently not allow creation of new accounts!-->
+    <string name="attachproject_login_button_registration">Registreren</string><!--Register-->
+    <string name="attachproject_login_button_login">Aanmelden</string><!--Sign in-->
+    <string name="attachproject_login_button_forgotpw">Wachtwoord vergeten</string><!--Forgot Password-->
+    <string name="attachproject_login_error_toast">Contact maken met project mislukt</string><!--Contacting project failed!-->
+    <string name="attachproject_login_attached">Bijgevoegd</string><!--Attached-->
+<!-- project registration -->
+<!-- ex. Account registration for Einstein project?-->
+    <string name="attachproject_registration_header">Accountregistratie voor</string><!--Account registration for -->
+    <string name="attachproject_registration_header_url">Project</string><!--Project-->
+    <string name="attachproject_registration_header_email">E-mail</string><!--Email-->
+    <string name="attachproject_registration_header_username">Naam</string><!--Name-->
+    <string name="attachproject_registration_header_teamname">Team</string><!--Team-->
+    <string name="attachproject_registration_header_pwd">Wachtwoord</string><!--Password-->
+<!-- Retype password -->
+    <string name="attachproject_registration_header_pwd_confirm">Opnieuw typen</string><!--Retype-->
+<!-- Create account -->
+    <string name="attachproject_registration_button">Maken</string><!--Create-->
+<!-- account manager -->
+    <string name="attachproject_acctmgr_header">Account manager toevoegen</string><!--Add account manager-->
+    <string name="attachproject_acctmgr_header_url">Url</string><!--URL-->
+    <string name="attachproject_acctmgr_header_name">Gebruiker</string><!--User-->
+    <string name="attachproject_acctmgr_header_pwd">Wachtwoord</string><!--Password-->
+    <string name="attachproject_acctmgr_header_pwd_confirm">Opnieuw typen</string><!--Retype-->
+    <string name="attachproject_acctmgr_button">Toevoegen</string><!--Add-->
+<!-- error strings -->
+    <string name="attachproject_error_wrong_name">Gebruiker niet gevonden</string><!--User not found-->
+    <string name="attachproject_error_short_pwd">Wachtwoord te kort</string><!--Password too short-->
+    <string name="attachproject_error_no_internet">Fout in verbinding</string><!--Connection failure-->
+    <string name="attachproject_error_pwd_no_match">Wachtwoorden stemmen niet overeen</string><!--Passwords do not match-->
+    <string name="attachproject_error_no_url">Voer URL in</string><!--Please enter URL-->
+    <string name="attachproject_error_no_email">Voer e-mailadres in</string><!--Please enter Email address-->
+    <string name="attachproject_error_no_pwd">Voer een wachtwoord in</string><!--Please enter a password-->
+    <string name="attachproject_error_no_name">Voer je gebruikersnaam in</string><!--Please enter user name-->
+    <string name="attachproject_error_unknown">mislukt</string><!--failed-->
+    <string name="attachproject_error_bad_username">Gebruikersnaam geweigerd</string><!--User name refused-->
+    <string name="attachproject_error_email_in_use">E-mailadres is reeds in gebruik</string><!--Email is already in use-->
+    <string name="attachproject_error_project_down">Project is offline</string><!--Project is offline-->
+    <string name="attachproject_error_email_bad_syntax">E-mail geweigerd</string><!--Email refused-->
+    <string name="attachproject_error_bad_pwd">Wachtwoord geweigerd</string><!--Password refused-->
+    <string name="attachproject_error_creation_disabled">Account maken is uitgeschakeld in dit project.</string><!--Account creation is disabled on this project-->
+    <string name="attachproject_error_invalid_url">Ongeldige url</string><!--Invalid URL-->
+<!-- working activity -->
+    <string name="attachproject_working_back_button">Terug</string><!--Back-->
+    <string name="attachproject_working_finish_button">Voltooien</string><!--Finish-->
+    <string name="attachproject_working_check_desc">Gelukt</string><!--Successful-->
+    <string name="attachproject_working_failed_desc">Mislukt</string><!--Failed-->
+    <string name="attachproject_working_ongoing">&#8230;</string>
+    <string name="attachproject_working_finished">.</string>
+    <string name="attachproject_working_description">:</string>
+    <string name="attachproject_working_connect">Verbinden</string><!--Connect-->
+    <string name="attachproject_working_verify">Account verifiëren</string><!--Verify account-->
+    <string name="attachproject_working_register">Account registreren</string><!--Register account-->
+    <string name="attachproject_working_login">Aanmelden</string><!--Log in-->
+    <string name="attachproject_working_acctmgr">Account manager toevoegen</string><!--Add account manager-->
+    <string name="attachproject_working_acctmgr_sync">Synchroniseren</string><!--Synchronize-->
+
+<!-- tab names -->
+    <string name="tab_status">Status</string><!--Status-->
+    <string name="tab_projects">Projecten</string><!--Projects-->
+    <string name="tab_tasks">Taken</string><!--Tasks-->
+    <string name="tab_transfers">Overdragen</string><!--Transfers-->
+    <string name="tab_preferences">Voorkeuren</string><!--Preferences-->
+    <string name="tab_notices">Kennisgevingen</string><!--Notices-->
+    <string name="tab_desc">Navigatie</string><!--Navigation-->
+
+<!-- status strings -->
+    <string name="status_running">Berekenen</string><!--Computing-->
+    <string name="status_running_long">Hartelijk dank voor je deelname.</string><!--Thank you for participating.-->
+    <string name="status_paused">Onderbroken</string><!--Suspended-->
+    <string name="status_idle">Niets te doen</string><!--Nothing to do-->
+    <string name="status_idle_long">Wachten op taken....</string><!--Waiting for tasks&#8230;-->
+    <string name="status_computing_disabled">Onderbroken</string><!--Suspended-->
+    <string name="status_computing_disabled_long">Druk op afspelen om netwerk en berekenen te hervatten.</string><!--Press play to resume network and computation.-->
+    <string name="status_launching">Bezig met starten...</string><!--Starting&#8230;-->
+    <string name="status_noproject">Kies een project om aan deel te nemen.</string><!--Choose a project to participate in.-->
+    <string name="status_closing">Sluiten...</string><!--Closing&#8230;-->
+    <string name="status_benchmarking">Benchmarking…</string><!--Benchmarking&#8230;-->
+    <string name="status_image_description">projectafbeelding</string><!--project image-->
+    <string name="status_task_paused">Taken opgeschort.</string><!--Tasks suspended.-->
+    <string name="status_task_idle">Niets te doen.</string><!--Nothing to do.-->
+    <string name="status_task_computing_disabled">Taken opgeschort.</string><!--Tasks suspended.-->
+    
+<!-- preferences tab strings -->
+    <string name="prefs_loading">Voorkeuren inlezen...</string><!--Reading preferences&#8230;-->
+    <string name="prefs_submit_button">Opslaan</string><!--Save-->
+    <string name="prefs_dialog_title">Nieuwe waarde invoeren</string><!--Enter new value-->
+    <string name="prefs_dialog_title_selection">Selecteren</string><!--Select-->
+    <string name="prefs_category_general">Algemeen</string><!--General-->
+    <string name="prefs_category_network">Netwerk</string><!--Network-->
+    <string name="prefs_category_power">Energie</string><!--Power-->
+    <string name="prefs_category_cpu">CPU</string><!--CPU-->
+    <string name="prefs_category_storage">Geheugen</string><!--Storage-->
+    <string name="prefs_category_memory">Geheugen</string><!--Memory-->
+    <string name="prefs_category_debug">Debuggen</string><!--Debug-->
+    <string name="prefs_show_advanced_header">Geavanceerde voorkeuren en bedieningselementen weergeven...</string><!--Show advanced preferences and controls&#8230;-->
+    <string name="prefs_suspend_when_screen_on">Berekening pauzeren als het scherm is ingeschakeld</string><!--Pause computation when screen is on-->
+	<string name="prefs_stationary_device_mode_header">Stationaire apparaatmodus</string><!--Stationary device mode-->
+	<string name="prefs_stationary_device_mode_description">Berekening toestaan ondanks energievoorkeuren. Alleen inschakelen als apparaat geen accu heeft.</string><!--Allows computation regardless of Power preferences. Only enable if device does not have a battery.-->
+    <string name="prefs_power_source_header">Voedingsbronnen voor berekenen</string><!--Power sources for computation-->
+<!-- Not translate HTC Power To Give -->
+    <string name="prefs_power_source_description">Selecteert voedingsbronnen die HTC Power To Give voor berekenen mag gebruiken.</string><!--Selects power sources HTC Power To Give is allowed to use for computation.-->
+    <string name="prefs_power_source_ac">Stopcontact</string><!--Wall socket-->
+    <string name="prefs_power_source_usb">USB-verbinding</string><!--USB connection-->
+    <string name="prefs_power_source_wireless">Draadloze lader</string><!--Wireless charger-->
+    <string name="prefs_power_source_battery">Accu</string><!--Battery-->
+    <string name="battery_charge_min_pct_header">Min. accuniveau</string><!--Min. battery level-->
+<!-- Not translate HTC Power To Give -->
+    <string name="battery_charge_min_pct_description">HTC Power To Give schort berekeningen op onder ingesteld accuniveau.</string><!--HTC Power To Give suspends computation below defined battery charge level.-->
+    <string name="battery_temperature_max_header">Max. temperatuur accu</string><!--Max. battery temperature-->
+<!-- Not translate HTC Power To Give -->
+    <string name="battery_temperature_max_description">HTC Power To Give schort berekeningen op boven ingestelde accutemperatuur Wijzigen van deze waarde wordt afgeraden.</string><!--HTC Power To Give suspends computation above defined battery temperature. It is not recommended to change this value.-->
+    <string name="prefs_disk_max_pct_header">Max. gebruikte opslagruimte</string><!--Max. used storage space-->
+<!-- Not translate HTC Power To Give -->
+    <string name="prefs_disk_max_pct_description">Welk percentage van de opslagruimte va je apparaat mag HTC Power To Give gebruiken?</string><!--How many percent of your device\'s storage space is HTC Power To Give allowed to use?-->
+    <string name="prefs_disk_min_free_gb_header">Min. reserve-opslag</string><!--Min. spare storage-->
+    <string name="prefs_disk_min_free_gb_description">Hoeveel opslagruimte van je apparaat moet leeg blijven?</string><!--How much of your device\'s storage space shall stay free?-->
+    <string name="prefs_disk_access_interval_header">Toegangsinterval</string><!--Access interval-->
+    <string name="prefs_disk_access_interval_description">Stelt een interval voor tussen schijftoegangen</string><!--Suggests an interval between disk accesses-->
+    <string name="prefs_network_daily_xfer_limit_mb_header">Limiet dagelijkse overdracht</string><!--Daily transfer limit-->
+<!-- Not translate HTC Power To Give -->
+    <string name="prefs_network_daily_xfer_limit_mb_description">Limiteeert het dagelijkse gegevensverkeer dat HTC Power To Give opwekt.</string><!--Limits the daily data traffic caused by HTC Power To Give.-->
+    <string name="prefs_network_wifi_only_header">Taken uitsluitend via WiFi overdragen</string><!--Transfer tasks on WiFi only-->
+    <string name="prefs_autostart_header">Automatisch starten</string><!--Autostart-->
+    <string name="prefs_show_notification_header">Melding tonen bij uitstellen</string><!--Show notification when suspended-->
+    <string name="prefs_cpu_number_cpus_header">Gebruikte CPU-kernen</string><!--Used CPU cores-->
+<!-- Not translate HTC Power To Give -->
+    <string name="prefs_cpu_number_cpus_description">Beperkt het aantal CPU-kernen dat HTC Power To Give voor berekeningen gebruikt.</string><!--Limits the number of CPU cores HTC Power To Give uses for computation.-->
+    <string name="prefs_cpu_other_load_suspension_header">Onderbreken indien CPU-gebruik hoger dan</string><!--Pause at CPU usage above-->
+<!-- Not translate HTC Power To Give -->
+    <string name="prefs_cpu_other_load_suspension_description">Bepaalt wanneer HTC Power To Give het berekenen onderbreekt als gevolg van het CPU-gebruik door andere apps.</string><!--Determines when HTC Power To Give pauses computation due to other app\'s CPU usage.-->
+    <string name="prefs_cpu_time_max_header">CPU-limiet</string><!--CPU limit-->
+<!-- Not translate HTC Power To Give -->
+    <string name="prefs_cpu_time_max_description">Beperkt de CPU-tijd die HTC Power To Give voor berekeningen gebruikt.</string><!--Limits the CPU time HTC Power To Give uses for computation.-->
+    <string name="prefs_memory_max_idle_header">RAM-limiet</string><!--RAM limit-->
+    <string name="prefs_memory_max_idle_description">Beperkt de hoeveelheid RAM die taken in gebruik mogen nemen.</string><!--Limits the amount of RAM tasks are allowed to occupy.-->
+<!-- Do not translate -->
+	<!--<string name="prefs_client_log_flags_header">HTC Power To Give Client log flags</string>-->
+<!-- Do not translate -->
+	<!--<string name="prefs_gui_log_level_header">GUI log level</string>-->
+<!-- Do not translate -->
+	<!--<string name="prefs_gui_log_level_description">Specifies verbosity of GUI log messages.</string>-->
+<!-- Do not translate -->
+	<!--<string name="prefs_unit_mb">MB</string>-->
+<!-- Do not translate -->
+	<!--<string name="prefs_unit_gb">GB</string>-->
+<!-- Do not translate -->
+	<!--<string name="prefs_unit_pct">%</string>-->
+<!-- Do not translate -->
+	<!--<string name="prefs_unit_celcius">&#0176;C</string>-->
+<!-- seconds -->
+    <string name="prefs_unit_seconds">s</string><!--s-->
+    <string name="prefs_romaing_option_alert">Afhankelijk van het abonnement kunnen extra kosten in rekening worden gebracht.</string><!--Additional charges may apply per data plan.-->
+<!-- preferences confirm dialog -->
+    <string name="prefs_confirm_uncheck_wifi_only_title">Waarschuwing voor kosten voor gegevens</string><!--Data fee warning-->
+    <string name="prefs_confirm_uncheck_wifi_only_message">Het gebruik van deze dienst via een mobiele netwerkverbinding kan extra kosten met zich meebrengen van de netwerkaanbieder als je geen abonnement zonder limiet hebt. Doorgaan?</string><!--Using this service over your mobile network connection may result in additional fees from your wireless provider if you do not have an unlimited data plan. Do you want to continue?-->
+
+<!-- projects tab strings -->
+    <string name="projects_loading">Projecten inlezen...</string><!--Reading projects&#8230;-->
+    <string name="projects_add">Project toevoegen</string><!--Add project-->
+    <string name="projects_icon">Projectpictogram</string><!--Project icon-->
+    <string name="projects_credits_header">Krediet:</string><!--Credit:-->
+    <string name="projects_credits_host_header">(op dit apparaat)</string><!--(on this device)-->
+    <string name="projects_credits_user_header">(totaal)</string><!--(total)-->
+<!-- project status strings -->
+    <string name="projects_status_suspendedviagui">Uitgesteld door gebruiker</string><!--Suspended by user-->
+    <string name="projects_status_dontrequestmorework">Haalt geen nieuwe taken op</string><!--Won\'t get new tasks-->
+    <string name="projects_status_ended">Project afgesloten - mag verwijderd worden</string><!--Project ended -/ OK to remove-->
+    <string name="projects_status_detachwhendone">Verwijdert als taken zijn voltooid</string><!--Will remove when tasks done-->
+    <string name="projects_status_schedrpcpending">Nieuwe planneraanvraag </string><!--Scheduler request pending-->
+    <string name="projects_status_schedrpcinprogress">Planneraanvraag in uitvoering</string><!--Scheduler request in progress-->
+    <string name="projects_status_trickleuppending">Nieuw Trickle up-bericht</string><!--Trickle up message pending-->
+    <string name="projects_status_backoff">Communicatie gepland in:</string><!--Communication scheduled in:-->
+<!-- project controls -->
+    <string name="projects_control_dialog_title">Projectopdrachten:</string><!--Project commands:-->
+    <string name="projects_control_visit_website">Bezoek website</string><!--Visit website-->
+    <string name="projects_control_update">Bijwerken</string><!--Update-->
+    <string name="projects_control_remove">Verwijderen</string><!--Remove-->
+    <string name="projects_control_suspend">Opschorten</string><!--Suspend-->
+    <string name="projects_control_resume">Resumé</string><!--Resume-->
+    <string name="projects_control_nonewtasks">Geen nieuwe taken</string><!--No new tasks-->
+    <string name="projects_control_allownewtasks">Nieuwe taken toestaan</string><!--Allow new tasks-->
+    <string name="projects_control_reset">Opnieuw instellen</string><!--Reset-->
+    <string name="projects_control_dialog_title_acctmgr">Opdrachten accountbeheer:</string><!--Account manager commands:-->
+    <string name="projects_control_sync_acctmgr">Synchroniseren</string><!--Synchronize-->
+    <string name="projects_control_remove_acctmgr">Uitschakelen</string><!--Disable-->
+<!-- project confirm dialog -->
+    <string name="projects_confirm_detach_title">Project verwijderen?</string><!--Remove project?-->
+<!-- Not translate HTC Power To Give -->
+    <string name="projects_confirm_detach_message">Weet je zeker dat je %1$s van HTC Power To Give wilt verwijderen?</string><!--Are you sure you want to remove %1$s from HTC Power To Give?-->
+    <string name="projects_confirm_detach_confirm">Verwijderen</string><!--Remove-->
+    <string name="projects_confirm_reset_title">Project resetten</string><!--Reset project-->
+    <string name="projects_confirm_reset_message">Weet je zeker dat je %1$s\ wilt resetten?</string><!--Are you sure you want to reset %1$s\?-->
+    <string name="projects_confirm_reset_confirm">Opnieuw instellen</string><!--Reset-->
+    <string name="projects_confirm_remove_acctmgr_title">Accountbeheer uitschakelen</string><!--Disable account manager-->
+    <string name="projects_confirm_remove_acctmgr_message">Weet je zeker dat je wilt stoppen met het gebruik van %1$s\?</string><!--Are you sure you want to stop using %1$s\?-->
+    <string name="projects_confirm_remove_acctmgr_confirm">Uitschakelen</string><!--Disable-->
+
+<!-- tasks tab strings -->
+    <string name="tasks_header_name">Naam taak:</string><!--Task Name:-->
+    <string name="tasks_header_elapsed_time">Verstreken tijd:</string><!--Elapsed time:-->
+    <string name="tasks_header_project_paused">(onderbroken)</string><!--(suspended)-->
+    <string name="tasks_header_deadline">Deadline:</string><!--Deadline:-->
+    <string name="tasks_result_new">nieuw</string><!--new-->
+    <string name="tasks_result_files_downloading">wacht op download</string><!--waiting for download-->
+    <string name="tasks_result_files_downloaded">downloaden is voltooid</string><!--download complete-->
+    <string name="tasks_result_compute_error">berekeningsfout</string><!--computation error-->
+    <string name="tasks_result_files_uploading">uploaden</string><!--uploading-->
+    <string name="tasks_result_files_uploaded">uploaden voltooid</string><!--upload complete-->
+    <string name="tasks_result_aborted">afgebroken</string><!--aborted-->
+    <string name="tasks_result_upload_failed">uploaden mislukt</string><!--upload failed-->
+    <string name="tasks_result_overdue">overdue</string>
+    <string name="tasks_active_uninitialized">klaar</string><!--ready-->
+    <string name="tasks_active_executing">actief</string><!--running-->
+    <string name="tasks_active_suspended">onderbroken</string><!--suspended-->
+    <string name="tasks_active_abort_pending">uitstellen</string><!--suspending-->
+    <string name="tasks_active_quit_pending">uitstellen</string><!--suspending-->
+    <string name="tasks_custom_suspended_via_gui">onderbroken</string><!--suspended-->
+    <string name="tasks_custom_project_suspended_via_gui">project onderbroken</string><!--project suspended-->
+    <string name="tasks_custom_ready_to_report">klaar voor rapportage</string><!--ready to report-->
+    <string name="tasks_cmd_pause_task">Taak onderbreken</string><!--Pause Task-->
+    <string name="tasks_cmd_resume_task">Taak hervatten</string><!--Resume Task-->
+    <string name="tasks_cmd_delete_task">Taak verwijderen</string><!--Delete Task-->
+
+<!-- confirmation dialog -->
+    <string name="confirm_abort_task_title">Taak afbreken?</string><!--Abort task?-->
+    <string name="confirm_abort_task_message">Taak afbreken:</string><!--Abort task:-->
+    <string name="confirm_abort_task_confirm">Afbreken</string><!--Abort-->
+    <string name="confirm_cancel">Annuleren</string><!--Cancel-->
+    <string name="confirm_image_desc">Bevestigingsvenster</string><!--Confirmation dialog-->
+
+<!-- transfers tab strings -->
+    <string name="trans_loading">Overdrachten lezen...</string><!--Reading transfers&#8230;-->
+    <string name="trans_upload">Uploaden</string><!--Upload-->
+    <string name="trans_download">Downloaden</string><!--Download-->
+    <string name="trans_retryin">opnieuw proberen na</string><!--retry in-->
+    <string name="trans_failed">mislukt</string><!--failed-->
+    <string name="trans_suspended">onderbroken</string><!--suspended-->
+    <string name="trans_active">actief</string><!--active-->
+    <string name="trans_pending">in afwachting</string><!--pending-->
+    <string name="trans_projectbackoff">project backoff</string><!--project backoff-->
+    <string name="trans_header_name">Bestand:</string><!--File:-->
+    <string name="trans_control_retry">Overdrachten opnieuw proberen</string><!--Retry transfers-->
+    <string name="confirm_abort_trans_title">Overdracht afbreken?</string><!--Abort transfer?-->
+    <string name="confirm_abort_trans_message">Bestand afbreken:</string><!--Abort File:-->
+    <string name="confirm_abort_trans_confirm">Afbreken</string><!--Abort-->
+
+<!-- notices tab strings -->
+    <string name="notices_loading">Meldingen lezen...</string><!--Reading notices&#8230;-->
+
+<!-- eventlog tab strings -->
+    <string name="eventlog_loading">Logberichten laden...</string><!--Loading log messages&#8230;-->
+<!-- Do not translate -->
+	<!--<string name="eventlog_client_header">Client Messages</string>-->
+<!-- Do not translate -->
+	<!--<string name="eventlog_gui_header">GUI Messages</string>-->
+    <string name="eventlog_copy_toast">Logboek naar klembord gekopieerd</string><!--Log copied to clipboard.-->
+<!-- Not translate HTC Power To Give, Android -->
+    <string name="eventlog_email_subject">Gebeurtenislogboek voor HTC Power To Give op Android:</string><!--Event Log for HTC Power To Give on Android:-->
+
+<!-- suspend reasons -->
+    <string name="suspend_unknown">Berekening onderbroken.</string><!--Computation suspended.-->
+    <string name="suspend_batteries">Sluit je apparaat op een lader aan om door te gaan met werken.</string><!--Connect your device to a charger to continue computing.-->
+    <string name="suspend_screen_on">Scherm uitschakelen om door te gaan met berekenen.</string><!--Turn screen off to continue computing.-->
+    <string name="suspend_useractive">Gebruiker is actief.</string><!--User is active.-->
+    <string name="suspend_tod">Buiten berekeningstijdkader.</string><!--Out of computation time-/frame.-->
+<!-- Not translate HTC Power To Give -->
+    <string name="suspend_bm">HTC Power To Give benchmarkt je apparaat…</string><!--HTC Power To Give is benchmarking your device&#8230;-->
+    <string name="suspend_disksize">Onvoldoende schijfruimte.</string><!--Out of disk space.-->
+    <string name="suspend_cputhrottle">Gepland afknijpen CPU.</string><!--Scheduled CPU throttle.-->
+    <string name="suspend_noinput">Geen recente gebruikersactiviteit.</string><!--No recent user activity.-->
+    <string name="suspend_delay">Vertraging bij initialisatie.</string><!--Initialization delay.-->
+    <string name="suspend_exclusiveapp">Een exclusieve app is actief.</string><!--An exclusive app is running.-->
+    <string name="suspend_cpu">Je apparaat is druk bezig met andere apps.</string><!--Your device is busy with other apps.-->
+<!-- Not translate HTC Power To Give -->
+    <string name="suspend_network_quota">HTC Power To Give heeft de overdrachtslimiet van het netwerk bereikt.</string><!--HTC Power To Give reached network transfer limit.-->
+    <string name="suspend_os">Gestopt door Android.</string><!--Stopped by Android.-->
+    <string name="suspend_wifi">Niet met WiFi verbonden.</string><!--Not connected to WiFi.-->
+    <string name="suspend_battery_charging">Accu moet opgeladen worden voordat berekenen hervat wordt.</string><!--Battery needs to charge before resuming computation.-->
+    <string name="suspend_battery_charging_long">Berekenen wordt hervat bij bereiken acculading van %1$d%% (momenteel %2$d%%)</string><!--Computing will resume when battery charge reaches %1$d%% (currently %2$d%%)-->
+    <string name="suspend_battery_overheating">Wachten tot accu is afgekoeld</string><!--Waiting for battery to cool down-->
+    <string name="suspend_user_req">Berekenen hervatten....</string><!--Resuming computation&#8230;-->
+    <string name="suspend_network_user_req">handmatig.</string><!--manually.-->
+
+<!-- rpc reasons -->
+    <string name="rpcreason_userreq">Door gebruiker aangevraagd</string><!--Requested by user-->
+    <string name="rpcreason_needwork">Werk ophalen</string><!--To fetch work-->
+    <string name="rpcreason_resultsdue">Voltooide taken melden</string><!--To report completed tasks-->
+    <string name="rpcreason_trickleup">Trickle-up bericht sturen</string><!--To send trickle-/up message-->
+    <string name="rpcreason_acctmgrreq">Aangevraagd door accountbeheer</string><!--Requested by account manager-->
+    <string name="rpcreason_init">Initialiseren project</string><!--Project initialization-->
+    <string name="rpcreason_projectreq">Aangevraagd door project</string><!--Requested by project-->
+    <string name="rpcreason_unknown">Onbekende reden</string><!--Unknown reason-->
+
+<!-- menu -->
+    <string name="menu_refresh">Ververs</string><!--Refresh-->
+    <string name="menu_emailto">Als e-mail verzenden</string><!--Send as Email-->
+    <string name="menu_copy">Naar klembord kopiëren</string><!--Copy to Clipboard-->
+    <string name="menu_eventlog">Gebeurtenislogboek</string><!--Event Log-->
+    <string name="menu_exit">Afsluiten</string><!--Exit-->
+    <string name="menu_run_mode_disable">Opschorten</string><!--Suspend-->
+    <string name="menu_run_mode_enable">Resumé</string><!--Resume-->
+    <string name="menu_about">Info</string><!--About-->
+    <string name="menu_help">Help</string><!--Help-->
+
+<!-- about dialog -->
+    <string name="about_button">Return</string><!--Return-->
+    <string name="about_title">Info</string><!--About-->
+<!-- Do not translate -->
+	<!--<string name="about_name">HTC Power To Give</string>-->
+    <string name="about_version">Versie</string><!--Version-->
+<!-- Not translate HTC Power To Give, BOINC -->
+    <string name="about_name_desc">HTC, het HTC logo en HTC Power To Give zijn handelsmerken van HTC Corporation.\n\nHTC Power To Give is gemaakt met BOINC (Berkeley Open Infrastructure for Network Computing), open source software ontwikkeld aan de Universiteit van Californië, Berkeley, USA met financiering door de National Science Foundation.</string><!--HTC, the HTC logo, and HTC Power To Give are trademarks of HTC Corporation.\n\nHTC Power To Give was built using BOINC (Berkeley Open Infrastructure for Network Computing), open source software developed at University of California, Berkeley, USA with funding from the National Science Foundation.-->
+    <string name="about_copyright">Copyright \u00A9 2014 HTC Corporation. Alle rechten voorbehouden.</string><!--Copyright \u00A9 2014 HTC Corporation. All Rights Reserved.-->
+    
+<!-- welcome -->
+    <string name="welcome_title">Welkom</string><!--Welcome-->
+<!-- Not translate HTC Power To Give, Web Url -->
+    <string name="welcome_message">Welkom bij de app HTC Power To Give. Je maakt nu deel uit van \'s werelds grootste netwerk voor vrijwillig gedistribueerd berekenen.\n\nDoor deel te nemen aan HTC Power To Give doe je iets bijzonders.\n\nMet deze app kun je je extra rekenkracht toewijzen aan projecten wereldwijd, inclusief wetenschappelijk, milieu- en medisch onderzoek, wat een grote invloed kan hebben op de toekomst van ons allen.\n\nJe hoeft nu alleen maar de projecten te kiezen die je wilt ondersteunen en je daarbij te registreren, en nadat je telefoon is verbonden met WiFi en wordt opgeladen, begint hij kleine stukjes van grote onderzoeksprojecten te ontvangen, hij werkt deze uit en stuurt ze terug.\n\nDoor het laatste nieuws op de kanalen van HTC te volgen, blijf je op de hoogte van het laatste nieuws, ontdek je nieuwe projecten die beschikbaar zijn via het HTC Power To Give-platform, en zie je de verbazende ontwikkelingen in onderzoekingen die zonder onze gezamenlijke inspanningen niet mogelijk zouden zijn.\n\nDoe daarom mee en maak deel uit van de toekomst.\n\nGa voor meer informatie naar <a href="http://www.htc.com/ptg">www.htc.com/ptg/</a>.</string><!--Welcome to the HTC Power To Give app. You are now part of the world\'s largest distributed volunteer computing network.\n\nBy participating in HTC Power To Give you are doing something amazing.\n\nThis app allows you to contribute your spare processing power to projects all around the world, including scientific, environmental and medical research, which could have a profound effect on all of our futures.\n\nAll you need to do now is choose the projects you want to support, register with them, and -/ once your phone is connected to WiFi and being charged -/ it will start receiving small pieces of big research projects, works them out and sends them back.\n\nBy following the latest news on HTC\'s channels, you can keep up to date on the latest news, discover new projects available through the HTC Power To Give platform, and see the amazing developments in research that without our collective efforts wouldn\'t be possible.\n\nSo please, plug in and be a part of the future.\n\nFor more information, please visit <a href="http://www.htc.com/ptg">www.htc.com/ptg/</a>.-->
+    <string name="welcome_begin">BEGIN</string><!--BEGIN-->
+    
+<!-- terms of use -->
+    <string name="terms_of_use_title">Gebruiksvoorwaarden</string><!--Terms of Use-->
+    <string name="terms_of_use_agree">AKKOORD</string><!--AGREE-->
+    <string name="terms_of_use_disagree">NIET AKKOORD</string><!--DISAGREE-->
+    
+<!-- generic -->
+    <string name="generic_yes">JA</string><!--YES-->
+    <string name="generic_no">NEE</string><!--NO-->
+
+</resources>

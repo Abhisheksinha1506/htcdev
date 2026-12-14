@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Copyright (C) 2006 The Android Open Source Project
+
+     Licensed under the Apache License, Version 2.0 (the "License");
+     you may not use this file except in compliance with the License.
+     You may obtain a copy of the License at
+  
+          http://www.apache.org/licenses/LICENSE-2.0
+  
+     Unless required by applicable law or agreed to in writing, software
+     distributed under the License is distributed on an "AS IS" BASIS,
+     WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+     See the License for the specific language governing permissions and
+     limitations under the License.
+-->
+<resources>
+
+<!-- Added by Scott Su
+	for lock pattern view-->
+    <declare-styleable name="HtcLockPatternView"> 
+    	<attr name="lock_btn_default" format="reference"/>
+    	<attr name="lock_btn_touch" format="reference"/>
+    	<attr name="lock_circle_default" format="reference"/>
+    	<attr name="lock_circle_green" format="reference"/>
+    	<attr name="lock_circle_red" format="reference"/>
+    </declare-styleable>
+
+<!-- Added by Scott Su
+	for Idle screen-->
+    <declare-styleable name="IdleScreen">
+        <attr name="idlescreen_settingsActivity" format="string"/>
+        <attr name="idlescreen_description" format="reference"/>
+        <attr name="idlescreen_thumbnail" format="reference"/>
+        <attr name="idlescreen_author" format="reference"/>
+        <attr name="idlescreen_show_unlock" format="boolean"/>
+        <attr name="idlescreen_show_time" format="boolean"/>
+    </declare-styleable>
+
+</resources>

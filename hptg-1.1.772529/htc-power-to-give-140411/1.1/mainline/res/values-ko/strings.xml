@@ -1,0 +1,375 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- This file is part of BOINC. http://boinc.berkeley.edu Copyright (C) 2012 University of California  BOINC is free software; you can redistribute it and/or modify it under the terms of the GNU Lesser General Public License as published by the Free Software Foundation, either version 3 of the License, or (at your option) any later version.  BOINC is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the GNU Lesser General Public License for more details.  You should have received a copy of the GNU Lesser General Public License along with BOINC.  If not, see <http://www.gnu.org/licenses/>. -->
+<resources>
+<!-- Do not translate -->
+	<!--<string name="app_name">HTC Power To Give</string>-->
+<!-- Do not translate -->
+	<!--<string name="app_name_in_launcher">Power To Give</string>-->
+
+<!-- generic. used by multiple Activities/tabs -->
+    <string name="generic_loading">로드 중! 잠시 기다려 주십시오&#8230;</string><!--Loading! Please wait&#8230;-->
+
+<!-- attach project -->
+<!-- project list -->
+    <string name="attachproject_list_header">프로젝트 선택</string><!--Choose a project-->
+    <string name="attachproject_list_manual_button">URL로 프로젝트 추가</string><!--Add project by URL-->
+    <string name="attachproject_list_manual_dialog_title">프로젝트 URL 입력</string><!--Enter project URL-->
+    <string name="attachproject_list_manual_dialog_button">프로젝트 추가</string><!--Add project-->
+    <string name="attachproject_list_manual_no_url">프로젝트 URL을 입력하세요</string><!--Please enter project URL-->
+    <string name="attachproject_list_acctmgr_button">계정 관리자 추가</string><!--Add account manager-->
+    <string name="attachproject_list_no_internet">인터넷에 연결되지 않음</string><!--No Internet connection-->
+
+<!-- project login -->
+    <string name="attachproject_login_loading">프로젝트 서버에 접속 중&#8230;</string><!--Contacting project server&#8230;-->
+    <string name="attachproject_login_image_description">프로젝트 로고.</string><!--Project logo.-->
+    <string name="attachproject_login_header_general_area">일반 영역:</string><!--General area:-->
+    <string name="attachproject_login_header_specific_area">특정 영역:</string><!--Specific area:-->
+    <string name="attachproject_login_header_description">설명</string><!--Description-->
+    <string name="attachproject_login_header_categories">카테고리</string><!--Categories-->
+    <string name="attachproject_login_header_home">홈:</string><!--Home:-->
+    <string name="attachproject_login_header_url">웹사이트:</string><!--Website:-->
+    <string name="attachproject_login_header_platform">Android:</string><!--Android:-->
+    <string name="attachproject_login_platform_supported">이 프로젝트에서 지원되는 장치 유형입니다</string><!--Device type is supported by this project-->
+    <string name="attachproject_login_platform_not_supported">이 프로젝트에서 지원되지 않는 장치입니다</string><!--Device is not supported by this project-->
+    <string name="attachproject_login_category_terms_of_use">사용 약관</string><!--Terms of use for-->
+    <string name="attachproject_login_accept_terms_of_use">이 프로젝트에 대해 계정을 생성함으로써 귀하는 위에 나온 사용 약관에 동의하게 됩니다.</string><!--By creating an account with this project, you accept the terms of use as shown above.-->
+    <string name="attachproject_login_category_login">기존 계정으로 로그인</string><!--Sign in with existing account-->
+    <string name="attachproject_login_header_id_email">이메일</string><!--Email-->
+    <string name="attachproject_login_header_id_name">이름</string><!--Name-->
+    <string name="attachproject_login_header_id_username">사용자 이름</string><!--Username-->
+    <string name="attachproject_login_header_pwd">비밀번호</string><!--Password-->
+<!-- ex. New to Einstein project?-->
+    <string name="attachproject_login_category_creation">처음임</string><!--New to -->
+    <string name="attachproject_login_header_creation_enabled">참여할 계정을 등록:</string><!--Register an account to participate:-->
+    <string name="attachproject_login_header_creation_client_disabled">프로젝트 웹사이트를 방문하여 계정 만들기:</string><!--Visit project website to create an account:-->
+    <string name="attachproject_login_header_creation_disabled">프포젝트가 이제 새 계정 만들기를 허용하지 않습니다!</string><!--Project does currently not allow creation of new accounts!-->
+    <string name="attachproject_login_button_registration">등록</string><!--Register-->
+    <string name="attachproject_login_button_login">로그인</string><!--Sign in-->
+    <string name="attachproject_login_button_forgotpw">비밀번호를 잊은 경우</string><!--Forgot Password-->
+    <string name="attachproject_login_error_toast">프로젝트 접속 실패!</string><!--Contacting project failed!-->
+    <string name="attachproject_login_attached">첨부됨</string><!--Attached-->
+<!-- project registration -->
+<!-- ex. Account registration for Einstein project?-->
+    <string name="attachproject_registration_header">다음에 대해 계정 등록</string><!--Account registration for -->
+    <string name="attachproject_registration_header_url">프로젝트</string><!--Project-->
+    <string name="attachproject_registration_header_email">이메일</string><!--Email-->
+    <string name="attachproject_registration_header_username">이름</string><!--Name-->
+    <string name="attachproject_registration_header_teamname">팀</string><!--Team-->
+    <string name="attachproject_registration_header_pwd">비밀번호</string><!--Password-->
+<!-- Retype password -->
+    <string name="attachproject_registration_header_pwd_confirm">재입력</string><!--Retype-->
+<!-- Create account -->
+    <string name="attachproject_registration_button">만들기</string><!--Create-->
+<!-- account manager -->
+    <string name="attachproject_acctmgr_header">계정 관리자 추가</string><!--Add account manager-->
+    <string name="attachproject_acctmgr_header_url">URL</string><!--URL-->
+    <string name="attachproject_acctmgr_header_name">사용자</string><!--User-->
+    <string name="attachproject_acctmgr_header_pwd">비밀번호</string><!--Password-->
+    <string name="attachproject_acctmgr_header_pwd_confirm">재입력</string><!--Retype-->
+    <string name="attachproject_acctmgr_button">추가</string><!--Add-->
+<!-- error strings -->
+    <string name="attachproject_error_wrong_name">사용자를 찾을 수 없음</string><!--User not found-->
+    <string name="attachproject_error_short_pwd">비밀번호가 너무 짧음</string><!--Password too short-->
+    <string name="attachproject_error_no_internet">연결 실패</string><!--Connection failure-->
+    <string name="attachproject_error_pwd_no_match">비밀번호가 일치하지 않음</string><!--Passwords do not match-->
+    <string name="attachproject_error_no_url">URL을 입력하십시오</string><!--Please enter URL-->
+    <string name="attachproject_error_no_email">이메일 주소를 입력하십시오</string><!--Please enter Email address-->
+    <string name="attachproject_error_no_pwd">비밀번호를 입력하십시오</string><!--Please enter a password-->
+    <string name="attachproject_error_no_name">사용자 이름을 입력하십시오</string><!--Please enter user name-->
+    <string name="attachproject_error_unknown">실패</string><!--failed-->
+    <string name="attachproject_error_bad_username">사용자 이름 거부됨</string><!--User name refused-->
+    <string name="attachproject_error_email_in_use">이메일이 이미 사용 중임</string><!--Email is already in use-->
+    <string name="attachproject_error_project_down">프로젝트가 오프라인임</string><!--Project is offline-->
+    <string name="attachproject_error_email_bad_syntax">이메일 거부됨</string><!--Email refused-->
+    <string name="attachproject_error_bad_pwd">비밀번호 거부됨</string><!--Password refused-->
+    <string name="attachproject_error_creation_disabled">이 프로젝트에서 계정 생성이 비활성화됨</string><!--Account creation is disabled on this project-->
+    <string name="attachproject_error_invalid_url">잘못된 URL</string><!--Invalid URL-->
+<!-- working activity -->
+    <string name="attachproject_working_back_button">뒤로</string><!--Back-->
+    <string name="attachproject_working_finish_button">마침</string><!--Finish-->
+    <string name="attachproject_working_check_desc">성공</string><!--Successful-->
+    <string name="attachproject_working_failed_desc">실패</string><!--Failed-->
+    <string name="attachproject_working_ongoing">&#8230;</string>
+    <string name="attachproject_working_finished">.</string>
+    <string name="attachproject_working_description">:</string>
+    <string name="attachproject_working_connect">연결</string><!--Connect-->
+    <string name="attachproject_working_verify">계정 확인</string><!--Verify account-->
+    <string name="attachproject_working_register">계정 등록</string><!--Register account-->
+    <string name="attachproject_working_login">로그인</string><!--Log in-->
+    <string name="attachproject_working_acctmgr">계정 관리자 추가</string><!--Add account manager-->
+    <string name="attachproject_working_acctmgr_sync">동기화</string><!--Synchronize-->
+
+<!-- tab names -->
+    <string name="tab_status">상태</string><!--Status-->
+    <string name="tab_projects">프로젝트</string><!--Projects-->
+    <string name="tab_tasks">작업</string><!--Tasks-->
+    <string name="tab_transfers">전송</string><!--Transfers-->
+    <string name="tab_preferences">기본 설정</string><!--Preferences-->
+    <string name="tab_notices">고지 사항</string><!--Notices-->
+    <string name="tab_desc">탐색</string><!--Navigation-->
+
+<!-- status strings -->
+    <string name="status_running">컴퓨팅</string><!--Computing-->
+    <string name="status_running_long">참여해 주셔서 감사합니다.</string><!--Thank you for participating.-->
+    <string name="status_paused">보류됨</string><!--Suspended-->
+    <string name="status_idle">수행할 사항 없음</string><!--Nothing to do-->
+    <string name="status_idle_long">작업을 기다리는 중&#8230;</string><!--Waiting for tasks&#8230;-->
+    <string name="status_computing_disabled">보류됨</string><!--Suspended-->
+    <string name="status_computing_disabled_long">재생을 눌러 네트워크 및 계산을 재개합니다.</string><!--Press play to resume network and computation.-->
+    <string name="status_launching">시작하는 중&#8230;</string><!--Starting&#8230;-->
+    <string name="status_noproject">참여할 프로젝트를 선택하십시오.</string><!--Choose a project to participate in.-->
+    <string name="status_closing">닫는 중&#8230;</string><!--Closing&#8230;-->
+    <string name="status_benchmarking">벤치마킹&#8230;</string><!--Benchmarking&#8230;-->
+    <string name="status_image_description">프로젝트 이미지</string><!--project image-->
+    <string name="status_task_paused">작업이 보류됨.</string><!--Tasks suspended.-->
+    <string name="status_task_idle">수행할 사항 없음.</string><!--Nothing to do.-->
+    <string name="status_task_computing_disabled">작업이 보류됨.</string><!--Tasks suspended.-->
+    
+<!-- preferences tab strings -->
+    <string name="prefs_loading">기본 설정 읽는 중&#8230;</string><!--Reading preferences&#8230;-->
+    <string name="prefs_submit_button">저장</string><!--Save-->
+    <string name="prefs_dialog_title">새 값 입력</string><!--Enter new value-->
+    <string name="prefs_dialog_title_selection">선택</string><!--Select-->
+    <string name="prefs_category_general">일반</string><!--General-->
+    <string name="prefs_category_network">네트워크</string><!--Network-->
+    <string name="prefs_category_power">전원</string><!--Power-->
+    <string name="prefs_category_cpu">CPU</string><!--CPU-->
+    <string name="prefs_category_storage">저장소</string><!--Storage-->
+    <string name="prefs_category_memory">메모리</string><!--Memory-->
+    <string name="prefs_category_debug">디버그</string><!--Debug-->
+    <string name="prefs_show_advanced_header">고급 기본 설정 및 제어 표시&#8230;</string><!--Show advanced preferences and controls&#8230;-->
+    <string name="prefs_suspend_when_screen_on">화면이 켜질 때 계산 일시 중지</string><!--Pause computation when screen is on-->
+	<string name="prefs_stationary_device_mode_header">고정 장치 모드</string><!--Stationary device mode-->
+	<string name="prefs_stationary_device_mode_description">전원 기본 설정에 관계 없이 계산을 허용합니다. 장치에 배터리가 없는 경우에만 활성화합니다.</string><!--Allows computation regardless of Power preferences. Only enable if device does not have a battery.-->
+    <string name="prefs_power_source_header">계산을 위한 전원</string><!--Power sources for computation-->
+<!-- Not translate HTC Power To Give -->
+    <string name="prefs_power_source_description">HTC Power To Give가 계산을 위해 사용할 수 있는 전원을 선택하십시오.</string><!--Selects power sources HTC Power To Give is allowed to use for computation.-->
+    <string name="prefs_power_source_ac">벽 콘센트</string><!--Wall socket-->
+    <string name="prefs_power_source_usb">USB 연결</string><!--USB connection-->
+    <string name="prefs_power_source_wireless">무선 충전기</string><!--Wireless charger-->
+    <string name="prefs_power_source_battery">배터리</string><!--Battery-->
+    <string name="battery_charge_min_pct_header">최소 배터리 수준</string><!--Min. battery level-->
+<!-- Not translate HTC Power To Give -->
+    <string name="battery_charge_min_pct_description">정의한 배터리 충전 수준 이하에서는 HTC Power To Give가 계산을 보류합니다.</string><!--HTC Power To Give suspends computation below defined battery charge level.-->
+    <string name="battery_temperature_max_header">최대 배터리 온도</string><!--Max. battery temperature-->
+<!-- Not translate HTC Power To Give -->
+    <string name="battery_temperature_max_description">정의한 배터리 온도 이상에서는 HTC Power To Give가 계산을 보류합니다. 이 값을 변경하는 것은 권장하지 않습니다.</string><!--HTC Power To Give suspends computation above defined battery temperature. It is not recommended to change this value.-->
+    <string name="prefs_disk_max_pct_header">최대 사용된 저장소 공간</string><!--Max. used storage space-->
+<!-- Not translate HTC Power To Give -->
+    <string name="prefs_disk_max_pct_description">장치 저장소 공간의 몇 퍼센트를 HTC Power To Give가 사용할 수 있도록 허용하시겠습니까?</string><!--How many percent of your device\'s storage space is HTC Power To Give allowed to use?-->
+    <string name="prefs_disk_min_free_gb_header">최소 여유 저장소</string><!--Min. spare storage-->
+    <string name="prefs_disk_min_free_gb_description">장치 저장소 공간 중 얼마 만큼을 여유 공간으로 남겨야 합니까?</string><!--How much of your device\'s storage space shall stay free?-->
+    <string name="prefs_disk_access_interval_header">액세스 간격</string><!--Access interval-->
+    <string name="prefs_disk_access_interval_description">디스크 액세스 간격을 제안합니다</string><!--Suggests an interval between disk accesses-->
+    <string name="prefs_network_daily_xfer_limit_mb_header">일일 전송 제한</string><!--Daily transfer limit-->
+<!-- Not translate HTC Power To Give -->
+    <string name="prefs_network_daily_xfer_limit_mb_description">HTC Power To Give에 의해 유발되는 일일 데이터 트래픽을 제한합니다.</string><!--Limits the daily data traffic caused by HTC Power To Give.-->
+    <string name="prefs_network_wifi_only_header">Wi-Fi에서만 전송 작업</string><!--Transfer tasks on WiFi only-->
+    <string name="prefs_autostart_header">자동 시작</string><!--Autostart-->
+    <string name="prefs_show_notification_header">보류될 때 알림 표시</string><!--Show notification when suspended-->
+    <string name="prefs_cpu_number_cpus_header">사용되는 CPU 코어</string><!--Used CPU cores-->
+<!-- Not translate HTC Power To Give -->
+    <string name="prefs_cpu_number_cpus_description">HTC Power To Give가 계산에 사용하는 CPU 코어의 수를 제한합니다.</string><!--Limits the number of CPU cores HTC Power To Give uses for computation.-->
+    <string name="prefs_cpu_other_load_suspension_header">CPU 사용이 다음 이상일 때 일시 중지</string><!--Pause at CPU usage above-->
+<!-- Not translate HTC Power To Give -->
+    <string name="prefs_cpu_other_load_suspension_description">다른 앱의 CPU 사용으로 인해 HTC Power To Give가 일시 중지하는 때를 결정합니다.</string><!--Determines when HTC Power To Give pauses computation due to other app\'s CPU usage.-->
+    <string name="prefs_cpu_time_max_header">CPU 제한</string><!--CPU limit-->
+<!-- Not translate HTC Power To Give -->
+    <string name="prefs_cpu_time_max_description">HTC Power To Give가 계산에 사용하는 CPU 시간을 제한합니다.</string><!--Limits the CPU time HTC Power To Give uses for computation.-->
+    <string name="prefs_memory_max_idle_header">RAM 제한</string><!--RAM limit-->
+    <string name="prefs_memory_max_idle_description">사용하도록 허용되는 RAM 작업의 양을 제한합니다.</string><!--Limits the amount of RAM tasks are allowed to occupy.-->
+<!-- Do not translate -->
+	<!--<string name="prefs_client_log_flags_header">HTC Power To Give Client log flags</string>-->
+<!-- Do not translate -->
+	<!--<string name="prefs_gui_log_level_header">GUI log level</string>-->
+<!-- Do not translate -->
+	<!--<string name="prefs_gui_log_level_description">Specifies verbosity of GUI log messages.</string>-->
+<!-- Do not translate -->
+	<!--<string name="prefs_unit_mb">MB</string>-->
+<!-- Do not translate -->
+	<!--<string name="prefs_unit_gb">GB</string>-->
+<!-- Do not translate -->
+	<!--<string name="prefs_unit_pct">%</string>-->
+<!-- Do not translate -->
+	<!--<string name="prefs_unit_celcius">&#0176;C</string>-->
+<!-- seconds -->
+    <string name="prefs_unit_seconds">초</string><!--s-->
+    <string name="prefs_romaing_option_alert">데이터 요금제에 따라 추가 요금이 적용될 수 있습니다.</string><!--Additional charges may apply per data plan.-->
+<!-- preferences confirm dialog -->
+    <string name="prefs_confirm_uncheck_wifi_only_title">데이터 요금 경고</string><!--Data fee warning-->
+    <string name="prefs_confirm_uncheck_wifi_only_message">무제한 데이터 요금제를 사용하는 경우를 제외하고 이모바일 네트워크 연결을 통해 이 서비스를 사용하면 무선 공급자로부터 추가 요금이 부과될 수 있습니다. 계속하시겠습니까?</string><!--Using this service over your mobile network connection may result in additional fees from your wireless provider if you do not have an unlimited data plan. Do you want to continue?-->
+
+<!-- projects tab strings -->
+    <string name="projects_loading">프로젝트 읽는 중&#8230;</string><!--Reading projects&#8230;-->
+    <string name="projects_add">프로젝트 추가</string><!--Add project-->
+    <string name="projects_icon">프로젝트 아이콘</string><!--Project icon-->
+    <string name="projects_credits_header">크레딧:</string><!--Credit:-->
+    <string name="projects_credits_host_header">(이 장치에서)</string><!--(on this device)-->
+    <string name="projects_credits_user_header">(전체)</string><!--(total)-->
+<!-- project status strings -->
+    <string name="projects_status_suspendedviagui">사용자에 의해 보류됨</string><!--Suspended by user-->
+    <string name="projects_status_dontrequestmorework">새 작업을 가져오지 않음</string><!--Won\'t get new tasks-->
+    <string name="projects_status_ended">프로젝트 종료됨 - 제거해도 좋습니다</string><!--Project ended -/ OK to remove-->
+    <string name="projects_status_detachwhendone">작업이 완료될 때 제거됩니다</string><!--Will remove when tasks done-->
+    <string name="projects_status_schedrpcpending">스케줄러 요청 보류 중</string><!--Scheduler request pending-->
+    <string name="projects_status_schedrpcinprogress">스케줄러 요청 진행 중</string><!--Scheduler request in progress-->
+    <string name="projects_status_trickleuppending">트리클업 메시지 보류 중</string><!--Trickle up message pending-->
+    <string name="projects_status_backoff">통신 예약됨:</string><!--Communication scheduled in:-->
+<!-- project controls -->
+    <string name="projects_control_dialog_title">프로젝트 명령:</string><!--Project commands:-->
+    <string name="projects_control_visit_website">웹사이트 방문</string><!--Visit website-->
+    <string name="projects_control_update">업데이트</string><!--Update-->
+    <string name="projects_control_remove">제거</string><!--Remove-->
+    <string name="projects_control_suspend">보류</string><!--Suspend-->
+    <string name="projects_control_resume">다시 시작</string><!--Resume-->
+    <string name="projects_control_nonewtasks">새 작업 없음</string><!--No new tasks-->
+    <string name="projects_control_allownewtasks">새 작업 허용</string><!--Allow new tasks-->
+    <string name="projects_control_reset">초기화</string><!--Reset-->
+    <string name="projects_control_dialog_title_acctmgr">계정 관리자 명령:</string><!--Account manager commands:-->
+    <string name="projects_control_sync_acctmgr">동기화</string><!--Synchronize-->
+    <string name="projects_control_remove_acctmgr">비활성화</string><!--Disable-->
+<!-- project confirm dialog -->
+    <string name="projects_confirm_detach_title">프로젝트를 제거하시겠습니까?</string><!--Remove project?-->
+<!-- Not translate HTC Power To Give -->
+    <string name="projects_confirm_detach_message">%1$s을(를) HTC Power To Give에서 제거하시겠습니까?</string><!--Are you sure you want to remove %1$s from HTC Power To Give?-->
+    <string name="projects_confirm_detach_confirm">제거</string><!--Remove-->
+    <string name="projects_confirm_reset_title">프로젝트 초기화</string><!--Reset project-->
+    <string name="projects_confirm_reset_message">%1$s을(를) 초기화하시겠습니까\?</string><!--Are you sure you want to reset %1$s\?-->
+    <string name="projects_confirm_reset_confirm">초기화</string><!--Reset-->
+    <string name="projects_confirm_remove_acctmgr_title">계정 관리자 비활성화</string><!--Disable account manager-->
+    <string name="projects_confirm_remove_acctmgr_message">%1$s 사용을 중지하시겠습니까\?</string><!--Are you sure you want to stop using %1$s\?-->
+    <string name="projects_confirm_remove_acctmgr_confirm">비활성화</string><!--Disable-->
+
+<!-- tasks tab strings -->
+    <string name="tasks_header_name">작업 이름:</string><!--Task Name:-->
+    <string name="tasks_header_elapsed_time">경과 시간:</string><!--Elapsed time:-->
+    <string name="tasks_header_project_paused">(보류됨)</string><!--(suspended)-->
+    <string name="tasks_header_deadline">마감:</string><!--Deadline:-->
+    <string name="tasks_result_new">새로 만들기</string><!--new-->
+    <string name="tasks_result_files_downloading">다운로드 대기 중</string><!--waiting for download-->
+    <string name="tasks_result_files_downloaded">다운로드 완료</string><!--download complete-->
+    <string name="tasks_result_compute_error">계산 오류</string><!--computation error-->
+    <string name="tasks_result_files_uploading">업로드 중</string><!--uploading-->
+    <string name="tasks_result_files_uploaded">업로드 완료</string><!--upload complete-->
+    <string name="tasks_result_aborted">중단됨</string><!--aborted-->
+    <string name="tasks_result_upload_failed">업로드 실패</string><!--upload failed-->
+    <string name="tasks_result_overdue">overdue</string>
+    <string name="tasks_active_uninitialized">준비</string><!--ready-->
+    <string name="tasks_active_executing">실행 중</string><!--running-->
+    <string name="tasks_active_suspended">보류됨</string><!--suspended-->
+    <string name="tasks_active_abort_pending">보류 중</string><!--suspending-->
+    <string name="tasks_active_quit_pending">보류 중</string><!--suspending-->
+    <string name="tasks_custom_suspended_via_gui">보류됨</string><!--suspended-->
+    <string name="tasks_custom_project_suspended_via_gui">프로젝트 보류됨</string><!--project suspended-->
+    <string name="tasks_custom_ready_to_report">보고 준비됨</string><!--ready to report-->
+    <string name="tasks_cmd_pause_task">작업 일시 중지</string><!--Pause Task-->
+    <string name="tasks_cmd_resume_task">작업 재개</string><!--Resume Task-->
+    <string name="tasks_cmd_delete_task">작업 삭제</string><!--Delete Task-->
+
+<!-- confirmation dialog -->
+    <string name="confirm_abort_task_title">작업 중단?</string><!--Abort task?-->
+    <string name="confirm_abort_task_message">작업 중단:</string><!--Abort task:-->
+    <string name="confirm_abort_task_confirm">중단</string><!--Abort-->
+    <string name="confirm_cancel">취소</string><!--Cancel-->
+    <string name="confirm_image_desc">확인 대화상자</string><!--Confirmation dialog-->
+
+<!-- transfers tab strings -->
+    <string name="trans_loading">전송 읽는 중&#8230;</string><!--Reading transfers&#8230;-->
+    <string name="trans_upload">업로드</string><!--Upload-->
+    <string name="trans_download">다운로드</string><!--Download-->
+    <string name="trans_retryin">다시 시도</string><!--retry in-->
+    <string name="trans_failed">실패</string><!--failed-->
+    <string name="trans_suspended">보류됨</string><!--suspended-->
+    <string name="trans_active">활성</string><!--active-->
+    <string name="trans_pending">보류 중</string><!--pending-->
+    <string name="trans_projectbackoff">프로젝트 취소</string><!--project backoff-->
+    <string name="trans_header_name">파일:</string><!--File:-->
+    <string name="trans_control_retry">전송 재시도</string><!--Retry transfers-->
+    <string name="confirm_abort_trans_title">전송 중단?</string><!--Abort transfer?-->
+    <string name="confirm_abort_trans_message">파일 중단:</string><!--Abort File:-->
+    <string name="confirm_abort_trans_confirm">중단</string><!--Abort-->
+
+<!-- notices tab strings -->
+    <string name="notices_loading">고지 사항 읽는 중&#8230;</string><!--Reading notices&#8230;-->
+
+<!-- eventlog tab strings -->
+    <string name="eventlog_loading">로그 메시지 로드 중&#8230;</string><!--Loading log messages&#8230;-->
+<!-- Do not translate -->
+	<!--<string name="eventlog_client_header">Client Messages</string>-->
+<!-- Do not translate -->
+	<!--<string name="eventlog_gui_header">GUI Messages</string>-->
+    <string name="eventlog_copy_toast">로그가 클립보드에 복사됨.</string><!--Log copied to clipboard.-->
+<!-- Not translate HTC Power To Give, Android -->
+    <string name="eventlog_email_subject">Android에서 HTC Power To Give의 이벤트 로그:</string><!--Event Log for HTC Power To Give on Android:-->
+
+<!-- suspend reasons -->
+    <string name="suspend_unknown">계산이 보류됨.</string><!--Computation suspended.-->
+    <string name="suspend_batteries">계산을 계속하려면 장치를 충전기에 연결하십시오.</string><!--Connect your device to a charger to continue computing.-->
+    <string name="suspend_screen_on">계산을 계속하려면 화면을 끕니다.</string><!--Turn screen off to continue computing.-->
+    <string name="suspend_useractive">사용자가 활성입니다.</string><!--User is active.-->
+    <string name="suspend_tod">계산 시간 프레임을 벗어났습니다.</string><!--Out of computation time-/frame.-->
+<!-- Not translate HTC Power To Give -->
+    <string name="suspend_bm">HTC Power To Give가 장치를 벤치마킹 중&#8230;</string><!--HTC Power To Give is benchmarking your device&#8230;-->
+    <string name="suspend_disksize">디스크 공간 부족.</string><!--Out of disk space.-->
+    <string name="suspend_cputhrottle">예약된 CPU 스로틀.</string><!--Scheduled CPU throttle.-->
+    <string name="suspend_noinput">최근 사용자 활동 없음.</string><!--No recent user activity.-->
+    <string name="suspend_delay">초기화 지연.</string><!--Initialization delay.-->
+    <string name="suspend_exclusiveapp">독점 앱이 실행 중입니다.</string><!--An exclusive app is running.-->
+    <string name="suspend_cpu">장치가 다른 앱에 의해 사용 중입니다.</string><!--Your device is busy with other apps.-->
+<!-- Not translate HTC Power To Give -->
+    <string name="suspend_network_quota">HTC Power To Give가 네트워크 제한에 도달했습니다.</string><!--HTC Power To Give reached network transfer limit.-->
+    <string name="suspend_os">Android에 의해 중지됨.</string><!--Stopped by Android.-->
+    <string name="suspend_wifi">Wi-Fi에 연결되지 않음.</string><!--Not connected to WiFi.-->
+    <string name="suspend_battery_charging">계산을 재개하기 전에 배터리를 충전해야 합니다.</string><!--Battery needs to charge before resuming computation.-->
+    <string name="suspend_battery_charging_long">배터리 충전이 %1$d%%에 도달하면 계산이 재개됨(현재 %2$d%%)</string><!--Computing will resume when battery charge reaches %1$d%% (currently %2$d%%)-->
+    <string name="suspend_battery_overheating">배터리가 식을 때까지 기다리는 중입니다</string><!--Waiting for battery to cool down-->
+    <string name="suspend_user_req">계산을 재개하는 중&#8230;</string><!--Resuming computation&#8230;-->
+    <string name="suspend_network_user_req">수동으로.</string><!--manually.-->
+
+<!-- rpc reasons -->
+    <string name="rpcreason_userreq">사용자에 의해 요청됨</string><!--Requested by user-->
+    <string name="rpcreason_needwork">작업 가져오기</string><!--To fetch work-->
+    <string name="rpcreason_resultsdue">완료된 작업 보고하기</string><!--To report completed tasks-->
+    <string name="rpcreason_trickleup">트리클업 메시지 보내기</string><!--To send trickle-/up message-->
+    <string name="rpcreason_acctmgrreq">계정 관리자에 의해 요청됨</string><!--Requested by account manager-->
+    <string name="rpcreason_init">프로젝트 초기화</string><!--Project initialization-->
+    <string name="rpcreason_projectreq">프로젝트에 의해 요청됨</string><!--Requested by project-->
+    <string name="rpcreason_unknown">알 수 없는 이유</string><!--Unknown reason-->
+
+<!-- menu -->
+    <string name="menu_refresh">새로 고침</string><!--Refresh-->
+    <string name="menu_emailto">이메일로 보내기</string><!--Send as Email-->
+    <string name="menu_copy">클립보드에 복사</string><!--Copy to Clipboard-->
+    <string name="menu_eventlog">이벤트 로그</string><!--Event Log-->
+    <string name="menu_exit">끝내기</string><!--Exit-->
+    <string name="menu_run_mode_disable">보류</string><!--Suspend-->
+    <string name="menu_run_mode_enable">다시 시작</string><!--Resume-->
+    <string name="menu_about">정보</string><!--About-->
+    <string name="menu_help">도움말</string><!--Help-->
+
+<!-- about dialog -->
+    <string name="about_button">돌아가기</string><!--Return-->
+    <string name="about_title">정보</string><!--About-->
+<!-- Do not translate -->
+	<!--<string name="about_name">HTC Power To Give</string>-->
+    <string name="about_version">버전</string><!--Version-->
+<!-- Not translate HTC Power To Give, BOINC -->
+    <string name="about_name_desc">HTC, HTC 로고, HTC Power To Give는 HTC Corporation의 상표입니다.\n\nHTC Power To Give는 미국 국립과학재단의 기금으로 미국 버클리의 캘리포니아 대학교에서 개발한 오픈 소스 소프트웨어인 BOINC(Berkeley Open Infrastructure for Network Computing)를 사용하여 만들었습니다.</string><!--HTC, the HTC logo, and HTC Power To Give are trademarks of HTC Corporation.\n\nHTC Power To Give was built using BOINC (Berkeley Open Infrastructure for Network Computing), open source software developed at University of California, Berkeley, USA with funding from the National Science Foundation.-->
+    <string name="about_copyright">Copyright \u00A9 2014 HTC Corporation. 모든 권리 보유.</string><!--Copyright \u00A9 2014 HTC Corporation. All Rights Reserved.-->
+    
+<!-- welcome -->
+    <string name="welcome_title">환영합니다</string><!--Welcome-->
+<!-- Not translate HTC Power To Give, Web Url -->
+    <string name="welcome_message">HTC Power To Give 앱에 오신 것을 환영합니다. 이제 귀하는 세계에서 가장 큰 분산 자원자 컴퓨팅 네트워크의 일원이 되셨습니다.\n\nHTC Power To Give에 참여함으로써 놀라운 일을 하게 됩니다.\n\n이 앱을 통해 귀하는 자신이 가진 잉여 처리 역량을 과학, 환경 및 의료 연구와 같은 전 세계적인 프로젝트에 기여할 수 있습니다. 이러한 프로젝트가 우리 모두의 미래에 엄청난 효과를 가져다 줄 수 있습니다.\n\n귀하가 지금 할 일은 후원할 프로젝트를 선택하고, 해당 프로젝트에 등록하는 것이 전부입니다. - 휴대폰이 Wi-Fi에 연결되고 충전 중이면 - 휴대폰이 거대한 연구 프로젝트의 작은 조각을 받기 시작하고, 작업을 처리하여 다시 전송합니다.\n\nHTC의 채널에서 최신 뉴스를 따름으로써, 최신 뉴스를 따라잡고, HTC Power To Give 플랫폼을 통해 사용 가능한 새로운 프로젝트를 발견하고, 우리의 집합적 노력이 없이는 불가능할 연구의 놀라운 진전을 볼 수 있습니다.\n\n그러므로, 여기에 참여하여 미래의 일부가 되십시오.\n\n자세한 정보는 여기를 방문하십시오. <a href="http://www.htc.com/ptg">www.htc.com/ptg/</a>.</string><!--Welcome to the HTC Power To Give app. You are now part of the world\'s largest distributed volunteer computing network.\n\nBy participating in HTC Power To Give you are doing something amazing.\n\nThis app allows you to contribute your spare processing power to projects all around the world, including scientific, environmental and medical research, which could have a profound effect on all of our futures.\n\nAll you need to do now is choose the projects you want to support, register with them, and -/ once your phone is connected to WiFi and being charged -/ it will start receiving small pieces of big research projects, works them out and sends them back.\n\nBy following the latest news on HTC\'s channels, you can keep up to date on the latest news, discover new projects available through the HTC Power To Give platform, and see the amazing developments in research that without our collective efforts wouldn\'t be possible.\n\nSo please, plug in and be a part of the future.\n\nFor more information, please visit <a href="http://www.htc.com/ptg">www.htc.com/ptg/</a>.-->
+    <string name="welcome_begin">시작</string><!--BEGIN-->
+    
+<!-- terms of use -->
+    <string name="terms_of_use_title">사용 약관</string><!--Terms of Use-->
+    <string name="terms_of_use_agree">동의함</string><!--AGREE-->
+    <string name="terms_of_use_disagree">동의 안함</string><!--DISAGREE-->
+    
+<!-- generic -->
+    <string name="generic_yes">예</string><!--YES-->
+    <string name="generic_no">아니오</string><!--NO-->
+
+</resources>

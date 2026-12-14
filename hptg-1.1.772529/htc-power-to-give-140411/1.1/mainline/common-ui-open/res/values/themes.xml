@@ -1,0 +1,113 @@
+<resources>
+	<style name="HtcDeviceDefault" parent="@android:style/Theme.DeviceDefault" >
+        <!-- HTC Font Style Skin Change Start-->
+        <item name="textColorAutomotiveTitlePrimary">@color/automotive_title_primary</item>
+        <item name="textColorAutomotiveTitleSecondary">@color/automotive_title_secondary</item>
+        <item name="textColorButtonPrimaryColorDark">@color/b_button_primary</item>
+        <item name="textColorSeparatorPrimaryDark">@color/b_separator_primary</item>
+        <item name="textColorButtonPrimary">@color/button_primary</item>
+        <item name="textColorLabelOff">@color/label_off</item>
+        <item name="textColorLabelOn">@color/label_on</item>
+        <item name="textColorSeparatorPrimary">@color/separator_primary</item>
+        <item name="textColorTitlePrimary">@color/title_primary</item>
+        <item name="textColorTitleSecondary">@color/title_secondary</item>
+        <item name="textColorTogglePrimary">@color/toggle_primary</item>
+        <!-- HTC Font Style Skin Change End-->
+
+        <!-- HTC alert dialog style -->	
+        <item name="alertDialogStyle">@style/AlertDialog</item>
+        
+        <!-- HTC Button Style  -->
+        <item name="buttonStyle">@style/HtcButton</item>
+
+        <!--Default popup and listPopup style-->   
+        <item name="popupBubbleWindowStyle">@style/HtcWidget.PopupBubbleWindow</item>
+        <item name="listPopupBubbleWindowStyle">@style/HtcWidget.ListPopupBubbleWindow</item>          
+        <item name="dropDownExpandableListViewStyle">@style/HtcWidget.ExpandableListView.DropDown</item>
+        <item name="dropDownListViewStyle">@style/HtcWidget.ListView.DropDown</item>
+        
+        <item name="attr_progress_dialog_drawable">@drawable/htcseekbar</item>
+  
+        <!-- commoncontrol font style of color skin change -->
+        <item name="skin_b_button_primary">@color/b_button_primary</item>
+
+        <!-- Default ListItem style -->
+        <item name="htcListItemStyle">@style/htcListItem</item>
+
+        <!-- HtcSpinner -->
+        <item name="spinnerStyle">@style/HtcSpinnerStyle</item>
+
+        <!-- Carousel -->
+        <item name="carouselStyle">@style/CarouselStyle</item>
+
+        <!-- Common color for skin change -->
+        <item name="skin_color">@style/SkinColorStyle</item>
+
+        <!-- QuickContactBadge -->
+        <item name="quickContactBadgeStyle">@style/QuickContactBadgeStyle</item>
+
+        <!-- HtcListItemSeparator -->
+        <item name="htcListItemSeparatorStyle">@style/HtcListItemSeparatorStyle</item>
+
+		<!-- HtcEditText -->
+		<item name="htcEditTextStyle">@style/htcEditTextStyleDefault</item>
+
+        <!-- Footer -->
+        <item name="footerStyle">@style/FooterBarStyle</item>
+
+        <!-- HtcProgressBar -->
+        <item name="htcProgressBarStyle">@style/HTCProgressBarStyle</item>
+        <item name="htcProgressBarStyleIndeterminate">@style/HTCProgressBarStyle.Indeterminate</item>
+        <item name="htcProgressBarStyleIndeterminateSmall">@style/HTCProgressBarStyle.Indeterminate.Small</item>
+        <item name="htcProgressBarStyleHorizontalFull">@style/HTCProgressBarStyle.Full</item>
+        <!-- HtcSeekBar -->
+        <item name="htcSeekBarStyle">@style/HTCSeekBarStyle</item>
+        <!-- HtcPopupContainer -->
+        <item name="htcPopupContainerStyle">@style/HTCPopupContainerStyle</item>
+        
+        <item name="android:actionBarStyle">@style/ActionBar</item>
+        <item name="android:actionOverflowButtonStyle">@style/Widget.HTCDeviceDefault.ActionButton.Overflow</item>
+        <item name="android:actionBarSize">@dimen/ab_height</item>
+    </style>
+
+    <style name="CarouselTheme" parent="android:style/Theme">
+        <item name="fakescreenDisable">true</item>
+    </style>
+
+	<style name="ShareTheme_Trans_NoTitle">
+		<item name="android:windowNoTitle">true</item>
+		<item name="android:windowBackground">@android:color/transparent</item>
+		<item name="android:windowIsTranslucent">true</item>
+	</style>
+
+<!-- Puccini Change Context Menu Alert Dialog Stype e: Sean Lu-->
+    <!-- Deprecated ContextMenuTheme on Sense60-->
+	<style name="ContextMenuTheme">
+    <!-- item name="android:buttonStyle">@style/customButtonStyle</item-->
+    <item name="android:alertDialogTheme">@style/dialogAlertTheme</item>
+    </style>
+    <!-- Deprecated TextAppearance_Large_Inverse on Sense60-->
+    <style name="TextAppearance_Large_Inverse">
+        <item name="android:textColor">@color/list_item_primary_text</item>
+        <item name="android:textColorHint">?android:textColorHintInverse</item>
+        <item name="android:textColorHighlight">?android:textColorHighlightInverse</item>
+        <item name="android:textColorLink">?android:textColorLinkInverse</item>
+    </style>
+    <!-- Deprecated dialogAlertTheme on Sense60-->
+    <style name="dialogAlertTheme">
+	<!--item name="android:alertDialogStyle">@style/AlertDialogLight</item-->
+	    <item name="android:alertDialogStyle">?alertDialogStyle</item>
+        <!-- item name="android:windowTitleStyle">@android:style/DialogWindowTitle</item-->
+        <item name="android:windowBackground">@android:color/transparent</item>
+        <item name="android:windowContentOverlay">@null</item>
+        <item name="android:itemTextAppearance">@style/TextAppearance_Large_Inverse</item>
+        <item name="android:windowFrame">@null</item>
+        <item name="android:windowIsFloating">true</item>
+        <item name="android:windowAnimationStyle">@android:style/Animation.Dialog</item>
+        <item name="android:windowSoftInputMode">stateUnspecified|adjustPan</item>
+        <item name="android:windowCloseOnTouchOutside">true</item>
+        <item name="android:windowActionModeOverlay">true</item>
+        <item name="android:colorBackgroundCacheHint">@null</item>
+   </style>
+
+</resources>

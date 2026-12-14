@@ -1,0 +1,375 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- This file is part of BOINC. http://boinc.berkeley.edu Copyright (C) 2012 University of California  BOINC is free software; you can redistribute it and/or modify it under the terms of the GNU Lesser General Public License as published by the Free Software Foundation, either version 3 of the License, or (at your option) any later version.  BOINC is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the GNU Lesser General Public License for more details.  You should have received a copy of the GNU Lesser General Public License along with BOINC.  If not, see <http://www.gnu.org/licenses/>. -->
+<resources>
+<!-- Do not translate -->
+	<!--<string name="app_name">HTC Power To Give</string>-->
+<!-- Do not translate -->
+	<!--<string name="app_name_in_launcher">Power To Give</string>-->
+
+<!-- generic. used by multiple Activities/tabs -->
+    <string name="generic_loading">กำลังโหลด! โปรดรอสักครู่&#8230;</string><!--Loading! Please wait&#8230;-->
+
+<!-- attach project -->
+<!-- project list -->
+    <string name="attachproject_list_header">เลือกโปรเจ็ค</string><!--Choose a project-->
+    <string name="attachproject_list_manual_button">เพิ่มโปรเจ็คโดยใช้ URL</string><!--Add project by URL-->
+    <string name="attachproject_list_manual_dialog_title">ป้อน URL ของโปรเจ็ค</string><!--Enter project URL-->
+    <string name="attachproject_list_manual_dialog_button">เพิ่มโปรเจ็ค</string><!--Add project-->
+    <string name="attachproject_list_manual_no_url">โปรดป้อน URL ของโปรเจ็ค</string><!--Please enter project URL-->
+    <string name="attachproject_list_acctmgr_button">เพิ่มผู้จัดการบัญชี</string><!--Add account manager-->
+    <string name="attachproject_list_no_internet">ไม่มีการเชื่อมต่ออินเตอร์เน็ต</string><!--No Internet connection-->
+
+<!-- project login -->
+    <string name="attachproject_login_loading">ติดต่อเซิร์ฟเวอร์ของโปรเจ็ค&#8230;</string><!--Contacting project server&#8230;-->
+    <string name="attachproject_login_image_description">โลโก้โปรเจ็ค</string><!--Project logo.-->
+    <string name="attachproject_login_header_general_area">พื้นที่ทั่วไป:</string><!--General area:-->
+    <string name="attachproject_login_header_specific_area">พื้นที่เฉพาะ:</string><!--Specific area:-->
+    <string name="attachproject_login_header_description">รายละเอียด</string><!--Description-->
+    <string name="attachproject_login_header_categories">หมวด</string><!--Categories-->
+    <string name="attachproject_login_header_home">หน้าหลัก:</string><!--Home:-->
+    <string name="attachproject_login_header_url">เว็บไซต์:</string><!--Website:-->
+    <string name="attachproject_login_header_platform">Android:</string><!--Android:-->
+    <string name="attachproject_login_platform_supported">ประเภทอุปกรณ์ที่สามารถใช้กับโปรเจ็คนี้ได้</string><!--Device type is supported by this project-->
+    <string name="attachproject_login_platform_not_supported">อุปกรณ์นี้ไม่ไม่สามารถใช้กับโปรเจ็คนี้ได้</string><!--Device is not supported by this project-->
+    <string name="attachproject_login_category_terms_of_use">เงื่อนไขการใช้งานสำหรับ</string><!--Terms of use for-->
+    <string name="attachproject_login_accept_terms_of_use">โดยการสร้างบัญชีสำหรับโปรเจ็คนี้ ถือว่าคุณตอบรับเงื่อนไขการใช้งานดังที่แสดงไว้ข้างต้น</string><!--By creating an account with this project, you accept the terms of use as shown above.-->
+    <string name="attachproject_login_category_login">ลงชื่อเข้าใช้โดยใช้ชื่อบัญชีที่มีอยู่</string><!--Sign in with existing account-->
+    <string name="attachproject_login_header_id_email">อีเมล์</string><!--Email-->
+    <string name="attachproject_login_header_id_name">ชื่อ</string><!--Name-->
+    <string name="attachproject_login_header_id_username">ชื่อผู้ใช้งาน</string><!--Username-->
+    <string name="attachproject_login_header_pwd">รหัสผ่าน</string><!--Password-->
+<!-- ex. New to Einstein project?-->
+    <string name="attachproject_login_category_creation">ใหม่สำหรับ</string><!--New to -->
+    <string name="attachproject_login_header_creation_enabled">ลงทะเบียนบัญชีเพื่อเข้าร่วม:</string><!--Register an account to participate:-->
+    <string name="attachproject_login_header_creation_client_disabled">ไปที่เว็บไซต์ของโปรเจ็คเพื่อสร้างบัญชี:</string><!--Visit project website to create an account:-->
+    <string name="attachproject_login_header_creation_disabled">นี้ โปรเจ็คนี้ไม่อนุญาตให้ทำการสร้างบัญชีใหม่ในขณะนี้</string><!--Project does currently not allow creation of new accounts!-->
+    <string name="attachproject_login_button_registration">ลงทะเบียน</string><!--Register-->
+    <string name="attachproject_login_button_login">ลงชื่อเข้าใช้</string><!--Sign in-->
+    <string name="attachproject_login_button_forgotpw">ลืมรหัสผ่าน</string><!--Forgot Password-->
+    <string name="attachproject_login_error_toast">การติดต่อกับเซิร์ฟเวอร์ของโปรเจ็คล้มเหลว!</string><!--Contacting project failed!-->
+    <string name="attachproject_login_attached">แนบ</string><!--Attached-->
+<!-- project registration -->
+<!-- ex. Account registration for Einstein project?-->
+    <string name="attachproject_registration_header">การลงทะเบียนบัญชีสำหรับ</string><!--Account registration for -->
+    <string name="attachproject_registration_header_url">โครงการ</string><!--Project-->
+    <string name="attachproject_registration_header_email">อีเมล์</string><!--Email-->
+    <string name="attachproject_registration_header_username">ชื่อ</string><!--Name-->
+    <string name="attachproject_registration_header_teamname">ทีม</string><!--Team-->
+    <string name="attachproject_registration_header_pwd">รหัสผ่าน</string><!--Password-->
+<!-- Retype password -->
+    <string name="attachproject_registration_header_pwd_confirm">พิมพ์ใหม่</string><!--Retype-->
+<!-- Create account -->
+    <string name="attachproject_registration_button">สร้าง</string><!--Create-->
+<!-- account manager -->
+    <string name="attachproject_acctmgr_header">เพิ่มผู้จัดการบัญชี</string><!--Add account manager-->
+    <string name="attachproject_acctmgr_header_url">URL</string><!--URL-->
+    <string name="attachproject_acctmgr_header_name">ผู้ใช้</string><!--User-->
+    <string name="attachproject_acctmgr_header_pwd">รหัสผ่าน</string><!--Password-->
+    <string name="attachproject_acctmgr_header_pwd_confirm">พิมพ์ใหม่</string><!--Retype-->
+    <string name="attachproject_acctmgr_button">เพิ่ม</string><!--Add-->
+<!-- error strings -->
+    <string name="attachproject_error_wrong_name">ไม่พบผู้ใช้</string><!--User not found-->
+    <string name="attachproject_error_short_pwd">รหัสผ่านสั้นเกินไป</string><!--Password too short-->
+    <string name="attachproject_error_no_internet">การเชื่อมต่อล้มเหลว</string><!--Connection failure-->
+    <string name="attachproject_error_pwd_no_match">รหัสผ่านไม่ตรงกัน</string><!--Passwords do not match-->
+    <string name="attachproject_error_no_url">โปรดป้อน URL</string><!--Please enter URL-->
+    <string name="attachproject_error_no_email">โปรดป้อนที่อยู่อีเมล์</string><!--Please enter Email address-->
+    <string name="attachproject_error_no_pwd">โปรดป้อนรหัสผ่าน</string><!--Please enter a password-->
+    <string name="attachproject_error_no_name">โปรดป้อนชื่อผู้ใช้</string><!--Please enter user name-->
+    <string name="attachproject_error_unknown">ล้มเหลว</string><!--failed-->
+    <string name="attachproject_error_bad_username">มีการปฏิเสธชื่อผู้ใช้</string><!--User name refused-->
+    <string name="attachproject_error_email_in_use">มีการใช้อีเมล์นี้อยู่แล้ว</string><!--Email is already in use-->
+    <string name="attachproject_error_project_down">โปรเจ็คออฟไลน์</string><!--Project is offline-->
+    <string name="attachproject_error_email_bad_syntax">มีการปฏิเสธอีเมล์</string><!--Email refused-->
+    <string name="attachproject_error_bad_pwd">มีการปฏิเสธรหัสผ่าน</string><!--Password refused-->
+    <string name="attachproject_error_creation_disabled">ปิดใช้งานการสร้างบัญชีสำหรับโปรเจ็คนี้</string><!--Account creation is disabled on this project-->
+    <string name="attachproject_error_invalid_url">URL ไม่ถูกต้อง</string><!--Invalid URL-->
+<!-- working activity -->
+    <string name="attachproject_working_back_button">กลับ</string><!--Back-->
+    <string name="attachproject_working_finish_button">เสร็จ</string><!--Finish-->
+    <string name="attachproject_working_check_desc">สำเร็จ</string><!--Successful-->
+    <string name="attachproject_working_failed_desc">ล้มเหลว</string><!--Failed-->
+    <string name="attachproject_working_ongoing">&#8230;</string>
+    <string name="attachproject_working_finished">.</string>
+    <string name="attachproject_working_description">:</string>
+    <string name="attachproject_working_connect">เชื่อมต่อ</string><!--Connect-->
+    <string name="attachproject_working_verify">ตรวจสอบบัญชี</string><!--Verify account-->
+    <string name="attachproject_working_register">ลงทะเบียนบัญชี</string><!--Register account-->
+    <string name="attachproject_working_login">เข้าสู่ระบบ</string><!--Log in-->
+    <string name="attachproject_working_acctmgr">เพิ่มผู้จัดการบัญชี</string><!--Add account manager-->
+    <string name="attachproject_working_acctmgr_sync">ซิงโครไนซ์</string><!--Synchronize-->
+
+<!-- tab names -->
+    <string name="tab_status">สถานะ</string><!--Status-->
+    <string name="tab_projects">โปรเจ็ค</string><!--Projects-->
+    <string name="tab_tasks">งาน</string><!--Tasks-->
+    <string name="tab_transfers">ถ่ายโอน</string><!--Transfers-->
+    <string name="tab_preferences">การกำหนดค่าลักษณะ</string><!--Preferences-->
+    <string name="tab_notices">คำเตือน</string><!--Notices-->
+    <string name="tab_desc">ระบบนำทาง</string><!--Navigation-->
+
+<!-- status strings -->
+    <string name="status_running">คำนวณ</string><!--Computing-->
+    <string name="status_running_long">ขอขอบคุณสำหรับการเข้าร่วม</string><!--Thank you for participating.-->
+    <string name="status_paused">ถูกระงับ</string><!--Suspended-->
+    <string name="status_idle">ไม่มีอะไรให้ทำ</string><!--Nothing to do-->
+    <string name="status_idle_long">กำลังรองาน&#8230;</string><!--Waiting for tasks&#8230;-->
+    <string name="status_computing_disabled">ถูกระงับ</string><!--Suspended-->
+    <string name="status_computing_disabled_long">กด เล่น เพื่อดำเนินการด้านเครือข่ายและคำนวณต่อไป</string><!--Press play to resume network and computation.-->
+    <string name="status_launching">กำลังเริ่ม&#8230;</string><!--Starting&#8230;-->
+    <string name="status_noproject">เลือกโปรเจ็คเพื่อเข้าร่วม</string><!--Choose a project to participate in.-->
+    <string name="status_closing">กำลังปิด&#8230;</string><!--Closing&#8230;-->
+    <string name="status_benchmarking">เกณฑ์มาตรฐาน&#8230;</string><!--Benchmarking&#8230;-->
+    <string name="status_image_description">ภาพโปรเจ็ค</string><!--project image-->
+    <string name="status_task_paused">งานถูกระงับ</string><!--Tasks suspended.-->
+    <string name="status_task_idle">ไม่มีอะไรให้ทำ</string><!--Nothing to do.-->
+    <string name="status_task_computing_disabled">งานถูกระงับ</string><!--Tasks suspended.-->
+    
+<!-- preferences tab strings -->
+    <string name="prefs_loading">การกำหนดค่าลักษณะการอ่าน&#8230;</string><!--Reading preferences&#8230;-->
+    <string name="prefs_submit_button">บันทึก</string><!--Save-->
+    <string name="prefs_dialog_title">ป้อนค่าใหม่</string><!--Enter new value-->
+    <string name="prefs_dialog_title_selection">เลือก</string><!--Select-->
+    <string name="prefs_category_general">ทั่วไป</string><!--General-->
+    <string name="prefs_category_network">เครือข่าย</string><!--Network-->
+    <string name="prefs_category_power">พลังงาน</string><!--Power-->
+    <string name="prefs_category_cpu">CPU</string><!--CPU-->
+    <string name="prefs_category_storage">อุปกรณ์เก็บข้อมูล</string><!--Storage-->
+    <string name="prefs_category_memory">หน่วยความจำ</string><!--Memory-->
+    <string name="prefs_category_debug">ดีบั้ก</string><!--Debug-->
+    <string name="prefs_show_advanced_header">แสดงการกำหนดค่าลักษณะขั้นสูงและการควบคุม&#8230;</string><!--Show advanced preferences and controls&#8230;-->
+    <string name="prefs_suspend_when_screen_on">หยุดการคำนวณชั่วคราวเมื่อเปิดใช้หน้าจอ</string><!--Pause computation when screen is on-->
+	<string name="prefs_stationary_device_mode_header">โหมดอุปกรณ์ที่อยู่กับที่</string><!--Stationary device mode-->
+	<string name="prefs_stationary_device_mode_description">อนุญาตให้ทำการคำนวณโดยไม่ขึ้นกับการกำหนดค่าลักษณะการใช้พลังงาน เปิดใช้งานเฉพาะเมื่ออุปกรณ์ไม่มีแบตเตอรี่</string><!--Allows computation regardless of Power preferences. Only enable if device does not have a battery.-->
+    <string name="prefs_power_source_header">แหล่งพลังงานสำหรับการคำนวณ</string><!--Power sources for computation-->
+<!-- Not translate HTC Power To Give -->
+    <string name="prefs_power_source_description">เลือกแหล่งพลังงาน HTC Power To Give สำหรับใช้ในการคำนวณ</string><!--Selects power sources HTC Power To Give is allowed to use for computation.-->
+    <string name="prefs_power_source_ac">ซ็อกเก็ตผนัง</string><!--Wall socket-->
+    <string name="prefs_power_source_usb">การเชื่อมต่อ USB</string><!--USB connection-->
+    <string name="prefs_power_source_wireless">อุปกรณ์ชาร์จไร้สาย</string><!--Wireless charger-->
+    <string name="prefs_power_source_battery">แบตเตอรี่</string><!--Battery-->
+    <string name="battery_charge_min_pct_header">ระดับแบตเตอรี่ต่ำ</string><!--Min. battery level-->
+<!-- Not translate HTC Power To Give -->
+    <string name="battery_charge_min_pct_description">HTC Power To Give ระงับการคำนวณเมื่อระดับพลังงานแบตเตอรี่ต่ำกว่าที่กำหนดไว้</string><!--HTC Power To Give suspends computation below defined battery charge level.-->
+    <string name="battery_temperature_max_header">อุณหภูมิแบตเตอรี่สูงสุด</string><!--Max. battery temperature-->
+<!-- Not translate HTC Power To Give -->
+    <string name="battery_temperature_max_description">HTC Power To Give ระงับการคำนวณเมื่ออุณหภูมิแบตเตอรี่สูงกว่าที่กำหนดไว้ ไม่แนะนำให้เปลี่ยนค่านี้</string><!--HTC Power To Give suspends computation above defined battery temperature. It is not recommended to change this value.-->
+    <string name="prefs_disk_max_pct_header">พื้นที่เก็บข้อมูลที่ใช้ไปสูงสุด</string><!--Max. used storage space-->
+<!-- Not translate HTC Power To Give -->
+    <string name="prefs_disk_max_pct_description">จะมีการอนุญาตให้ HTC Power To Give ใช้พื้นที่เก็บข้อมูลเป็นจำนวนกี่เปอร์เซนต์ในอุปกรณ์ของคุณ?</string><!--How many percent of your device\'s storage space is HTC Power To Give allowed to use?-->
+    <string name="prefs_disk_min_free_gb_header">พื้นที่เก็บข้อมูลสำรองขั้นต่ำ</string><!--Min. spare storage-->
+    <string name="prefs_disk_min_free_gb_description">จะต้องมีพื้นที่เก็บข้อมูลที่ว่างเป็นจำนวนเท่าใดสำหรับอุปกรณ์ของคุณ?</string><!--How much of your device\'s storage space shall stay free?-->
+    <string name="prefs_disk_access_interval_header">ช่วงการเข้าถึง</string><!--Access interval-->
+    <string name="prefs_disk_access_interval_description">แนะนำช่วงระหว่างการเข้าถึงดิสค์</string><!--Suggests an interval between disk accesses-->
+    <string name="prefs_network_daily_xfer_limit_mb_header">ขีดจำกัดการถ่ายโอนรายวัน</string><!--Daily transfer limit-->
+<!-- Not translate HTC Power To Give -->
+    <string name="prefs_network_daily_xfer_limit_mb_description">จำกัดการแลกเปลี่ยนข้อมูลรายวันสำหรับ HTC Power To Give</string><!--Limits the daily data traffic caused by HTC Power To Give.-->
+    <string name="prefs_network_wifi_only_header">ถ่ายโอนงานผ่าน WiFi เท่านั้น</string><!--Transfer tasks on WiFi only-->
+    <string name="prefs_autostart_header">เริ่มโดยอัตโนมัติ</string><!--Autostart-->
+    <string name="prefs_show_notification_header">แสดงการแจ้งเตือนเมื่อถูกระงับชั่วคราว</string><!--Show notification when suspended-->
+    <string name="prefs_cpu_number_cpus_header">CPU หลักที่มีการใช้</string><!--Used CPU cores-->
+<!-- Not translate HTC Power To Give -->
+    <string name="prefs_cpu_number_cpus_description">จำกัดจำนวน CPU หลักที่ HTC Power To Give ใช้สำหรับการคำนวณ</string><!--Limits the number of CPU cores HTC Power To Give uses for computation.-->
+    <string name="prefs_cpu_other_load_suspension_header">หยุดพักชั่วคราวเมื่อระดับการใช้งาน CPU สูงกว่า</string><!--Pause at CPU usage above-->
+<!-- Not translate HTC Power To Give -->
+    <string name="prefs_cpu_other_load_suspension_description">กำหนดระดับที่ HTC Power To Give จะมีการหยุดพักการคำนวณ เนื่องด้วยการใช้งาน CPU ของแอปพลิเคชันอื่น</string><!--Determines when HTC Power To Give pauses computation due to other app\'s CPU usage.-->
+    <string name="prefs_cpu_time_max_header">ขีดจำกัด CPU</string><!--CPU limit-->
+<!-- Not translate HTC Power To Give -->
+    <string name="prefs_cpu_time_max_description">จำกัดระยะเวลา CPU ที่ HTC Power To Give ใช้สำหรับการคำนวณ</string><!--Limits the CPU time HTC Power To Give uses for computation.-->
+    <string name="prefs_memory_max_idle_header">ขีดจำกัด RAM</string><!--RAM limit-->
+    <string name="prefs_memory_max_idle_description">จำกัดจำนวนงาน RAM ที่ได้รับอนุญาตให้ใช้งานได้</string><!--Limits the amount of RAM tasks are allowed to occupy.-->
+<!-- Do not translate -->
+	<!--<string name="prefs_client_log_flags_header">HTC Power To Give Client log flags</string>-->
+<!-- Do not translate -->
+	<!--<string name="prefs_gui_log_level_header">GUI log level</string>-->
+<!-- Do not translate -->
+	<!--<string name="prefs_gui_log_level_description">Specifies verbosity of GUI log messages.</string>-->
+<!-- Do not translate -->
+	<!--<string name="prefs_unit_mb">MB</string>-->
+<!-- Do not translate -->
+	<!--<string name="prefs_unit_gb">GB</string>-->
+<!-- Do not translate -->
+	<!--<string name="prefs_unit_pct">%</string>-->
+<!-- Do not translate -->
+	<!--<string name="prefs_unit_celcius">&#0176;C</string>-->
+<!-- seconds -->
+    <string name="prefs_unit_seconds">วินาที</string><!--s-->
+    <string name="prefs_romaing_option_alert">อาจมีค่าใช้จ่ายเพิ่มเติมตามแผนการให้บริการข้อมูล</string><!--Additional charges may apply per data plan.-->
+<!-- preferences confirm dialog -->
+    <string name="prefs_confirm_uncheck_wifi_only_title">เตือนค่าธรรมเนียมการใช้ข้อมูล</string><!--Data fee warning-->
+    <string name="prefs_confirm_uncheck_wifi_only_message">การใช้บริการนี้มีการผ่านการเชื่อมต่อเครือข่ายมือถือของคุณ อาจส่งผลให้มีค่าใช้จ่ายเพิ่มเติมจากผู้ให้บริการไร้สายของคุณ หากคุณไม่มีการใช้แผนการให้บริการข้อมูลที่ไม่จำกัด คุณต้องการดำเนินการต่อหรือไม่?</string><!--Using this service over your mobile network connection may result in additional fees from your wireless provider if you do not have an unlimited data plan. Do you want to continue?-->
+
+<!-- projects tab strings -->
+    <string name="projects_loading">โปรเจ็คสำหรับการอ่าน&#8230;</string><!--Reading projects&#8230;-->
+    <string name="projects_add">เพิ่มโปรเจ็ค</string><!--Add project-->
+    <string name="projects_icon">ไอคอนของโปรเจ็ค</string><!--Project icon-->
+    <string name="projects_credits_header">เครดิต:</string><!--Credit:-->
+    <string name="projects_credits_host_header">(บนอุปกรณ์ชิ้นนี้)</string><!--(on this device)-->
+    <string name="projects_credits_user_header">(ทั้งหมด)</string><!--(total)-->
+<!-- project status strings -->
+    <string name="projects_status_suspendedviagui">ระงับโดยผู้ใช้</string><!--Suspended by user-->
+    <string name="projects_status_dontrequestmorework">จะไม่ได้รับงานใหม่</string><!--Won\'t get new tasks-->
+    <string name="projects_status_ended">โปรเจ็คสิ้นสุด - สามารถลบออกได้</string><!--Project ended -/ OK to remove-->
+    <string name="projects_status_detachwhendone">จะลบรายการเมื่องานเสร็จสิ้น</string><!--Will remove when tasks done-->
+    <string name="projects_status_schedrpcpending">ผู้กำหนดตารางเวลาร้องขอให้รอ</string><!--Scheduler request pending-->
+    <string name="projects_status_schedrpcinprogress">กำลังทำการร้องขอให้ดำเนินการกำหนดตารางเวลา</string><!--Scheduler request in progress-->
+    <string name="projects_status_trickleuppending">กำลังรอดำเนินการส่งข้อจากแอพพลิเคชันไปยังเซิร์ฟเวอร์</string><!--Trickle up message pending-->
+    <string name="projects_status_backoff">การสื่อสารกำหนดไว้ที่เวลา:</string><!--Communication scheduled in:-->
+<!-- project controls -->
+    <string name="projects_control_dialog_title">คำสั่งโปรเจ็ค:</string><!--Project commands:-->
+    <string name="projects_control_visit_website">แวะไปยังเว็บไซต์</string><!--Visit website-->
+    <string name="projects_control_update">อัพเดต</string><!--Update-->
+    <string name="projects_control_remove">ลบ</string><!--Remove-->
+    <string name="projects_control_suspend">ระงับ</string><!--Suspend-->
+    <string name="projects_control_resume">ดำเนินการต่อ</string><!--Resume-->
+    <string name="projects_control_nonewtasks">ไม่มีงานใหม่</string><!--No new tasks-->
+    <string name="projects_control_allownewtasks">อนุญาตให้ทำงานใหม่</string><!--Allow new tasks-->
+    <string name="projects_control_reset">รีเซ็ต</string><!--Reset-->
+    <string name="projects_control_dialog_title_acctmgr">คำสั่งผู้จัดการบัญชี:</string><!--Account manager commands:-->
+    <string name="projects_control_sync_acctmgr">ซิงโครไนซ์</string><!--Synchronize-->
+    <string name="projects_control_remove_acctmgr">ปิดการใช้งาน</string><!--Disable-->
+<!-- project confirm dialog -->
+    <string name="projects_confirm_detach_title">ลบโปรเจ็คนี้หรือไม่</string><!--Remove project?-->
+<!-- Not translate HTC Power To Give -->
+    <string name="projects_confirm_detach_message">คุณแน่ใจหรือไม่ว่าต้องการลบ %1$s ออกจาก HTC Power To Give?</string><!--Are you sure you want to remove %1$s from HTC Power To Give?-->
+    <string name="projects_confirm_detach_confirm">ลบ</string><!--Remove-->
+    <string name="projects_confirm_reset_title">รีเซ็ตโปรเจ็ค</string><!--Reset project-->
+    <string name="projects_confirm_reset_message">คุณแน่ใจหรือไม่ว่าคุณต้องการรีเซ็ต %1$s\?</string><!--Are you sure you want to reset %1$s\?-->
+    <string name="projects_confirm_reset_confirm">รีเซ็ต</string><!--Reset-->
+    <string name="projects_confirm_remove_acctmgr_title">ปิดการใช้งานผู้จัดการบัญชี</string><!--Disable account manager-->
+    <string name="projects_confirm_remove_acctmgr_message">คุณแน่ใจหรือไม่ว่าคุณต้องการหยุดโดยใช้ %1$s\?</string><!--Are you sure you want to stop using %1$s\?-->
+    <string name="projects_confirm_remove_acctmgr_confirm">ปิดการใช้งาน</string><!--Disable-->
+
+<!-- tasks tab strings -->
+    <string name="tasks_header_name">ชื่องาน:</string><!--Task Name:-->
+    <string name="tasks_header_elapsed_time">เวลาที่ผ่านไปแล้ว:</string><!--Elapsed time:-->
+    <string name="tasks_header_project_paused">(ถูกระงับ)</string><!--(suspended)-->
+    <string name="tasks_header_deadline">กำหนดเวลา:</string><!--Deadline:-->
+    <string name="tasks_result_new">ใหม่</string><!--new-->
+    <string name="tasks_result_files_downloading">กำลังรอเพื่อดาวน์โหลด</string><!--waiting for download-->
+    <string name="tasks_result_files_downloaded">ดาวน์โหลดเสร็จสมบูรณ์</string><!--download complete-->
+    <string name="tasks_result_compute_error">การคำนวณมีข้อผิดพลาด</string><!--computation error-->
+    <string name="tasks_result_files_uploading">กำลังอัพโหลด</string><!--uploading-->
+    <string name="tasks_result_files_uploaded">การอัพโหลดเสร็จสมบูรณ์</string><!--upload complete-->
+    <string name="tasks_result_aborted">หยุดดำเนินการแล้ว</string><!--aborted-->
+    <string name="tasks_result_upload_failed">การอัพโหลดล้มเหลว</string><!--upload failed-->
+    <string name="tasks_result_overdue">overdue</string>
+    <string name="tasks_active_uninitialized">พร้อม</string><!--ready-->
+    <string name="tasks_active_executing">กำลังดำเนินการ</string><!--running-->
+    <string name="tasks_active_suspended">ถูกระงับ</string><!--suspended-->
+    <string name="tasks_active_abort_pending">กำลังทำการระงับ</string><!--suspending-->
+    <string name="tasks_active_quit_pending">กำลังทำการระงับ</string><!--suspending-->
+    <string name="tasks_custom_suspended_via_gui">ถูกระงับ</string><!--suspended-->
+    <string name="tasks_custom_project_suspended_via_gui">โปรเจ็คถูกระงับ</string><!--project suspended-->
+    <string name="tasks_custom_ready_to_report">พร้อมสำหรับการรายงาน</string><!--ready to report-->
+    <string name="tasks_cmd_pause_task">หยุดงานชั่วคราว</string><!--Pause Task-->
+    <string name="tasks_cmd_resume_task">ดำเนินงานต่อ</string><!--Resume Task-->
+    <string name="tasks_cmd_delete_task">ลบงาน</string><!--Delete Task-->
+
+<!-- confirmation dialog -->
+    <string name="confirm_abort_task_title">หยุดดำเนินงานหรือไม่?</string><!--Abort task?-->
+    <string name="confirm_abort_task_message">หยุดดำเนินงาน:</string><!--Abort task:-->
+    <string name="confirm_abort_task_confirm">หยุดดำเนินการ</string><!--Abort-->
+    <string name="confirm_cancel">ยกเลิก</string><!--Cancel-->
+    <string name="confirm_image_desc">กล่องโต้ตอบเพื่อยืนยัน</string><!--Confirmation dialog-->
+
+<!-- transfers tab strings -->
+    <string name="trans_loading">ถ่ายโอนการอ่าน&#8230;</string><!--Reading transfers&#8230;-->
+    <string name="trans_upload">อัพโหลด</string><!--Upload-->
+    <string name="trans_download">ดาวน์โหลด</string><!--Download-->
+    <string name="trans_retryin">ลองใหม่ในเวลา</string><!--retry in-->
+    <string name="trans_failed">ล้มเหลว</string><!--failed-->
+    <string name="trans_suspended">ถูกระงับ</string><!--suspended-->
+    <string name="trans_active">ดำเนินการ</string><!--active-->
+    <string name="trans_pending">รอ</string><!--pending-->
+    <string name="trans_projectbackoff">โปรเจ็คยืดเวลาออก</string><!--project backoff-->
+    <string name="trans_header_name">ไฟล์:</string><!--File:-->
+    <string name="trans_control_retry">ลองถ่ายโอนอีกครั้ง</string><!--Retry transfers-->
+    <string name="confirm_abort_trans_title">หยุดดำเนินการถ่ายโอนหรือไม่?</string><!--Abort transfer?-->
+    <string name="confirm_abort_trans_message">หยุดดำเนินการไฟล์:</string><!--Abort File:-->
+    <string name="confirm_abort_trans_confirm">หยุดดำเนินการ</string><!--Abort-->
+
+<!-- notices tab strings -->
+    <string name="notices_loading">คำเตือนการอ่าน&#8230;</string><!--Reading notices&#8230;-->
+
+<!-- eventlog tab strings -->
+    <string name="eventlog_loading">กำลังโหลดข้อความบันทึก&#8230;</string><!--Loading log messages&#8230;-->
+<!-- Do not translate -->
+	<!--<string name="eventlog_client_header">Client Messages</string>-->
+<!-- Do not translate -->
+	<!--<string name="eventlog_gui_header">GUI Messages</string>-->
+    <string name="eventlog_copy_toast">มีการคัดลอกข้อความบันทึกไปยังคลิปบอร์ด</string><!--Log copied to clipboard.-->
+<!-- Not translate HTC Power To Give, Android -->
+    <string name="eventlog_email_subject">ข้อความบันทึกกิจกรรมสำหรับ HTC Power To Give บน Android:</string><!--Event Log for HTC Power To Give on Android:-->
+
+<!-- suspend reasons -->
+    <string name="suspend_unknown">การคำนวณถูกระงับ</string><!--Computation suspended.-->
+    <string name="suspend_batteries">เชื่อมต่ออุปกรณ์ของคุณเข้ากับอุปกรณ์ชาร์จไฟเพื่อทำการคำนวณต่อ</string><!--Connect your device to a charger to continue computing.-->
+    <string name="suspend_screen_on">ปิดหน้าจอเพื่อทำการคำนวณต่อ</string><!--Turn screen off to continue computing.-->
+    <string name="suspend_useractive">ผู้ใช้มีการใช้งานอยู่</string><!--User is active.-->
+    <string name="suspend_tod">อยู่นอกกรอบเวลาการคำนวณ</string><!--Out of computation time-/frame.-->
+<!-- Not translate HTC Power To Give -->
+    <string name="suspend_bm">HTC Power To Give กำลังตรวจสอบเกณฑ์มาตรฐานสำหรับอุปกรณ์ของคุณ&#8230;</string><!--HTC Power To Give is benchmarking your device&#8230;-->
+    <string name="suspend_disksize">พื้นที่ว่างบนดิสก์ไม่เพียงพอ</string><!--Out of disk space.-->
+    <string name="suspend_cputhrottle">ตั้งเวลาเพื่อให้สอดคล้องกับขีดจำกัดของ CPU</string><!--Scheduled CPU throttle.-->
+    <string name="suspend_noinput">ไม่มีกิจกรรมผู้ใช้ล่าสุด</string><!--No recent user activity.-->
+    <string name="suspend_delay">การเริ่มต้นใช้งานล่าช้า</string><!--Initialization delay.-->
+    <string name="suspend_exclusiveapp">กำลังดำเนินการแอพพลิเคชั่นพิเศษอยู่</string><!--An exclusive app is running.-->
+    <string name="suspend_cpu">อุปกรณ์ของคุณกำลังใช้งานการแอพพลิเคชันอื่นอยู่</string><!--Your device is busy with other apps.-->
+<!-- Not translate HTC Power To Give -->
+    <string name="suspend_network_quota">HTC Power To Give ถึงขีดจำกัดการถ่ายโอนผ่านเครือข่าย</string><!--HTC Power To Give reached network transfer limit.-->
+    <string name="suspend_os">หยุดโดย Android</string><!--Stopped by Android.-->
+    <string name="suspend_wifi">ไม่มีการเชื่อมต่อเข้า WiFi</string><!--Not connected to WiFi.-->
+    <string name="suspend_battery_charging">จะต้องชาร์จแบตเตอรี่ก่อนดำเนินการคำนวณอีกครั้ง</string><!--Battery needs to charge before resuming computation.-->
+    <string name="suspend_battery_charging_long">จะมีการดำเนินการคำนวณอีกครั้งเมื่อแบตเตอรี่ชาร์จจนถึงระดับ %1$d%% (ปัจจุบันอยู่ที่ระดับ %2$d%%)</string><!--Computing will resume when battery charge reaches %1$d%% (currently %2$d%%)-->
+    <string name="suspend_battery_overheating">กำลังรอให้แบตเตอรี่เย็นตัวลง</string><!--Waiting for battery to cool down-->
+    <string name="suspend_user_req">กำลังดำเนินการคำนวณอีกครั้ง&#8230;</string><!--Resuming computation&#8230;-->
+    <string name="suspend_network_user_req">แมนน่วล</string><!--manually.-->
+
+<!-- rpc reasons -->
+    <string name="rpcreason_userreq">มีการร้องขอโดยผู้ใช้</string><!--Requested by user-->
+    <string name="rpcreason_needwork">เพื่อเรียกใช้งาน</string><!--To fetch work-->
+    <string name="rpcreason_resultsdue">เพื่อรายงานงานที่ทำเสร็จสมบูรณ์แล้ว</string><!--To report completed tasks-->
+    <string name="rpcreason_trickleup">เพื่อส่งข้อความไปยังเซิร์ฟเวอร์</string><!--To send trickle-/up message-->
+    <string name="rpcreason_acctmgrreq">มีการร้องขอโดยผู้จัดการบัญชี</string><!--Requested by account manager-->
+    <string name="rpcreason_init">การเริ่มต้นโปรเจ็ค</string><!--Project initialization-->
+    <string name="rpcreason_projectreq">มีการร้องขอโดยโปรเจ็ค</string><!--Requested by project-->
+    <string name="rpcreason_unknown">ไม่ทราบสาเหตุ</string><!--Unknown reason-->
+
+<!-- menu -->
+    <string name="menu_refresh">รีเฟรช</string><!--Refresh-->
+    <string name="menu_emailto">ส่งเป็นอีเมล์</string><!--Send as Email-->
+    <string name="menu_copy">คัดลอกไปยังคลิปบอร์ด</string><!--Copy to Clipboard-->
+    <string name="menu_eventlog">บันทึกเหตุการณ์</string><!--Event Log-->
+    <string name="menu_exit">ออก</string><!--Exit-->
+    <string name="menu_run_mode_disable">ระงับ</string><!--Suspend-->
+    <string name="menu_run_mode_enable">ทำต่อ</string><!--Resume-->
+    <string name="menu_about">เกี่ยวกับ</string><!--About-->
+    <string name="menu_help">ช่วยเหลือ</string><!--Help-->
+
+<!-- about dialog -->
+    <string name="about_button">กลับ</string><!--Return-->
+    <string name="about_title">เกี่ยวกับ</string><!--About-->
+<!-- Do not translate -->
+	<!--<string name="about_name">HTC Power To Give</string>-->
+    <string name="about_version">เวอร์ชัน</string><!--Version-->
+<!-- Not translate HTC Power To Give, BOINC -->
+    <string name="about_name_desc">HTC โลโก้ HTC lและ HTC Power To Giveเป็นเครื่องหมายการค้าของ HTC Corporation\n\nHTC Power To Give ได้รับการก่อตั้งขึ้นโดยใช้ BOINC (Berkeley Open Infrastructure for Network Computing) ซึ่งเป็นซอฟต์แวร์แหล่งที่มาแบบเปิดที่ได้รับการพัฒนาขึ้นโดยมหาวิทยาลัยแคลิฟอร์เนีย Berkeley ประเทศสหรัฐอเมริกา สนับสนุนเงินทุนโดย National Science Foundation</string><!--HTC, the HTC logo, and HTC Power To Give are trademarks of HTC Corporation.\n\nHTC Power To Give was built using BOINC (Berkeley Open Infrastructure for Network Computing), open source software developed at University of California, Berkeley, USA with funding from the National Science Foundation.-->
+    <string name="about_copyright">ลิขสิทธิ์ \u00A9 2014 HTC Corporation สงวนลิขสิทธิ์</string><!--Copyright \u00A9 2014 HTC Corporation. All Rights Reserved.-->
+    
+<!-- welcome -->
+    <string name="welcome_title">ยินดีต้อนรับ</string><!--Welcome-->
+<!-- Not translate HTC Power To Give, Web Url -->
+    <string name="welcome_message">ยินดีต้อนรับเข้าสู่แอพพลิเคชัน HTC Power To Give ขณะนี้คุณเป็นส่วนหนึ่งของเครือข่ายการดำเนินการอาสาที่มีขนาดใหญ่ที่สุดในโลก\n\n การที่คุณเข้าร่วม HTC Power To Give ถือการเป็นการกระทำที่น่าประทับใจยิ่ง\n\nแอพพลิเคชันนี้จะช่วยให้คุณสามารถมีส่วนในการสนับสนุนพลังงานการดำเนินการที่มีสำรองไว้ให้แก่โครงการทั่วโลก รวมถึง การวิจัยทางวิทยาศาสตร์ ด้านสิ่งแวดล้อม และทางการแพทย์ ซึ่งอาจมีผลต่ออนาคตของพวกเราทั้งหมด\n\n สิ่งที่คุณต้องทำในตอนนี้คือ เลือกโครงการที่คุณต้องการสนับสนุน ลงทะเบียน และเมื่อโทรศัพท์ของคุณมีการเชื่อมต่อเข้า WiFi และอยู่ระหว่างการชาร์จ - คุณจะได้รับรายการย่อยๆ จากโครงการวิจัย จากนั้น ให้ดำเนินการ และส่งกลับเมื่อเสร็จสิ้น\n\n ในการติดตามข่าวสารล่าสุดบนแชนแนล HTC คุณจะได้รับข้อมูลที่อัพเดตเกี่ยวกับข่าวสารล่าสุด โครงการใหม่ที่เพิ่มขึ้นในแพลตฟอร์ม HTC Power To Give ตลอดเวลา และคุณจะเห็นการพัฒนาที่น่าอัศจรรย์ใจในการวิจัยซึ่งไม่สามารถบรรลุได้หากไม่ได้รับการสนับสนุนจากพวกเรา\n\nดังนั้น โปรดชาร์จโทรศัพท์ของคุณและเป็นส่วนหนึ่งของอนาคตสำหรับพวกเรา\n\nสำหรับข้อมูลเพิ่มเติม โปรดไปที่ <a href="http://www.htc.com/ptg">www.htc.com/ptg/</a>.</string><!--Welcome to the HTC Power To Give app. You are now part of the world\'s largest distributed volunteer computing network.\n\nBy participating in HTC Power To Give you are doing something amazing.\n\nThis app allows you to contribute your spare processing power to projects all around the world, including scientific, environmental and medical research, which could have a profound effect on all of our futures.\n\nAll you need to do now is choose the projects you want to support, register with them, and -/ once your phone is connected to WiFi and being charged -/ it will start receiving small pieces of big research projects, works them out and sends them back.\n\nBy following the latest news on HTC\'s channels, you can keep up to date on the latest news, discover new projects available through the HTC Power To Give platform, and see the amazing developments in research that without our collective efforts wouldn\'t be possible.\n\nSo please, plug in and be a part of the future.\n\nFor more information, please visit <a href="http://www.htc.com/ptg">www.htc.com/ptg/</a>.-->
+    <string name="welcome_begin">เริ่มต้น</string><!--BEGIN-->
+    
+<!-- terms of use -->
+    <string name="terms_of_use_title">เงื่อนไขการใช้งาน</string><!--Terms of Use-->
+    <string name="terms_of_use_agree">ยอมรับ</string><!--AGREE-->
+    <string name="terms_of_use_disagree">ไม่ยอมรับ</string><!--DISAGREE-->
+    
+<!-- generic -->
+    <string name="generic_yes">ใช่</string><!--YES-->
+    <string name="generic_no">ไม่ใช่</string><!--NO-->
+
+</resources>

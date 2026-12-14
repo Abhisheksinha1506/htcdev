@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <item type="id" name="zero_dummy_asset" />
+
+    <!-- Used by Mail/Message notification bubble(Share Module IconGenerator.java), created by Rosie team-->
+  <item type="id" name="bubble_icon_image"/>
+  <item type="id" name="bubble_icon_text"/>
+
+    <!--Since htc_list_item_image_text.xml removed, add to avoid HtcListViewCore2.java & HtcListViewCore.java
+        modules/gson/com/htc/gson/JsonParserJavacc.java build break-->
+  <item type="id" name="htc_list_item_top_round"/>
+  <item type="id" name="htc_list_item_bottom_round"/>
+
+
+    <!-- Add id for HtcAlertDialog -->
+  <item type="id" name="leftSpacer"/>
+  <item type="id" name="rightSpacer"/>
+  <item type="id" name="padding2"/>
+    <!-- Add id for HtcAlertDialog -->
+    <!-- Add id for EditWindow, ToDo to be deprecated in next Sense Bill Lin -->
+  <item type="id" name="editing_footer_1"/>
+  <item type="id" name="editing_footer_left_button"/>
+  <item type="id" name="editing_footer_center_button"/>
+  <item type="id" name="editing_footer_center_button_1"/>
+  <item type="id" name="editing_footer_right_button"/>
+  <item type="id" name="editing_footer_round_button"/>
+  <item type="id" name="editing_title_1"/>
+  <item type="id" name="editing_title_label"/>
+  <item type="id" name="editing_window"/>
+  <item type="id" name="editing_window_content"/>
+  <item type="id" name="editWindowTitleButtonBar"/>
+  <item type="id" name="editing_footer_bottom_shadow"/>
+  <item type="id" name="editing_footer_bottombar"/>
+  <item type="id" name="editing_footer_center_div"/>
+  <item type="id" name="editing_footer_left_div"/>
+  <item type="id" name="editing_footer_left_image"/>
+  <item type="id" name="editing_footer_right_div"/>
+  <item type="id" name="editing_footer_right_image"/>
+  <item type="id" name="editing_title_back_button"/>
+  <item type="id" name="editing_title_back_div"/>
+  <item type="id" name="editing_title_back_icon"/>
+  <item type="id" name="editing_title_two_label"/>
+  <item type="id" name="title_1_img_1x1"/>
+  <item type="id" name="title_1_img_1x2"/>
+  <item type="id" name="title_1_pbar"/>
+  <item type="id" name="title_1_txt_1x1"/>
+    <!-- Add id for EditWindow, ToDo to be deprecated in next Sense Bill Lin -->
+
+  <!-- Id defined for HtcExpandableListView and MoreExpandableHtcListView --> 
+  <item type="id" name="htc_expandable_indicator"/>
+  <!-- Id defined for HtcExpandableListView and MoreExpandableHtcListView -->
+
+  <!-- action bar usage -->
+  <!-- @Deprecated actionBarOverflowView -->
+  <item type="id" name="actionBarOverflowView"/>
+  <!-- @Deprecated actionBarOverflowView -->
+  <item type="id" name="overflowView"/>
+
+</resources>

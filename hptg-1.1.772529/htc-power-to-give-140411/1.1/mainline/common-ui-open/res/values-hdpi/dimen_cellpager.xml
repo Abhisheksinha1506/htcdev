@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+<!-- These resources are used by CellPager,CellLayout,CellItem (QHD)-->
+   <dimen name="cellpager_gap">14px</dimen>
+   <dimen name="pull_down_offset">27px</dimen><!-- Used by Pull down dectector(Contact with Ivan) -->
+   <dimen name="cellpager_frame_width">1px</dimen>
+   <dimen name="cellpager_shawdow_height">2px</dimen>
+   <dimen name="cellpager_overscroll_gap">80px</dimen><!-- Portrait ActionBar height(Contact with Lee.PR) -->
+   <dimen name="cellitem_icon_indicator">22px</dimen><!-- reference UI guideline: icon_indicator (small) -->
+   <dimen name="cellitem_avatar">64px</dimen>
+   <dimen name="cellitem_avatar_stroke_weight">1px</dimen>
+</resources>

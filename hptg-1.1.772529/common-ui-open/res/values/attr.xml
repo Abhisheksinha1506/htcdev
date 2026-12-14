@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Copyright (C) 2006 The Android Open Source Project
+
+     Licensed under the Apache License, Version 2.0 (the "License");
+     you may not use this file except in compliance with the License.
+     You may obtain a copy of the License at
+  
+          http://www.apache.org/licenses/LICENSE-2.0
+  
+     Unless required by applicable law or agreed to in writing, software
+     distributed under the License is distributed on an "AS IS" BASIS,
+     WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+     See the License for the specific language governing permissions and
+     limitations under the License.
+-->
+
+<resources>
+    <!-- The set of attributes that describe a AlertDialog's theme. -->
+    <declare-styleable name="AlertDialog">
+        <attr name="android:fullDark" />
+        <attr name="android:topDark" />
+        <attr name="android:centerDark" />
+        <attr name="android:bottomDark" />
+        <attr name="android:fullBright" />
+        <attr name="android:topBright" />
+        <attr name="android:centerBright" />
+        <attr name="android:bottomBright" />
+        <attr name="android:bottomMedium" />
+        <attr name="android:centerMedium" />
+        <attr name="android:actionMenuTextColor" />
+    </declare-styleable>
+
+    <declare-styleable name="HtcFakescreen">
+        <attr name="fakescreenDisable" format="boolean"/>
+        <attr name="fakescreenHeaderEnable" format="boolean"/>
+        <attr name="fakescreenFooterEnable" format="boolean"/>
+        <attr name="fakescreenBackgroundColor" format="reference|color"/>
+        <!-- Mark.SL_Chen for starting window layout[ -->
+        <attr name="android:initialLayout"/>
+        <!-- Mark.SL_Chen for starting window layout] -->
+    </declare-styleable>
+
+   <!-- HtcActionBar added by Josh -->
+    <declare-styleable name="HtcActionBar">
+    	<attr name="actionBarStyle" format="integer" />
+        <attr name="common_actionBar_left" format="reference" />
+        <attr name="common_actionBar_center" format="reference" />
+        <attr name="common_actionBar_right" format="reference" />
+        <attr name="common_actionBar_4round" format="reference" />
+        <attr name="common_actionBar_all" format="reference" />
+        <attr name="common_actionBar_left_no_div" format="reference" />
+        <attr name="common_actionBar_center_1div" format="reference" />
+        <attr name="common_actionBar_center_no_div" format="reference" />
+        <attr name="common_actionBar_right_no_div" format="reference" />
+    </declare-styleable>
+   <!-- HtcActionBar added by Josh -->
+
+</resources>
+

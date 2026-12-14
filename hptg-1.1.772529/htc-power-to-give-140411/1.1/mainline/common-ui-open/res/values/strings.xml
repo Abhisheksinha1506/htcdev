@@ -1,0 +1,1323 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Copyright (C) 2008 HTC Corp. All Rights Reserved. -->
+<resources  xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+  <!--  Do not translate. [U16]bill_lin Add string to describe com.htc.sense.resources.apk-->
+  <string name="htc_private_app">Common Resource</string>
+  <!-- [U16]bill_lin Add string to describe framework-htc-res.apk-->
+
+  <!-- AboutDialog strings-->
+        <!-- AboutDialog all rights reserved default string -->
+	<string name="htc_about_legal_statement_1">All Rights Reserved</string>
+        <!-- AboutDialog HTC Corporation default string -->
+	<string name="htc_about_company_name">HTC Corporation</string>
+        <!-- AboutDialog Copy right default string -->
+	<string name="htc_about_legal_statement_2">Copyright © [2006 - 2012] HTC Corporation</string>
+        <!-- AboutDialog plateform default string -->
+	<string name="htc_about_platform_name">for Android</string>
+        <!-- AboutDialog the version prefix default string -->
+	<string name="htc_about_version">Version</string>
+<!-- [HTC_PHONE] s: Jack@hTC Mar 28, 2009 -->
+	<!-- Label of button to unlock PIN code -->
+	<string name="unlock">Unlock</string>
+<!-- [HTC_PHONE] e: Jack@hTC Mar 28, 2009 -->
+
+<!-- +Jack@hTC for vibration mode -->
+	<!-- label for item that enables vibration mode in phone options dialog -->
+	<string name="global_action_vibration_mode">Vibration mode</string>
+	<!-- status message in phone options dialog for when vibration mode is enabled -->
+	<string name="global_action_vibration_mode_on_status">Vibration only is ON</string>
+	<!-- status message in phone options dialog for when vibration mode is disabled -->
+	<string name="global_action_vibration_mode_off_status">Vibration only is OFF</string>
+<!-- -Jack@hTC for vibration mode -->
+
+<!-- +Phyllis_wu for for Airplane mode (on/off) and GPRS data connection(on/off) -->
+	<!-- label for item that enables mobile network in phone options dialog -->
+	<string name="global_action_mobile_network">Mobile network</string>
+	<!-- status message in phone options dialog for when mobile network is enabled -->
+	<string name="global_action_mobile_network_on_status">Connect to Internet is ON</string>
+	<!-- status message in phone options dialog for when mobile network is disabled -->
+	<string name="global_action_mobile_network_off_status">Connect to Internet is OFF</string>
+<!-- -Phyllis_wu for for Airplane mode (on/off) and GPRS data connection(on/off) -->
+
+<!-- +Jenhao_Chen for Quick power on/off mode -->
+	<!-- label for item that resets phone in phone options dialog -->
+	<string name="global_action_restart">Restart</string>
+<!-- -Jenhao_Chen for Quick power on/off mode -->
+
+<!-- +ChihMing Sun for Quick power on/off mode -->
+	<!-- label for confirm dialog of restart -->
+	<string name="power_off_restart_label" product="tablet">Restart tablet?</string>
+	<string name="power_off_restart_label" product="default">Restart phone?</string>
+	<!-- description for confirm dialog of restart -->
+	<string name="power_off_restart_description" product="tablet">Restarting your tablet will clear temporary files out of memory. Would you like to restart your tablet now?</string>
+	<string name="power_off_restart_description" product="default">Restarting your phone will clear temporary files out of memory. Would you like to restart your phone now?</string>
+	<!-- label for positive button in restart dialog -->
+	<string name="power_off_restart_confirm">Restart</string>
+	<!-- Title of the Global Actions Dialog -->
+	<string name="global_actions">Power options</string>
+	<!-- Hibernation mode in the Global Actions Dialog -->
+	<string name="global_action_hibernate">Hibernate</string>
+        <!-- Status label of power off in the Global Actions Dialog -->
+        <string name="global_action_power_off_status">Shut phone down</string>
+        <!-- Status label of restart in the Global Actions Dialog -->
+        <string name="global_action_restart_status">Close all apps and restart phone</string>
+<!-- -ChihMing Sun for Quick power on/off mode -->
+
+<!-- +cyli for Exchange & device unlock screen -->
+    <!-- Title of the exchange unlock screen that exchange policy is enabled. -->
+    <string name="lockscreen_exchange_header">Password unlock</string>
+    <!-- In the exchange unlock screen, message telling the user that they need to use their password to unlock the phone -->
+    <string name="lockscreen_exchange_instructions">Enter your password and tap Unlock</string>
+    <!-- Button to try to unlock the phone using password -->
+    <string name="lockscreen_exchange_submit_button">Unlock</string>
+    <!-- Displayed to the user when unlocking the phone with password failed. -->
+    <string name="lockscreen_exchange_invalid_input">The password is incorrect. Enter your password and tap Unlock.</string>
+    <!-- Displayed to the user the remain times to unlock the phone with password for multiple times. -->
+    <string name="lockscreen_exchange_remain_multiple"><xliff:g id="number">%d</xliff:g> attempts remain before device data is deleted</string>
+    <!-- Displayed to the user the remain times to unlock the phone with password for single times. -->
+    <string name="lockscreen_exchange_remain_single"><xliff:g id="number">%d</xliff:g> attempt remains before device data is deleted</string>
+    <!-- Displayed to the user there is only one time left. -->
+    <string name="lockscreen_exchange_last_title">Last attempt</string>
+    <!-- Please keep characters "\n" at the original position for new line break. Displayed to the user the password is incorrect -->
+    <string name="lockscreen_exchange_last_message">The password you typed is incorrect.\nOnly one attempt remains.</string>
+    <!-- Title of the exchange unlock screen wipe device data. -->
+    <string name="lockscreen_exchange_wipe_device">Delete device data</string>
+    <!-- Message of the exchange unlock screen wipe device data. -->
+    <string name="lockscreen_exchange_wipe_device_data">Deleting device data\u2026</string>
+    <!-- On the unlock screen, countdown message shown while user is waiting to try again after too many
+         failed attempts -->
+    <string name="lockscreen_too_many_failed_attempts_countdown_1_second">Try again in 1 second</string>
+    <!-- title for device lock screen to indicate the device is locked -->
+    <string name="keyguard_screen_device_lock_title">Phone lock</string>
+    <!-- text for indicate the device is locked -->
+    <string name="keyguard_screen_device_lock_text">Phone is locked</string>
+    <!-- text for pin keyboard back -->
+    <string name="keyguard_screen_keyboard_back">Back</string>
+<!-- -cyli for Exchange & device unlock screen -->
+
+<!-- +Scott Su for password unlock screen -->
+    <!-- When password invalidate -->
+    <string name="lockscreen_password_invalid_input">The password you entered is incorrect.</string>
+    <!-- Hint shown in dialog screen when password is too short -->
+    <string name="lockpassword_password_too_short">Your password must be at least %d characters</string>
+    <!-- Hint shown in dialog screen when PIN is too short -->
+    <string name="lockpassword_pin_too_short">PIN must be at least %d characters</string>
+    <string name="lockscreen_too_many_failed_attempts_dialog_message_for_password">
+        You have incorrectly entered your unlock password <xliff:g id="number">%d</xliff:g> times.
+        \n\nPlease try again in <xliff:g id="number">%d</xliff:g> seconds.
+    </string>
+<!-- +Scott Su for password unlock screen -->
+
+<!-- +Byron Lin for Exchange phone -->
+
+    <string-array name="htc_phoneTypes">
+        <item>Home</item>
+        <item>Mobile</item>
+        <item>Work</item>
+        <item>Work Fax</item>
+        <item>Home Fax</item>
+        <item>Pager</item>
+        <item>Other</item>
+        <item>Radio</item>
+        <item>Car</item>
+        <item>Company</item>
+	<item>Assistant</item>
+	<item>Custom</item>
+    </string-array>
+
+    <string-array name="exchange_mailTypes">
+        <item>Email</item>
+        <item>Email 2</item>
+        <item>Email 3</item>
+    </string-array>
+
+<!-- Byron Lin for Exchange phone -->
+	<!-- Search box hint message -->
+    <string name="search_editor_hint">Search</string>
+
+<!--+Bruce for DRM expiration dialog -->
+	<string name="expire_notify">Your license is expired for the file: %s. Would you like to connect to the internet to renew your license?</string>
+	<string name="expire_notify_title">Expiration notice</string>
+	<string name="locked_message">This file is locked and cannot be unlocked.</string>
+<!-- -Bruce for DRM expiration dialog -->
+	<!-- Title of dialog Warning -->
+	<string name="dialog_title_warning">Warning</string>
+    <!-- Title of dialog that appears after user selects Wallpaper no space error message -->
+    <string name="wrong_message_device_disk_full">Phone storage full</string>
+<!-- -Bruce for DRM DCF rights status -->
+	<string name="wait_for_rights_message">Please wait for rights.</string>
+	<string name="rights_arrive_message">%s is ready for use. Click here to open it now.</string>
+	<string name="rights_not_arrive_message">%s is not ready for use. You will be notified as soon as your rights arrive at your phone.</string>
+
+    <!-- Added by BVS, DCM AlphaNumeric TP-OAs -->
+    <!-- Added by Jack@hTC for build pass -->
+    <!-- Message to announce user current operation was been reject-->
+    <string name="dcm_tp_oa_reject">Reject</string>
+    <!-- Lable for public mode-->
+    <string name="dcm_tp_oa_public_phone">Public phone</string>
+    <!-- Label to denote current operation is unavaiable-->
+    <string name="dcm_tp_oa_unavailable">Unavailable</string>
+    <!-- Added by BVS, DCM AlphaNumeric TP-OAs -->
+    <!-- s:BVS, com.htc.sense.messaging.utils -->
+    <!-- Do not translate -->
+    <string name="time_stamp_same_day_12_format"><xliff:g id="format">%I:%M %p</xliff:g></string>
+    <!-- Do not translate -->
+    <string name="time_stamp_same_day_24_format"><xliff:g id="format">%H:%M</xliff:g></string>
+    <!-- Do not translate -->
+    <string name="time_stamp_same_year">Need to port!</string>
+    <!-- Do not translate -->
+    <string name="time_stamp_full">Need to port!</string>
+    <!-- Do not translate -->
+    <string name="time_stamp_full_time_12">%G-%m-%d, %I:%M %p</string>
+    <!-- Do not translate -->
+    <string name="time_stamp_full_time_24">%G-%m-%d, %H:%M</string>
+    <!-- e:BVS, com.htc.sense.messaging.utils -->
+    <!--+Ethan 081111,for hero-qtext-->
+    <string-array name="quick_text">
+        <item>What are you up to?</item>
+        <item>Just checking in...</item>
+        <item>Where are you?</item>
+        <item>Check this out!</item>
+        <item>I\'ll be right there.</item>
+        <item>I\'m running late.</item>
+        <item>I\'ll get back to you.</item>
+        <item>Urgent! Please reply...</item>
+        <item>Let\'s catch up soon.</item>
+    </string-array>
+    <!---Ethan 081111,for hero-qtext-->
+    <!--+Ethan 081111,for hero-qtext-->
+    <string-array name="quick_predefine_text">
+        <item>What are you up to?</item>
+        <item>Just checking in...</item>
+        <item>Where are you?</item>
+        <item>Check this out!</item>
+        <item>I\'ll be right there.</item>
+        <item>I\'m running late.</item>
+        <item>I\'ll get back to you.</item>
+        <item>Urgent! Please reply...</item>
+        <item>Let\'s catch up soon.</item>
+    </string-array>
+    <!---Ethan 081111,for hero-qtext-->
+    <!-- added by jason liu -->
+	 <!-- Lable for phone number type: Mobile number -->
+	 <string name="phone_type_mobile">Mobile</string>
+	 <!-- Lable for phone number type: Home number -->
+	 <string name="phone_type_home">Home</string>
+	 <!-- Lable for phone number type: Office number -->
+	 <string name="phone_type_work">Work</string>
+	 <!-- Lable for phone number type: Office Fax number -->
+	 <string name="phone_type_work_fax">Work fax</string>
+	 <!-- Lable for phone number type: Office Fax number -->
+	 <string name="phone_type_home_fax">Home fax</string>
+	 <!-- Lable for phone number type: Pager number -->
+	 <string name="phone_type_pager">Pager</string>
+	 <!-- Lable for phone number type: Other number -->
+	 <string name="phone_type_other">Other</string>
+	 <!-- Lable for phone number type: Cusom type number -->
+	 <string name="phone_type_custom">Custom</string>
+	 <!-- Length limit: 1. Abbreviation lable for phone number type: Mobile number -->
+	 <string name="phone_type_mobile_short">M</string>
+	 <!-- Length limit: 1. Abbreviation lable for phone number type: Home number -->
+	 <string name="phone_type_home_short">H</string>
+	 <!-- Length limit: 1. Abbreviation lable for phone number type: Office number -->
+	 <string name="phone_type_work_short">W</string>
+	 <!-- Length limit: 1. Abbreviation lable for phone number type: Fax number -->
+	 <string name="phone_type_fax_short">F</string>
+	 <!-- Length limit: 1. Abbreviation lable for phone number type: Pager number -->
+	 <string name="phone_type_pager_short">P</string>
+	 <!-- Length limit: 1. Abbreviation lable for phone number type: Other number -->
+	 <string name="phone_type_other_short">O</string>
+	 <!-- Length limit: 1. Abbreviation lable for phone number type: Custom number -->
+	 <string name="phone_type_custom_short">C</string>
+	 <!-- Length limit: 1. Abbreviation lable for phone number type: Callback number -->
+	 <string name="phone_type_callback_short">C</string>
+	 <!-- Length limit: 1. Abbreviation lable for phone number type: car number -->
+	 <string name="phone_type_car_short">C</string>
+	 <!-- Length limit: 1. Abbreviation lable for phone number type: ISDN number -->
+	 <string name="phone_type_isdn_short">C</string>
+	 <!-- Length limit: 1. Abbreviation lable for phone number type: Main number -->
+	 <string name="phone_type_main_short">C</string>
+	 <!-- Length limit: 1. Abbreviation lable for phone number type: Radio number -->
+	 <string name="phone_type_radio_short">C</string>
+	 <!-- Length limit: 1. Abbreviation lable for phone number type: Telex number -->
+	 <string name="phone_type_telex_short">C</string>
+	 <!-- Length limit: 1. Abbreviation lable for phone number type: TTY TDD number -->
+	 <string name="phone_type_tty_tdd_short">C</string>
+	 <!-- Length limit: 1. Abbreviation lable for phone number type: Assistant number -->
+	 <string name="phone_type_assistant_short">C</string>
+	 <!-- Length limit: 1. Abbreviation lable for phone number type: MMS number -->
+	 <string name="phone_type_mms_short">C</string>
+    <!-- end by jason liu -->
+    <!-- added by Lucy chang -->
+    <!-- Do not translate, daily format 12, ex: 02:20 pm --> 
+	 <string name="dailyFormat">h:mm a</string>
+    <!-- Do not translate, daily format 24, ex: 14:20 --> 
+	 <string name="dailyFormat24">k:mm</string>
+	 <!-- Do not translate, yearly format, ex: 12/31/09 --> 
+	 <string name="yearlyFormat">MM/dd/yy</string>
+	 <!-- ended by Lucy chang -->
+    <!-- s: htc shawn -->
+    <!-- Notify user that SIM PIN needs to be turned on before change it -->
+    <string name="enable_sim_card_lock">Please enable SIM PIN before changing it.</string>
+    <!-- Displayed when a SIM PIN2 password is entered incorrectly. -->
+    <string name="badPin2">The old PIN2 you entered is not correct.</string>
+    <!-- Displayed when a SIM PUK2 password is entered incorrectly. -->
+    <string name="badPuk2">The PUK2 you entered is not correct.</string>
+    <!-- Displayed when a SIM PUK password is too long or too short. -->
+	 <string name="invalidPuk">The PUK must have exactly 8 numbers.</string>
+    <!-- Displayed as the title for a success/failure report changing the SIM PUK. -->
+    <string name="PukMmi">Unblocking PIN:</string>
+    <!-- Displayed as the title for a success/failure report changing the SIM PIN2. -->
+    <string name="Pin2Mmi">Change PIN2:</string>
+    <!-- Displayed as the title for a success/failure report changing the SIM PUK2. -->
+    <string name="Puk2Mmi">Unblocking PIN2:</string>
+    <!-- Instructions telling the user to enter their pin(with retry counter) to unlock the keyguard.
+         Displayed in one line in a large font.  -->
+	 <string name="keyguard_password_enter_pin_code_with_counter">Enter PIN code (<xliff:g id="number">%d</xliff:g>)</string>
+    <!-- Instructions telling the user to enter their puk to unlock the keyguard.
+         Displayed in one line in a large font.  -->
+	 <string name="keyguard_password_enter_puk_code">Enter PUK code:</string>
+    <!-- Instructions telling the user to enter their puk(with retry counter) to unblock the keyguard.
+         Displayed in one line in a large font.  -->
+	 <string name="keyguard_password_enter_puk_code_with_counter">Enter PUK code (<xliff:g id="number">%d</xliff:g>)</string>
+    <!-- Instructions telling the user to enter their new pin to unblock the keyguard.
+         Displayed in one line in a large font.  -->
+	 <string name="keyguard_password_enter_new_pin_code">Enter new PIN:</string>
+    <!-- Instructions telling the user to enter their confrim new pin to unblock the keyguard.
+         Displayed in one line in a large font.  -->
+	 <string name="keyguard_password_enter_confirm_pin_code">Confirm new PIN:</string>
+    <!-- Instructions telling the user that they entered the wrong pin(with retry counter) while trying
+         to unlock the keyguard.  Displayed in one line in a large font.  -->
+	 <string name="keyguard_password_wrong_pin_code_with_counter">Incorrect PIN code (<xliff:g id="number">%d</xliff:g>)</string>
+    <!-- Instructions telling the user that they entered the wrong puk while trying
+         to unlock the keyguard.  Displayed in one line in a large font.  -->
+	 <string name="keyguard_password_wrong_puk_code">Incorrect PUK code</string>
+    <!-- Instructions telling the user that they entered the wrong puk(with retry counter) while trying
+         to unlock the keyguard.  Displayed in one line in a large font.  -->
+	 <string name="keyguard_password_wrong_puk_code_with_counter">Incorrect PUK code (<xliff:g id="number">%d</xliff:g>)</string>
+    <!-- Instructions telling the user that 1 retry is left.  -->
+	 <string name="keyguard_password_time_left"><xliff:g id="number">%d</xliff:g> retry left</string>
+    <!-- Instructions telling the user that how many retries are left.  -->
+	 <string name="keyguard_password_times_left"><xliff:g id="number">%d</xliff:g> retries left</string>
+    <!-- Instructions telling the user that this SIM is an invalid SIM card.  -->
+	 <string name="keyguard_password_invalid_sim">Invalid SIM card</string>
+    <!-- Shown in the lock screen to tell the user that their SIM is locked and they must unlock it. -->
+	 <string name="lockscreen_sim_locked_message">SIM card is locked</string>
+    <!-- this is instruction for PIN1 request strings, PIN_REQUIRED case -->
+    <string name="lockscreen_sim_locked_instructions">Please enter PIN1 code.</string>
+    <!-- this is for PUK1 request strings, PUK_REQUIRED case -->
+    <string name="lockscreen_sim_puk_locked_message">PIN1 code is locked.</string>
+    <!-- this is instruction for PUK1 request strings, PUK_REQUIRED case -->
+    <string name="lockscreen_sim_puk_locked_instructions">Please enter PUK code.</string>
+	 <!-- This SIM does not allow user to enter PIN1 or PUK1 anymore, SIM_FAIL case -->
+    <string name="lockscreen_sim_fail_message">PUK code is locked.</string>
+    <!-- this is instruction for PUK blocked strings, SIM_FAIL case -->
+    <string name="lockscreen_sim_fail_instructions">Please contact Customer Care.</string>
+	 <string name="next">Next</string>
+    <!-- To indicate that Airplane Mode is on --> 
+    <string name="lockscreen_carrier_airplanemode_on">Airplane Mode is on</string>
+    <!-- Indicate that handset is currently under no service area -->
+    <string name="lockscreen_carrier_no_service">No service</string>
+    <!-- Indicate that user could only have emergency call only -->
+    <string name="lockscreen_carrier_emergency_only">Emergency calls only</string>
+    <!-- Indicate that handset is currently searching network -->
+    <string name="lockscreen_carrier_searching">Searching</string>
+    <!-- Indicate that handset is currently searching network -->
+    <string name="lockscreen_carrier_searching1">Searching.</string>
+    <!-- Indicate that handset is currently searching network -->	 
+    <string name="lockscreen_carrier_searching2">Searching..</string>
+    <!-- Indicate that handset is currently searching network -->
+    <string name="lockscreen_carrier_searching3">Searching...</string>
+    <!-- Indicate that FDN is enabled, user needs to disable FDN before request other actions-->
+    <string name="fdn_is_enabled">FDN enabled. Please disable FDN and try again.</string>
+    <!-- Indicate that FDN is enabled, user needs to disable FDN before request other actions (abbrev.)-->
+    <string name="fdn_is_enabled_short">Disable FDN and try again.</string>
+    <!-- Indicate that SIM PIN is accepted -->
+    <string name="sim_pin_accept_message">PIN accepted</string>
+    <!-- Indicate that SIM PUK(+new PIN) is accepted -->
+    <string name="sim_puk_accept_message">PUK and new PIN accepted</string>
+    <!-- e: htc shawn -->
+    <!-- [HTC_PHONE] s: Do not translate. default value for tw/cn localizated operator name, htc shawn -->
+    <string-array name="localized_opertator_name">
+        <!-- start of china parts -->
+        <item>45412,CMCC PEOPLES</item>  
+        <item>46000,CMCC</item>
+        <item>46001,China Unicom</item>
+        <item>46002,CMCC</item>
+        <item>46003,China Telcom</item>
+        <item>46007,CMCC</item>
+        <!-- end of china parts -->
+        <!-- start of taiwan parts -->
+        <item>46601,Far EasTone</item>
+        <item>46605,APBW</item>
+        <item>46606,TUNTEX</item>
+        <item>46668,ACeS</item>
+        <item>46688,KGT-Online</item>
+        <item>46689,VIBO</item>
+        <item>46692,Chunghwa</item>
+        <item>46693,MOBITAI</item>
+        <item>46697,TW Mobile</item>
+        <item>46699,TransAsia</item>
+        <!-- end of taiwan parts -->
+    </string-array>
+    <!-- [HTC_PHONE] e: htc shawn -->
+            
+    <!-- FilePicker strings -->
+    <!-- [FilePicker - U16000 Hank.CH_Lin] Header name for showing recent asscess files -->
+    <string name="htc_filepicker_Recent_used">Recent used</string>
+    <!-- [FilePicker - U16000 Hank.CH_Lin] Menuitem name for showing all files -->
+    <string name="htc_filepicker_appDropDownListItem_show_all_files">Show all files</string>
+    <!-- [FilePicker - U16000 Hank.CH_Lin] Menuitem name for showing local files -->
+    <string name="htc_filepicker_appDropDownListItem_show_local_files">Show local files</string>
+    <!-- [FilePicker - U16000 Hank.CH_Lin]  Menuitem name for showing files in Dropbox -->
+    <string name="htc_filepicker_appDropDownListItem_show_dropbox_files">Show files in Dropbox</string>
+    <!-- [FilePicker - U16000 Hank.CH_Lin]  Menuitem name for showing files in SkyDrive -->
+    <string name="htc_filepicker_appDropDownListItem_show_skydrive_files">Show files in SkyDrive</string>
+    <!-- [FilePicker - U16000 Hank.CH_Lin] Sub-title for showing all files -->
+    <string name="htc_filepicker_item_type_text_all">All</string>
+    <!-- [FilePicker - U16000 Hank.CH_Lin] Sub-title for showing files in SD card. -->
+    <string name="htc_filepicker_item_type_text_local">Local</string>
+    <!-- [FilePicker - U16000 Hank.CH_Lin] Sub-title for showing files in Dropbox. -->
+    <string name="htc_filepicker_item_type_text_dropbox">Dropbox</string>
+    <!-- [FilePicker - U16000 Hank.CH_Lin] Sub-title for showing files in SkyDrive. -->
+    <string name="htc_filepicker_item_type_text_skydrive">SkyDrive</string>
+    <!-- [FilePicker - U16000 Hank.CH_Lin] Sub-title for showing files in usb. -->
+    <string name="htc_filepicker_item_type_text_usb">USB</string>
+    <!-- [FilePicker - U16000 Hank.CH_Lin] Sub-title for showing files in SD Card. -->
+    <string name="htc_filepicker_item_type_text_ext_sdcard">SD card</string>
+    <!-- [FilePicker - U16000 Hank.CH_Lin] Dialog title on Share Link -->
+    <string name="htc_filepicker_dialog_title_share_link">Share a Link</string>
+    <!-- [FilePicker - U16000 Hank.CH_Lin] Dialog message on Share Link -->
+    <string name="htc_filepicker_dialog_message_share_link">Would you like to share a Link for this folder?</string>
+    <!-- [FilePicker - U16000 Hank.CH_Lin] Dialog title on Downloading -->
+    <string name="htc_filepicker_dialog_title_downloading">Downloading</string>
+    <!-- [FilePicker - U16000 Hank.CH_Lin] Dialog title on Download Limitation -->
+    <string name="htc_filepicker_dialog_title_download_limitation">Download Limitation</string>
+    <!-- [FilePicker - U16000 Hank.CH_Lin] Dialog message on Download Limitation -->
+    <string name="htc_filepicker_dialog_message_download_limitation">The size of the file greater than 20MB. please enable the Wifi-connetion to download this file.</string>
+    <!-- [FilePicker - U16000 Hank.CH_Lin] Menuitem name for linking dropbox account -->
+    <string name="htc_filepicker_appDropDownListItem_link_dropbox_account">Link Dropbox account</string>
+    <!-- [FilePicker - U16000 Hank.CH_Lin] Menuitem name for linking dropbox account -->
+    <string name="htc_filepicker_appDropDownListItem_link_skydrive_account">Link SkyDrive account</string>
+    <!-- [FilePicker - U16000 Hank.CH_Lin] Show message when no files found on Dropbox -->
+    <string name="htc_filepicker_no_files_found_on_dropbox">No files were found on Dropbox.</string>
+    <!-- [FilePicker - U16000 Hank.CH_Lin] Show message when no files found on SkyDrive -->
+    <string name="htc_filepicker_bad_network_connection_on_skydrive">The connection quality is poor and not able to get SkyDrive file info back. Please try it later.</string>
+    <!-- [FilePicker - U16000 Hank.CH_Lin] Show message when no files found on Dropbox -->
+    <string name="htc_filepicker_bad_network_connection_on_dropbox">The connection quality is poor and not able to get Dropbox file info back. Please try it later.</string>
+    <!-- [FilePicker - U16000 Hank.CH_Lin] Show message when no files found on SkyDrive -->
+    <string name="htc_filepicker_no_files_found_on_skydrive">No files were found on SkyDrive.</string>
+    <!-- [FilePicker - U16000 Hank.CH_Lin] Show message when not login -->
+    <string name="htc_filepicker_not_login_yet">Browse files from your account.</string>
+    <!-- [FilePicker - U16000 Hank.CH_Lin] Show the text of button to hint not login Dropbox -->
+    <string name="htc_filepicker_login_button_text_of_dropbox">Sign in to Dropbox</string>
+    <!-- [FilePicker - U16000 Hank.CH_Lin] Show the text of button to hint login SkyDrive -->
+    <string name="htc_filepicker_login_button_text_of_skydrive">Sign in to SkyDrive</string>
+    <!-- [FilePicker - U16000 Hank.CH_Lin] This text shows in the title to tell user that the folder picker mode of FilePicker is in single selection mode. -->
+    <string name="htc_filepicker_select_a_folder">Select a folder</string>
+    <!-- [FilePicker - U16000 Hank.CH_Lin] show message when files are loading -->
+    <string name="htc_filepicker_message_loading">Loading...</string>
+    <!-- [FilePicker - U16000 Hank.CH_Lin] This text shows the name the download file. -->
+    <string name="htc_filepicker_message_download_filename">File name</string>
+    <!-- [FilePicker - U16000 Hank.CH_Lin] This text shows the name the download file. -->
+    <string name="htc_filepicker_message_download_size">Size</string>
+
+    <!-- [FilePicker - U16000 Hank.CH_Lin] When the file not exist, FilePicker will show this text. -->
+    <string name="htc_filepicker_file_not_found">File not found.</string>
+    <!-- [FilePicker - U16000 Hank.CH_Lin] Show internal storage. -->
+    <string name="htc_filepicker_internal_storage_tablet">Tablet storage</string>
+    <!-- [FilePicker - U16000 Hank.CH_Lin] Show internal storage. -->
+    <string name="htc_filepicker_internal_storage_phone">Phone storage</string>
+    <!-- [FilePicker - U16000 Hank.CH_Lin] The main title of FilePicker header -->
+    <string name="htc_filepicker_header_main_title_htc_files">HTC files</string>
+    <!-- [FilePicker - U16000 Hank.CH_Lin] Show the count for files -->
+    <string name="htc_filepicker_files">files</string>
+    <!-- [FilePicker - U16000 Hank.CH_Lin] Show the count for a file -->
+    <string name="htc_filepicker_file">file</string>
+    <!-- [FilePicker - U16000 Hank.CH_Lin] Show the text of Type Tab -->
+    <string name="htc_filepicker_recent">Recent</string>
+    <!-- [FilePicker - U16000 Hank.CH_Lin] Show the text of Type Tab -->
+    <string name="htc_filepicker_type">Type</string>
+    <!-- [FilePicker - U16000 Hank.CH_Lin] Show the text of Type Tab -->
+    <string name="htc_filepicker_favorite">Favorites</string>
+    <!-- [FilePicker - U16000 Hank.CH_Lin] Show message when no recent files. -->
+    <string name="htc_filepicker_no_recent_files">No recent files.</string>
+    <!-- [FilePicker - U16000 Hank.CH_Lin] Show message when no favorite files. -->
+    <string name="htc_filepicker_no_favorite_files">No favorite files.</string>
+    <!-- [FilePicker - U16000 Hank.CH_Lin] Show message when no favorite files. -->
+    <string name="htc_filepicker_filecount_selected">Selected</string>
+    <!-- [FilePicker - U16000 Hank.CH_Lin] Show a text of separator for cloud service -->
+    <string name="htc_filepicker_separator_text_cloud_services">Online storage</string>
+
+    <!-- [FilePicker - U16000 Hank.CH_Lin] Sub-title for showing all files -->
+    <string name="htc_filepicker_subTitle_all_files">All</string>
+    <!-- [FilePicker - U16000 Hank.CH_Lin] Sub-title for showing files in SD card. -->
+    <string name="htc_filepicker_subTitle_local_files">Local</string>
+    <!-- [FilePicker - U16000 Hank.CH_Lin] Sub-title for showing files in Dropbox. -->
+    <string name="htc_filepicker_subTitle_dropbox_files">Dropbox</string>
+    <!-- [FilePicker - U16000 Hank.CH_Lin] Sub-title for showing files in SkyDrive. -->
+    <string name="htc_filepicker_subTitle_skydrive_files">SkyDrive</string>
+    <!-- [FilePicker - U16000 Hank.CH_Lin] Share a Link Message on a Dialog title -->
+    <string name="htc_filepicker_message_share_link">Share a Link</string>
+    <!-- [FilePicker - U16000 Hank.CH_Lin] Share a Link Message on a Dialog content -->
+    <string name="htc_filepicker_message_share_link_for_a_folder">Would you like to share a Link for this folder?</string>
+    <!-- [FilePicker - U16000 Hank.CH_Lin] Show message when fail to download from Dropbox -->
+    <string name="htc_filepicker_fail_download_on_dropbox">We fail to download file from Dropbox due to poor network connection.</string>
+    <!-- [FilePicker - U16000 Hank.CH_Lin] Show message when fail to download from SkyDrive -->
+    <string name="htc_filepicker_fail_download_on_skydrive">We fail to download file from SkyDrive due to poor network connection.</string>
+
+     <!-- [FilePicker - U16000 Fisherson_Lin] HtcCloudException unlink error message -->
+    <string name="htc_filepicker_cloud_exception_UnLink">You have been signed out.</string>
+    <!-- [FilePicker - U16000 Fisherson_Lin] HtcCloudException request failed error message -->
+    <string name="htc_filepicker_cloud_exception_RequestFailed">Server is not available. Unable to complete your request.</string>
+    <!-- [FilePicker - U16000 Fisherson_Lin] HtcCloudException file not found error message -->
+    <string name="htc_filepicker_cloud_exception_FileNotFound">File is not available. It may have been deleted from the server.</string>
+    <!-- [FilePicker - U16000 Fisherson_Lin] HtcCloudException disk full error message -->
+    <string name="htc_filepicker_cloud_exception_DiskFull">Unable to download this file to your device because the temporary storage is full.</string>
+    <!-- [FilePicker - U16000 Fisherson_Lin] HtcCloudException media unmounted error message -->
+    <string name="htc_filepicker_cloud_exception_MediaUnMounted">Unable to save to SD card because it is unmounted.</string>
+    <!-- [FilePicker - U16000 Fisherson_Lin] HtcCloudException out of memory error message -->
+    <string name="htc_filepicker_cloud_exception_OutOfMemory">Unable to open app because there is not enough memory.</string>
+    <!-- [FilePicker - U16000 Fisherson_Lin] HtcCloudException no network error message -->
+    <string name="htc_filepicker_cloud_exception_NoNetwork">Unable to complete your request because there is no data connection.</string>
+    <!-- [FilePicker - U16000 Fisherson_Lin] HtcCloudException no SD card for cache data error message -->
+    <string name="htc_filepicker_cloud_exception_NoSDCardForCacheData">Unable to download this file to your device because there is no SD card to use as temporary storage.</string>
+
+    <!-- The text that is shown on done button, user complete multiple selection when click down button-->
+	<string name="done">Done</string>
+    <!-- This text shows in the title to tell user that FilePicker is in single selection mode. -->
+	<string name="select_a_file">Select a file</string>
+    <!-- This text shows in the title to tell user that FilePicker is in multiple selection mode. -->
+	<string name="select_files">Select files</string>
+    
+    <!--When no file found, FilePicker will show this text. -->
+	<string name="no_files_found">No files found.</string>
+    <!--sort the list by file name -->
+	<string name="sort_by_name">Sort by name</string>
+    <!-- sort the list by file modified time -->
+	<string name="sort_by_time">Sort by time</string>
+	<!-- Menu item text: Sort -->
+	<string name="menu_sort">Sort</string>
+	<!-- Menu item text: Search -->
+	<string name="menu_search">Search</string>
+	<!-- Sort Dialog title -->
+	<string name="dialog_sort_by">Sort by</string>
+    <!-- Menu item, select all -->
+    <string name="select_all">Select all</string>
+    <!-- Menu item, unselect all -->
+    <string name="unselect_all">Deselect all</string>
+	<!-- Dialog Yes button -->
+	<string name="dialog_button_ok">OK</string>
+	<!-- Dialog No button -->
+	<string name="dialog_button_cancel">Cancel</string>
+	<!-- Menu item, when click FilePicker will sort by name from A to Z -->
+	<string name="sortby_name_a_z">Name (A to Z)</string>
+	<!-- Menu item, when click FilePicker will sort by name from Z to A -->
+	<string name="sortby_name_z_a">Name (Z to A)</string>
+	<!-- Menu item, when click FilePicker will sort by date from old to new -->
+	<string name="sortby_date_old_new">Date (Oldest)</string>
+	<!-- Menu item, when click FilePicker will sort by date from new to old -->
+	<string name="sortby_date_new_old">Date (Most recent)</string>
+	<!-- Search bar input hint text -->
+	<string name="editor_hint">Search</string>
+	
+	<!--When no file found, FilePicker will show this text. -->
+	<string name="no_files_found_on_sdcard">No files were found on your SD card.</string>
+	<!--When sdcard is busy, FilePicker will show this text. -->
+	<string name="sdcard_is_busy">File is inaccessible because SD card is mounted. Disconnect USB cable to access files on the SD card</string>
+	<!-- SearchBar hint text -->
+	<string name="search_files">Search files</string>
+	<!-- [FilePicker] s: Do not translate.-->
+        <string-array name="sort_list">
+            <item>@string/sortby_name_a_z</item>
+            <item>@string/sortby_name_z_a</item>
+            <item>@string/sortby_date_old_new</item>
+            <item>@string/sortby_date_new_old</item>
+        </string-array>
+        
+    <!-- s: htc mifongho -->
+    <!-- The title of the ringtone picker dialog for notification sound. -->
+    <string name="ringtone_picker_notification_title">Default notification</string>
+    <!-- e: htc mifongho -->    
+    
+    <!-- s: htc Danny -->
+    <!-- Do not translate. Used as the value for a setting. -->
+    <string name="default_date_format"><xliff:g id="default_date_format">EE, MMM d, yyyy</xliff:g></string>
+    <!-- Do not translate. Used as the value for a setting. -->
+    <string name="default_date_format_short"><xliff:g id="default_date_format_short">EE, MMM d</xliff:g></string>
+    <!-- e: htc Danny -->
+
+    <!-- Bonian: Allows an application to monitor incoming sync DM WAP push messages. -->
+ 	<string name="permlab_receiveWapPush">Sync DM WAP push event</string>
+ 	<string name="permdesc_receiveWapPush">Allows an application to receive sync DM WAP push events</string>
+ 	
+    <!-- Eric: Title of an application permission, listed so the user can choose whether they want to allow the application to do this. -->
+    <string name="htc_permlab_fotaUpdate">automatically install system updates</string>
+    <!-- Eric: Description of an application permission, listed so the user can choose whether they want to allow the application to do this. -->
+    <string name="htc_permdesc_fotaUpdate">Allows an application to receive
+        notifications about pending system updates and trigger their
+        installation. Malicious applications may use this to corrupt the system
+        with unauthorized updates, or generally interfere with the update
+        process.</string>
+	<!-- AccountManager : In login activities: Label for "Login" button item-->
+	<string name="bt_login_str">Sign in</string>
+
+	<!-- AccountManager: In login activities: Label for "Logout" button item-->
+	<string name="bt_logout_str">Sign out</string>
+
+	<!-- AccountManager: In loginSettings activity: Label for "Done" button item-->
+	<string name="bt_done_str">Done</string>
+
+	<!-- AccountManager: In loginSettings activity: Label for "Cancel" button item-->
+	<string name="bt_cancel_str">Cancel</string>
+	<!-- AccountManager: In checkBox show password -->
+	<string name="show_password">Show password</string>
+	<!-- AccountManager: In login page to show this account is not login -->
+	<string name="not_logged_in">Not signed in</string>
+	<!-- AccountManager: Title for Social Network -->
+	<string name="social_newtorks">Social networks</string>
+
+	
+
+	<!-- AccountManager: In warning dialog: Label for "network disabled" dialog item-->
+	<string name="connection_disabled">This application requires network access. Enable mobile network or Wi-Fi to download data.</string>
+
+	
+
+	<!-- AccountManager: In warning dialog: Label for "logout" dialog item-->
+	<string name="logout_message">If you sign out, you may lose the data you are uploading. Press Yes to sign out or No to cancel.</string>
+
+	
+
+	
+
+
+
+	
+
+	<!-- AccountManager: In warning dialog: Label for "warning" dialog item-->
+	<string name="warning">Warning</string>
+
+	
+
+	<!-- AccountManager: In dialog: Label for "OK" dialog item-->
+	<string name="dl_ok">OK</string>
+
+	<!-- AccountManager: In dialog: Label for "YES" dialog item-->
+	<string name="dl_yes">Yes</string>
+
+	<!-- AccountManager: In dialog: Label for "NO" dialog item-->
+	<string name="dl_no">No</string>
+
+	<!-- AccountManager: In connection_error dialog: Label for "connection failed" dialog item-->
+	<string name="connection_error">Connection failed</string>
+	<!-- AccountManager: In dialog: Label for "Settings" dialog item-->
+	<string name="dl_settings">Settings</string>
+
+	<!-- AccountManager: In dialog: Label for "Cancel" dialog item-->
+	<string name="dl_close">Cancel</string>
+	<!-- AccountManager: If MMS discovers there isn't much space left on the device, it will show a toast with this message. -->
+	<string name="low_memory">Phone storage is full. Please delete some files to make space.</string>
+	<!-- AccountManager: If the device is getting low on internal storage, a notification is shown to the user.  
+	This is the title of that notification.-->
+	<string name="low_internal_storage_view_title">Storage space almost full</string>
+	<!-- AccountManager: If the device is getting low on internal storage, a notification is shown to the user.  
+	This is the message of that notification. -->
+	<string name="low_internal_storage_view_text">Phone storage space almost full</string>
+	<!-- AccountManager: hint of input field for password in login page  -->
+	<string name="tv_password">Password</string>
+	<!-- AccountManager: option of using SSL  -->
+	<string name="use_ssl">Enable SSL security</string>
+	
+    <!-- Allows an application to block/unblock all keyboard event .
+         and its icons. Add by Joe_Shih-->
+ 	<string name="permlab_blockkey">Block all Key events</string>
+ 	<string name="permdesc_blockkey">Allows an application to block all hardware key presses</string>
+
+	<!-- QuickSelectionWindow -->
+	<!-- Shown as a toast when the user taps on a Fast-Track icon, and no application
+	     was found that could perform the selected action -->
+	<string name="quickselection_missing_app">No application found to handle this action</string>	
+	<!-- Shown as the checkbox label that, when checked, will store remember the
+	     selected choice and shortcut to it in the future.  For example, this would
+	     make a selected phone number the default. -->
+	<string name="quickselection_remember_choice">Remember this choice</string>	
+	<!-- Shown as the header name for a person when the name is missing or unknown. -->
+   <string name="quickselection_missing_name">Unknown</string>	
+	<!-- Shown as the copy failed. -->
+   <string name="quickselection_copy_failed">Unable to complete the copy</string>
+   
+   <!-- Label for make call -->
+   <string name="quickselection_action_call">Call</string>
+   
+   <!-- Label for send message -->
+   <string name="quickselection_action_send_sms">SMS</string>
+   
+   <!-- Label for create new contact -->
+	<string name="quickselection_action_new_contact">New contact</string>
+	
+	<!-- Label for pick an exist contact to save -->
+	<string name="quickselection_action_save_contact">Save to</string>
+	
+	<!-- Label for show on map -->
+	<string name="quickselection_action_show_map">Map</string>
+	
+    <!-- Label for show on quick search -->
+    <string name="quickselection_action_show_quick_lookup">Quick Lookup</string>
+
+    <!-- Label for show on paste -->
+    <string name="quickselection_action_styled_paste">Styled paste</string>
+
+    <!-- Label for show on open link -->
+    <string name="quickselection_action_open_link">Open</string>	
+	
+	<!-- Table View + -->
+	<!-- Alarm time : AM -->
+	<string name="am">AM</string>
+	<!-- Alarm time : PM -->
+	<string name="pm">PM</string>
+	<!-- Table View - -->
+
+    <string name="CDMA_EMERGENCY_CALL">Emergency call</string>
+
+<!-- People: Byron 20091125  Begin-->
+	<!-- My Favorite Group name -->
+	<string name="favorite_group">Favorites</string>
+	<!-- Important Mail Group name -->
+	<string name="important_group">VIP</string>
+
+	<!-- VIP Group name -->
+	<!-- Do not translate -->
+	<string name="vip_group">VIP</string>
+	
+	<!-- Family Group name -->
+	<string name="family_group">Family</string>
+
+	<!-- Friends Mail Group name -->
+	<string name="friends_group">Friends</string>
+
+	<!-- Coworkers Mail Group name -->
+	<string name="coworkers_group">Co-workers</string>
+
+<!-- People: Byron 20091125 End-->
+
+<!-- +Chun Ko for Weather condition -->
+    <string-array name="htc_weather_conditions">
+		<!-- weather condition 1 : Sunny -->
+        <item>Sunny</item>
+		<!-- weather condition 2 : Mostly Sunny -->
+        <item>Mostly Sunny</item>
+		<!-- weather condition 3 : Partly Sunny -->
+        <item>Partly Sunny</item>
+		<!-- weather condition 4 : Intermittent Clouds -->
+        <item>Intermittent Clouds</item>
+		<!-- weather condition 5 : Hazy Sunshine -->
+        <item>Hazy Sunshine</item>
+		<!-- weather condition 6 : Mostly Cloudy -->
+        <item>Mostly Cloudy</item>
+		<!-- weather condition 7 : Cloudy -->
+        <item>Cloudy</item>
+		<!-- weather condition 8 : Dreary -->
+        <item>Dreary</item>
+		<!-- weather condition 11 : Fog -->
+        <item>Fog</item>
+		<!-- weather condition 12 : Showers -->
+        <item>Showers</item>
+		<!-- weather condition 13 : Mostly Cloudy with Showers -->
+        <item>Mostly Cloudy with Showers</item>
+		<!-- weather condition 14 : Partly Sunny with Showers -->
+        <item>Partly Sunny with Showers</item>
+		<!-- weather condition 15 : Thunderstorms -->
+        <item>Thunderstorms</item>
+		<!-- weather condition 16 : Mostly Cloudy with Thunder Showers -->
+        <item>Mostly Cloudy with Thunder Showers</item>
+		<!-- weather condition 17 : Partly Sunny with Thunder Showers -->
+        <item>Partly Sunny with Thunder Showers</item>
+		<!-- weather condition 18 : Rain -->
+        <item>Rain</item>
+		<!-- weather condition 19 : Flurries -->
+        <item>Flurries</item>
+		<!-- weather condition 20 : Mostly Cloudy with Flurries -->
+        <item>Mostly Cloudy with Flurries</item>
+		<!-- weather condition 21 : Partly Sunny with Flurries -->
+        <item>Partly Sunny with Flurries</item>
+		<!-- weather condition 22 : Snow -->
+        <item>Snow</item>
+		<!-- weather condition 23 : Mostly Cloudy with Snow -->
+        <item>Mostly Cloudy with Snow</item>
+		<!-- weather condition 24 : Ice -->
+        <item>Ice</item>
+		<!-- weather condition 25 : Sleet -->
+        <item>Sleet</item>
+		<!-- weather condition 26 : Freezing Rain -->
+        <item>Freezing Rain</item>
+		<!-- weather condition 29 : Rain and Snow Mixed -->
+        <item>Rain and Snow Mixed</item>
+		<!-- weather condition 30 : Hot -->
+        <item>Hot</item>
+		<!-- weather condition 31 : Cold -->
+        <item>Cold</item>
+		<!-- weather condition 32 : Windy -->
+        <item>Windy</item>
+		<!-- weather condition 33 : Clear -->
+        <item>Clear</item>
+		<!-- weather condition 34 : Mostly Clear -->
+        <item>Mostly Clear</item>
+		<!-- weather condition 35 : Partly Cloudy -->
+        <item>Partly Cloudy</item>
+		<!-- weather condition 36 : Intermittent Clouds -->
+        <item>Intermittent Clouds</item>
+		<!-- weather condition 37 : Hazy -->
+        <item>Hazy</item>
+		<!-- weather condition 38 : Mostly Cloudy -->
+        <item>Mostly Cloudy</item>
+		<!-- weather condition 39 : Partly Cloudy with Showers -->
+        <item>Partly Cloudy with Showers</item>
+		<!-- weather condition 40 : Mostly Cloudy with Showers -->
+        <item>Mostly Cloudy with Showers</item>
+		<!-- weather condition 41 : Partly Cloudy with Thunder Showers -->
+        <item>Partly Cloudy with Thunder Showers</item>
+		<!-- weather condition 42 : Mostly Cloudy with Thunder Showers -->
+        <item>Mostly Cloudy with Thunder Showers</item>
+		<!-- weather condition 43 : Partly Cloudy with Flurries -->
+        <item>Partly Cloudy with Flurries</item>
+		<!-- weather condition 44 : Mostly Cloudy with Flurries -->
+        <item>Mostly Cloudy with Flurries</item>
+        <!-- _For Huafeng -->
+        <!-- weather condition 51 :-->
+        <item>Thunderstorms with sleet</item>
+		<!-- weather condition 52 : -->
+        <item>Sand</item>
+		<!-- weather condition 53 : -->
+        <item>Dust</item>
+        <!-- weather condition 54 : -->
+        <item>Tornado</item>
+    </string-array>
+
+    <!-- Do not translate. condition id mapping to htc_weather_conditions -->
+    <string-array name="htc_weather_icons">
+    <!-- Do not translate -->
+        <item>1</item>
+    <!-- Do not translate -->
+        <item>2</item>
+    <!-- Do not translate -->
+        <item>3</item>
+    <!-- Do not translate -->
+        <item>4</item>
+    <!-- Do not translate -->
+        <item>5</item>
+    <!-- Do not translate -->
+        <item>6</item>
+    <!-- Do not translate -->
+        <item>7</item>
+    <!-- Do not translate -->
+        <item>8</item>
+    <!-- Do not translate -->
+        <item>11</item>
+    <!-- Do not translate -->
+        <item>12</item>
+    <!-- Do not translate -->
+        <item>13</item>
+    <!-- Do not translate -->
+        <item>14</item>
+    <!-- Do not translate -->
+        <item>15</item>
+    <!-- Do not translate -->
+        <item>16</item>
+    <!-- Do not translate -->
+        <item>17</item>
+    <!-- Do not translate -->
+        <item>18</item>
+    <!-- Do not translate -->
+        <item>19</item>
+    <!-- Do not translate -->
+        <item>20</item>
+    <!-- Do not translate -->
+        <item>21</item>
+    <!-- Do not translate -->
+        <item>22</item>
+    <!-- Do not translate -->
+        <item>23</item>
+    <!-- Do not translate -->
+        <item>24</item>
+    <!-- Do not translate -->
+        <item>25</item>
+    <!-- Do not translate -->
+        <item>26</item>
+    <!-- Do not translate -->
+        <item>29</item>
+    <!-- Do not translate -->
+        <item>30</item>
+    <!-- Do not translate -->
+        <item>31</item>
+    <!-- Do not translate -->
+        <item>32</item>
+    <!-- Do not translate -->
+        <item>33</item>
+    <!-- Do not translate -->
+        <item>34</item>
+    <!-- Do not translate -->
+        <item>35</item>
+    <!-- Do not translate -->
+        <item>36</item>
+    <!-- Do not translate -->
+        <item>37</item>
+    <!-- Do not translate -->
+        <item>38</item>
+    <!-- Do not translate -->
+        <item>39</item>
+    <!-- Do not translate -->
+        <item>40</item>
+    <!-- Do not translate -->
+        <item>41</item>
+    <!-- Do not translate -->
+        <item>42</item>
+    <!-- Do not translate -->
+        <item>43</item>
+    <!-- Do not translate -->
+        <item>44</item>
+    </string-array>
+<!-- -Chun Ko for Weather condition -->
+
+	<!-- BH_Lin_________________________________________________________________
+	purpose: low memory notification for SMS -->
+	<!-- If the device is getting low on internal storage, a notification is shown to the user.  This is the title of that notification. -->
+    <string name="critical_low_internal_storage_view_title">Storage almost full</string>
+    <!-- If the device is getting low on internal storage, a notification is shown to the user.  This is the message of that notification. -->
+    <string name="critical_low_internal_storage_view_text">Please make at least %s free space to receive messages. Tap to manage your apps.</string>
+    <!-- BH_Lin______________________________________________________________-->
+    <!-- s: [HTC PHONE] htc shawn -->
+    <!-- Label text for PIN entry widget on SIM Network Depersonalization panel -->
+    <string name="label_ndp">SIM network unlock PIN</string>
+    <!-- Label text for PIN entry widget on SIM Network Depersonalization panel -->
+    <string name="label_ndp_nwk_subset">SIM network subset unlock PIN</string>
+    <!-- Label text for PIN entry widget on SIM Network Depersonalization panel -->
+    <string name="label_ndp_sp">SIM service provider unlock PIN</string>    
+    <!-- Label text for PIN entry widget on SIM Network Depersonalization panel -->
+    <string name="label_ndp_cop">SIM corporate unlock PIN</string>
+    <!-- Label text for PIN entry widget on SIM Network Depersonalization panel -->
+    <string name="label_ndp_imsi">SIM IMSI unlock PIN</string>
+    <!-- Displayed when a Netowrk Lock PIN password is too long or too short. -->
+    <string name="invalidNetworkLockPin">Type 8 numbers for your unlock PIN</string>
+    <!-- Status message displayed on SIM Network Depersonalization panel -->
+    <string name="requesting_unlock">Requesting network unlock\u2026</string>
+    <!-- Error message displayed on SIM Network Depersonalization panel -->
+    <string name="unlock_failed">Network unlock request unsuccessful</string>
+    <!-- Success message displayed on SIM Network Depersonalization panel -->
+    <string name="unlock_success">Network unlock successful</string>
+    <!-- Network unlock success, reboot immediately!! -->
+    <string name="reboot_to_take_effect">Successfully unlocked from the network. Rebooting...</string>
+    <!-- e: [HTC PHONE] htc shawn -->     
+    <!-- 2009-12-08-vicky-add-bein: phone storage -->
+    <!-- Shown when phone storage is being checked -->
+    <string name="phone_storage_checking_notification_title">Preparing phone storage...</string>
+    <string name="phone_storage_checking_notification_message">Checking for errors...</string>
+
+    <!-- Shown when phone storage is blank (or unsupported filesystem) -->
+    <string name="phone_storage_nofs_notification_title">Phone storage is empty</string>
+    <string name="phone_storage_nofs_notification_message">Phone storage is empty or has unsupported filesystem.</string>
+
+    <!-- Shown when phone storage is unmountable (corrupt)) -->
+    <string name="phone_storage_unmountable_notification_title">Damaged phone storage</string>
+    <string name="phone_storage_unmountable_notification_message">Phone storage damaged. You may have to reformat it.</string>
+
+    <!-- Shown when phone storage is unsafely removed (comment out since this should not happen)
+    <string name="phone_storage_badremoval_notification_title">Phone storage unexpectedly removed</string>
+    <string name="phone_storage_badremoval_notification_message">Unmount phone storage before removing to avoid data loss.</string>
+	-->
+	
+    <!-- Shown when phone storage has been safely removed (comment out since this should not happen)
+    <string name="phone_storage_safe_unmount_notification_title">Phone storage safe to remove</string>
+    <string name="phone_storage_safe_unmount_notification_message">You can safely remove SD card.</string>
+    -->
+
+    <!-- Shown when phone storage is missing (comment out since this should not happen)
+    <string name="ext_storage_nomedia_notification_title">Removed SD card</string>
+    <string name="ext_storage_nomedia_notification_message">SD card removed. Insert a new one.</string>
+    -->
+    
+        <!-- External media format dialog strings -->
+    <!-- This is the label for the activity, and should never be visible to the user. -->
+    <!-- See EXTMEDIA_FORMAT.  EXTMEDIA_FORMAT_DIALOG:  After the user selects the notification, a dialog is shown asking if he wants to format the phone storage.  This is the title. -->
+    <string name="phonestorage_format_title">Format phone storage</string>
+    <!-- See EXTMEDIA_FORMAT.   This is the message. -->
+    <string name="phonestorage_format_message">Are you sure you want to format your phone storage? Everything saved to phone storage will be lost.</string>
+    
+    <!-- 2009-12-08-vicky-add-end: phone storage -->
+    <!-- Tonny Li show recent APP in status bar -->
+    <string name="status_bar_recent_apps_title">Recent apps</string>
+    <!-- Tonny Li-->  
+    
+    <!-- +Ken Hung@HTC for Quick Selection Share Dec 15, 2009 -->
+    <!-- Title of Quick Selection Share Context Menu -->
+    <string name="quickselection_share">Share via</string>
+    <!-- Dialog string when parsing selection into shorter URL in Quick Selection Share feature -->
+    <string name="quickselection_parse">Shortening URL...</string>
+    <!-- Toast string when parsing selection into shorter URL time out -->
+    <string name="quickselection_err_shorten_timeout">Unable to shorten URL.</string>
+    <!-- Toast string when parsing selection into shorter URL occured unknow exception -->
+    <string name="quickselection_err_shorten_unknow">"Unable to shorten URL."</string>
+    <!-- Toast string when parsing selection into shorter URL with invalid content -->
+    <string name="quickselection_err_shorten_bad_content">"Unable to share this link."</string>
+    <!-- [HTC_PHONE] s: shawn -->
+    <!-- Indicate that handset is invalid for current SIM card, AT&T feature-->
+    <string name="imei_locked">IMEI Locked</string>
+    <!-- [HTC_PHONE] e: shawn -->  
+
+    <!-- s/Dave Wu (wuman): added for FriendStream/ -->
+    <string name="time_about_a_minute_ago">about a minute ago</string>
+    <string name="time_about_an_hour_ago">about an hour ago</string>
+    <string name="time_seconds_ago">
+        <xliff:g id="seconds">%d</xliff:g>
+        seconds ago
+    </string>
+    <string name="time_minutes_ago">
+        <xliff:g id="minutes">%d</xliff:g>
+        minutes ago
+    </string>
+    <string name="time_hours_ago">
+        <xliff:g id="hours">%d</xliff:g>
+        hours ago
+    </string>
+    <string name="time_yesterday_at">
+        Yesterday at
+        <xliff:g id="time">%s</xliff:g>
+    </string>
+    <string name="time_today_at">
+        Today at
+        <xliff:g id="time">%s</xliff:g>
+    </string>
+    <string name="time_week_day_at_time">
+        <xliff:g id="day">%s</xliff:g>
+        at
+        <xliff:g id="time">%s</xliff:g>
+    </string>
+    <string name="time_date">
+        <xliff:g id="date">%s</xliff:g>
+        at
+        <xliff:g id="time">%s</xliff:g>
+    </string>
+    <!-- e/Dave Wu (wuman): added for FriendStream/ -->
+    <!-- Tonny Li Warning message used by status bar-->     
+    <string name="charger_not_supported">The power adapter you connected is not compatible. To avoid damaging your phone, please disconnect it now. Be sure that you only use manufacturer-supplied power adapters with your phone.</string>
+    <!-- Tonny Li-->
+	<!--s kent Chen 20091230 Sprint requriment -->
+	<string name="lockscreen_carrier_cdma_searching">Looking for service</string>
+	<!--e kent Chen 20091230 Sprint requriment -->
+    <!-- detail descriptions for hotspot get connection request in status bar -->
+    <string name="hotspot_connection_request_detailed">Connection requests received</string>
+
+    <!-- [common control] s: Johan Chen -->
+    <string name="battery_low_charging_not_enough">Battery is low. The charging current is not enough for device power consumption. Please switch to AC adapter.</string>
+    <!-- [common control] e: Johan Chen -->
+    
+    <!-- + [Ausmus] key event broadcast Not need to translate-->
+    <string name="permlab_broadcastkey">Broadcast all Key events</string>
+    <string name="permdesc_broadcastkey">
+ 		Allows an application to control the key event broadcast or not.
+    </string> 
+      
+    <string name="permlab_broadcastmotion">Broadcast motion event</string>
+    <string name="permdesc_broadcastmotion">
+ 		Allows an application to control the motion event broadcast or not.
+    </string>
+      
+    <string name="permlab_broadcasttrackball">Broadcast track ball event</string>
+    <string name="permdesc_broadcasttrackball">
+ 		Allows an application to control the track ball event broadcast or not.
+    </string>
+	<!-- - [Ausmus] -->
+
+	<!-- +[MarxWang] Add permission label&description for Sprint DSA. --> 
+    <string name="permission_label_dsa_omadm">OMADM extension permission</string>
+    <string name="permission_description_dsa_omadm">Allow applications to use OMADM extension</string>
+
+    <string name="permission_label_dsa_connectionmannager">Connection manager extension permission</string>
+    <string name="permission_description_dsa_connectionmannager">Allow applications to use Connection manager extension</string>
+
+    <string name="permission_label_dsa_sysprop_write">System properties extension permission</string>
+    <string name="permission_description_dsa_sysprop_write">Allow applications to use setString method</string>
+
+    <string name="permission_label_dsa_sysprop_slot0">Mobile IP profile 0 permission</string>
+    <string name="permission_description_dsa_sysprop_slot0">llow applications to use MIP 0</string>
+    
+    <string name="permission_label_dsa_sysprop_getstring">System properties extension permission for getString</string>
+    <string name="permission_description_dsa_sysprop_getstring">Allow applications to use getString method</string> 
+    
+    <string name="permission_label_dsa_platform">Platform extension permission</string>
+    <string name="permission_description_dsa_platform">Allow applications to use platform</string>
+	<!-- -[MarxWang] Add permission for Sprint DSA. --> 
+	
+	<!-- +Joseph Add permissiion that MUST disable the HDMI output for Sprint -->
+	<string name="permission_label_disable_hdmi">HDMI disable permission</string>
+    <string name="permission_description_disable_hdmi">Disable the HDMI output if the application has permission to disable HDMI</string>
+	<!-- -Joseph Add permissiion that MUST disable the HDMI output for Sprint-->
+
+    <!--Carousel bin text--> 
+    <string name="carousel_title">Press and hold icons to rearrange</string>
+<string name="carousel_tip_bubble_text">You can customize which tab icons appear at the bottom of the screen, and change the order in which they appear. Just press and hold an icon to move it. Drag icons up and away from the tray to remove, or onto the tray to add. You can also drag icons left or right to change the order.</string>
+<string name="unremovable_warning_text">Unable to remove this tab</string>
+	<!-- Coworkers Mail Group name -->
+	<string name="frequent_contact_group">Frequent contacts</string>
+    <!-- HTC PEOPLE for Sense 2.0 E -->
+	<!-- Coworkers Mail Group name -->
+	<string name="frequent_group">Frequent</string>
+    <!-- HTC PEOPLE for Sense 2.0 X -->
+
+    <!-- notification for media mounted with read only -->
+    <string name="notification_mounted_ro_title">Mounted ReadOnly</string>
+    <string name="notification_mounted_ro_context">The SD card has an unexpected problem. Tapping to recover it.</string>
+    
+    <!-- sotrage full dialog-->
+	<string name="storage_low_title">Storage full</string>
+
+	<!-- Display strings for PMEM access permission. -->
+	<string name="permlab_htc_app_pmem">access PMEM</string>
+	<string name="permdesc_htc_app_pmem">Allow HTC applications to access PMEM. This is for HTC internal use only and should never be granted to others.</string>
+    <!-- [HTC_PHONE] s: htc shawn -->
+    <!-- To dial out -->
+    <string name="call">Call</string>
+    <!-- hint telling the user that Only Emergency Call can be made without a PIN-->
+    <string name="keyguard_hint_about_ecc">Only emergency calls are allowed without a PIN</string>
+    
+    <!-- Do not translate: SIM PIN button lable 1 -->
+    <string name="sim_pin_1" translatable="false">1</string>
+    
+    <!-- Do not translate: SIM PIN button lable 2 -->
+    <string name="sim_pin_2" translatable="false">2</string>
+    
+    <!-- Do not translate: SIM PIN button lable 3 -->
+    <string name="sim_pin_3" translatable="false">3</string>
+    
+    <!-- Do not translate: SIM PIN button lable 4 -->
+    <string name="sim_pin_4" translatable="false">4</string>
+    
+    <!-- Do not translate: SIM PIN button lable 5 -->
+    <string name="sim_pin_5" translatable="false">5</string>
+    
+    <!-- Do not translate: SIM PIN button lable 6 -->
+    <string name="sim_pin_6" translatable="false">6</string>
+    
+    <!-- Do not translate: SIM PIN button lable 7 -->
+    <string name="sim_pin_7" translatable="false">7</string>
+    
+    <!-- Do not translate: SIM PIN button lable 8 -->
+    <string name="sim_pin_8" translatable="false">8</string>
+    
+    <!-- Do not translate: SIM PIN button lable 9 -->
+    <string name="sim_pin_9" translatable="false">9</string>
+    
+    <!-- Do not translate: SIM PIN button lable 0 -->
+    <string name="sim_pin_0" translatable="false">0</string>
+    <!-- [HTC_PHONE] e: htc shawn -->
+
+<!-- +Kunhung_Li(2010/08/13) for adding desk dock mode -->
+    <!-- Strings for desk mode notification -->
+    <!-- Shown when desk mode is enabled -->
+    <string name="desk_mode_disable_notification_title">Desk mode enabled</string>
+    <!-- Strings for exiting desk mode notification -->
+    <string name="desk_mode_disable_notification_message">Tap to exit desk mode</string>
+<!-- -Kunhung_Li(2010/08/13) for adding desk dock mode -->
+
+	<!-- [Gallery OpenSense - GA50 Skyer_Tai] Application name for use of HtcAlertDialog title in DrmManager. Please sync the same string with album strings for consistency. -->
+	<string name="str_app_name3">Gallery</string>
+	<!-- [Gallery OpenSense - GA50 Skyer_Tai] Menu item text, delete whole album -->
+	<string name="menu_delete_all">Delete all</string>
+	<!-- [Gallery OpenSense - GA50 Skyer_Tai] about dialog info -->
+	<string name="aboutdialog_exit">OK</string>
+	<!-- [Gallery OpenSense - GA50 Skyer_Tai] Filmstrip and Grid screen. On Button text -->
+	<string name="btn_cancel">Cancel</string> 
+	<!-- [Gallery OpenSense - GA50 Skyer_Tai] Facebook/Flickr Contacts view. section divider title  -->
+	<string name="my_photos">My photos</string>
+	<!-- [Gallery OpenSense - GA50 Skyer_Tai] Facebook/Flickr Contacts view. section divider title  -->
+	<string name="friends">Friends</string>
+	<!-- [Gallery OpenSense - GA50 Skyer_Tai] Online Service album name: Recent Photos  -->
+	<string name="recent_photos">Recent uploads</string>
+	<!-- [Gallery OpenSense - GA50 Skyer_Tai] Pop-up dialog for Network disconnected scenario: yes button-->
+	<string name="yes">Yes</string>
+	<!-- [Gallery OpenSense - GA50 Skyer_Tai] Pop-up dialog for Network disconnected scenario: no button-->
+	<string name="no">No</string>
+	<!-- [Gallery OpenSense - GA50 Skyer_Tai] Hardware Menu key: Refresh -->
+	<string name="deselect_all">Deselect all</string>
+	<!-- [Gallery OpenSense - GA50 Skyer_Tai] SD card not available scenario: No SD card inserted -->
+	<string name="sdcard_missing">No SD card</string>
+	<!-- [Gallery OpenSense - GA50 Skyer_Tai] SD card not available scenario: SD card inserted without Video content -->
+	<string name="sdcard_no_content_video">No videos found</string>
+	<!-- [Gallery OpenSense - GA50 Skyer_Tai] SD card not available scenario: SD card inserted without Image content -->
+	<string name="sdcard_no_content_image">No photos found</string>
+	<!-- [Gallery OpenSense - GA50 Skyer_Tai] SD card not available scenario: SD card inserted without Video or Image content -->
+	<string name="sdcard_no_content_mixed">No photos or videos found</string>
+	
+	<!-- [Gallery OpenSense - GA50 Skyer_Tai] SD card not available scenario: SD card inserted but unmounted (from Settings) -->
+	<string name="sdcard_ejected">SD card unmounted</string>
+	<!-- [Gallery OpenSense - GA50 Skyer_Tai] SD card not available scenario: All other reasons -->
+	<string name="sdcard_error_message">An error was encountered on your SD card.</string>
+	<!-- [Gallery OpenSense - GA50 Skyer_Tai] Warning message for low internal memory scenario -->
+	<string name="internal_memory_low">Your phone is low on storage space. Please make some free space before using this application.</string>
+	<!-- [Gallery OpenSense - GA50 Skyer_Tai] Phone storage not available scenario: All other reasons -->
+	<string name="ps_error_message">An error was encountered in your phone storage.</string>
+	<!-- [Gallery OpenSense - GA50 Skyer_Tai] Storages not available scenario: All other reasons -->
+	<string name="storage_error_message">Your content is unavailable because a storage error occurred.</string>
+	<!-- [Gallery OpenSense - GA50 Skyer_Tai] Facebook/Flickr Select Friends view. display message for no friends scenario  -->
+	<string name="no_friends_in_account">No friends found. Make sure you have friends in this account.</string>
+	<!-- [Gallery OpenSense - GA50 Skyer_Tai] When user open a DRM FL type, showing following message -->
+	<string name="drm_normal_type_msg">This file is locked. Do you want to unlock it?</string>
+	<!-- [Gallery OpenSense - GA50 Skyer_Tai] When user open a DRM count constraint type, showing following message -->
+	<string name="drm_count_type_msg">This file can only be viewed <xliff:g id="text">%s</xliff:g> times. Would you like to view it now?</string>
+	<!-- [Gallery OpenSense - GA50 Skyer_Tai] When user open a DRM date constraint type, showing following message -->
+	<string name="drm_date_type_msg">This file can be used from <xliff:g id="start_date">%s</xliff:g> to <xliff:g id="end_date">%s</xliff:g>. Would you like to use it now?</string>
+	<!-- [Gallery OpenSense - GA50 Skyer_Tai] When user open a DRM interval constraint type, showing following message -->
+	<string name="drm_interval_type_msg">This file can only be used for <xliff:g id="interval">%s</xliff:g> minutes. Would you like to use it now?</string>
+	<!-- [Gallery OpenSense - GA50 Skyer_Tai] Show DRM interval constrain with date format when open a DRM interval content-->
+	<string name="drm_interval_type_date_msg">The file can be used until <xliff:g id="interval">%s</xliff:g>. Would you like to play it now?</string>
+	<!-- [Gallery OpenSense - GA50 Skyer_Tai] When user open a DRM that already expired, showing following message -->
+	<string name="drm_can_not_show"><xliff:g id="text">%s</xliff:g> has expired and cannot be opened.</string>
+	<!-- [Gallery OpenSense - GA50 Skyer_Tai] DRM SD type, when Right is expired, can renew one -->
+	<string name="drm_renew_right">Renew</string>
+	<!-- [Gallery OpenSense - GA50 Skyer_Tai] When user open a DRM SD type that already expired, showing following message -->
+	<string name="drm_sd_can_not_show"><xliff:g id="text">%s</xliff:g> has expired and cannot be opened. You can press the Renew button to get new rights.</string>
+	<!-- [Gallery OpenSense - GA50 Skyer_Tai] When user open a DRM count constraint type and only has last time right to view it, showing following message -->
+	<string name="drm_lasttime_msg">This file can be viewed only one more time. Would you like to view it now?</string>
+	<!-- [Gallery OpenSense - GA50 Skyer_Tai] When showing DRM file on Full screen, show this message on the bottom of screen -->
+	<string name="tap_to_view_protected_file">Tap to view the protected file</string>
+	<!-- Do not translate. [Gallery OpenSense - GA50 Skyer_Tai] The title in filmstrip normal mode to show the count of image and current viewing position -->
+	<string name="title_counter_with_slash"><xliff:g id="current_number">%s</xliff:g> / <xliff:g id="total_count">%s</xliff:g></string>
+    <!-- [Gallery OpenSense - GA50 Skyer_Tai] Album comments: command bar edit text default text -->
+    <string name="comment_write_a_comment">Write a comment...</string>    	    	
+	<!-- [Gallery OpenSense - GA50 Skyer_Tai] Menu screen. only show in filmstrip/grid view, choose this option to enter fullscreen -->
+	<string name="menu_view_full">View</string>
+	<!-- [Gallery OpenSense - GA50 Skyer_Tai] Menu screen. only show in filmstrip/grid view, choose this option to enter fullscreen -->
+	<string name="menu_view_video">Play</string> 
+	<!-- [Gallery OpenSense - GA50 Skyer_Tai] Full screen. The option in menu -->
+	<string name="menu_slideshow">Slideshow</string>
+	<!-- [Gallery OpenSense - GA50 Skyer_Tai] Menu item text, user can share image -->
+	<string name="menu_share">Share</string>
+	<!-- [Gallery OpenSense - GA50 Skyer_Tai] Menu screen. choose this option can pop up save as dialog -->
+	<string name="menu_set_as">Set as</string>
+	<!-- [Gallery OpenSense - GA50 Skyer_Tai] Full Screen. Menu option for video -->
+	<string name="menu_save_to_my_favorite">Set as favorite</string>
+	<!-- [Gallery OpenSense - GA50 Skyer_Tai] Full Screen. Menu option for video -->
+	<string name="menu_protect_info">Protection info</string>
+	<!-- [Gallery OpenSense - GA50 Skyer_Tai] Full screen. The option in menu -->
+	<string name="meun_rotate">Rotate</string> 
+	<!-- [Gallery OpenSense - GA50 Skyer_Tai] Full screen. The option in menu -->
+	<string name="menu_delete">Delete</string>
+	<!-- [Gallery OpenSense - GA50 Skyer_Tai] Full screen. The option in menu -->
+	<string name="menu_crop">Crop</string>
+	<!-- [Gallery OpenSense - GA50 Skyer_Tai] Full screen. The sub option of More -->
+	<string name="menu_properties">Details</string>
+	<!-- [Gallery OpenSense - GA50 Skyer_Tai] Full screen. when viewing photo has gps information, this menu option will be showed -->
+	<string name="menu_show_on_map">Show on map</string>
+	<!-- [Gallery OpenSense - GA50 Skyer_Tai] Full screen. The sub option of More -->
+	<string name="menu_settings">Settings</string>
+	<!-- [Gallery OpenSense - GA50 Skyer_Tai] Full screen. Online album's menu option-->
+	<string name="menu_send_photo_link_by_email">Share photo link</string>
+	<!-- [Gallery OpenSense - GA50 Skyer_Tai] Hardware Menu key: Refresh -->
+	<string name="refresh">Refresh</string>
+	<!-- [Gallery OpenSense - GA50 Skyer_Tai] Album comments: menu options -->
+    <string name="add_comments">Add comment</string>
+    <!-- [Gallery OpenSense - GA50 Skyer_Tai] Album menu: Show Facebook caption -->
+    <string name="button_show_caption">Show caption</string>
+    <!-- [Gallery OpenSense - GA50 Skyer_Tai] Album menu: Hide Facebook caption -->
+    <string name="button_hide_caption">Hide caption</string>
+    <!-- [Gallery OpenSense - GA50 Skyer_Tai] Album menu: Show Flickr description -->
+    <string name="button_show_description">Show description</string>
+    <!-- [Gallery OpenSense - GA50 Skyer_Tai] Album menu: Hide Flickr description -->
+    <string name="button_hide_description">Hide description</string>
+    <!-- [Gallery OpenSense - GA50 Skyer_Tai] Message when downloading DRM rights -->
+    <string name="htc_download_msg">Downloading a license...</string> 
+
+    <!-- +Mail library string : Thomas_Lin 20100906 -->
+    <string name="mailbox_inbox_decode">Inbox</string>
+    <string name="mailbox_trash_decode">Trash</string>
+    <string name="mailbox_sent_decode">Sent</string>
+    <string name="mailbox_drafts_decode">Drafts</string>
+    <string name="mailbox_out_decode">Outbox</string>
+    <string name="mailbox_inbox_short">Inbox</string>
+    <string name="mailbox_trash_short">Trash</string>
+    <string name="mailbox_sent_short">Sent</string>
+    <string name="mailbox_drafts_short">Drafts</string>
+    <string name="mailbox_out_short">Outbox</string>
+    <string name="mailbox_all_accounts">All accounts</string>
+    <!-- -Mail library string : Thomas_Lin 20100906 -->
+
+    <!-- [Pickers Sense20 - U5A Pasha_Lee] download status indication. display when an item is downloading -->
+    <string name="htc_picker_downloading">Downloading</string> 
+    <!-- [Pickers Sense20 - U5A Pasha_Lee] download status indication. display when an item is downloaded -->
+    <string name="htc_picker_download">Downloaded</string> 
+    
+    <!-- [Editing hightlight - U13 Johnny.CH Yao] highlight item -->
+    <string name="htc_editing_highlight">Highlight</string> 
+    <!-- [Editing hightlight - U13 Johnny.CH Yao] highlight green -->
+    <string name="htc_editing_highlight_green">Green</string> 
+    <!-- [Editing hightlight - U13 Johnny.CH Yao] highlight blue -->
+    <string name="htc_editing_highlight_blue">Blue</string> 
+    <!-- [Editing hightlight - U13 Johnny.CH Yao] highlight yellow -->
+    <string name="htc_editing_highlight_yellow">Yellow</string> 
+    <!-- [Editing hightlight - U13 Johnny.CH Yao] highlight red -->
+    <string name="htc_editing_highlight_red">Red</string> 
+    <!-- [Editing hightlight - U13 Johnny.CH Yao] highlight unhighlight -->
+    <string name="htc_editing_highlight_unhighlight">Unhighlight</string>     
+    <!-- HtcActionList Title Label -->
+    <string name="htc_action_list_verify_phone_num">Verify the phone number</string>
+
+
+    <!-- Caption of "Preview" button -->
+    <string name="button_caption_preview">Preview</string>
+    <!-- [FilePicker - GA50 Hank.CH_Lin] Message when opening CreateMenu -->
+    <string name="htc_filepicker_menu_folder_file_switch">Folder/File</string> 
+    <!-- [FilePicker - GA50 Hank.CH_Lin] Description when opening Folder which is empty -->
+    <string name="htc_filepicker_folder_empty_description">No supported files in this folder</string> 
+    <!-- [FilePicker - GA50 Hank.CH_Lin] Description when opening Folder which is loading -->
+    <string name="htc_filepicker_folder_loading_description">Loading files ...</string> 
+	
+<!-- [GA40] Used by BatteryService.java -->
+	<!-- When notification pop up-->
+    <string name="notification_pop_up">Power saver on</string>
+    <string name="notification_powersaver_on_title">Power saver</string>
+    <string name="notification_powersaver_on_content">Power saver is turned on</string>
+
+    <!-- A message that appears when (Power saver == on && Threshold >battery threshold) in a dialog. -->
+    <string name="Powersaver_on_percent_format">Your remaining battery power is less than <xliff:g id="number">%d%%</xliff:g>.\n\nPower saver is turned on. The following features have been restricted: </string>
+    <!-- A message that appears when (Power saver == on && Threshold == battery threshold) in a dialog. -->
+    <string name="Powersaver_on_battery_low_percent_format">Your battery is getting low: <xliff:g id="number">%d%%</xliff:g> or less remaining. You may want to turn on Power Saver to conserve battery power until you can recharge.</string>
+    <!-- A message that appears when (Power saver != on && Threshold <= battery threshold) in a dialog. -->
+    <string name="Powersaver_off_battery_low_percent_format">Your battery is getting low: <xliff:g id="number">%d%%</xliff:g> or less remaining. Power saver is turned on.</string>
+
+    <!-- When Power saver == on && Threshold >battery threshold-->
+    <string name="powersaver_on_title">Power Saver</string>
+    <!-- When Power saver == on && Threshold == battery threshold   or Power saver != on && Threshold <= battery threshold-->
+    <string name="powersaver_on_battery_low_title">Battery low</string>
+
+    <!-- Send intent to powersaver page-->
+    <string name="intent_to_powersaver_page">Power\nSaver</string>
+    <!-- When the battery is low, this is the label of the button to go to the power usage activity to find out what drained the battery. -->
+    <string name="battery_low_info">Battery\nInfo</string>
+	
+<!-- [U59] Kunhung Shown when desk mode is enabled -->
+    <string name="desk_mode_goto_notification_title">Desk mode</string>
+    <!-- Strings for going to desk mode app notification -->
+    <string name="desk_mode_goto_notification_message">Select to return to Dock Mode</string>
+
+    <!-- [GB50] for Verizon and Sprint’s customization wording for hotspot-->
+    <string name="vzw_htctethered_notification_title">Mobile Hotspot active</string>
+    <string name="sprint_htctethered_notification_title">Sprint Mobile Hotspot active</string>
+    <!-- [GB50] for Wi-Fi WEP failed string-->
+    <string name="wifi_wep_error_message">Unable to connect to the Wi-Fi network.</string>
+
+    <!-- [GB50] for HtcListItem Text Height calculation-->
+    <string name="list_item_test">game Start</string>
+
+    <!-- [U16 HenryCY] font size levels,
+         used for Font Size Selector,
+         HtcAlertDialog new feature at Sense 5.5 -->
+    <string-array name="st_font_size_levels">
+        <item>Undefined</item>
+        <item>Smallest</item>
+        <item>Small</item>
+        <item>Medium</item>
+        <item>Large</item>
+        <item>Extra large</item>
+        <item>Huge</item>
+    </string-array>
+</resources>

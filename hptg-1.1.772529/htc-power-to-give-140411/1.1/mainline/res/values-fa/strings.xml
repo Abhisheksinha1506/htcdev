@@ -1,0 +1,375 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- This file is part of BOINC. http://boinc.berkeley.edu Copyright (C) 2012 University of California  BOINC is free software; you can redistribute it and/or modify it under the terms of the GNU Lesser General Public License as published by the Free Software Foundation, either version 3 of the License, or (at your option) any later version.  BOINC is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the GNU Lesser General Public License for more details.  You should have received a copy of the GNU Lesser General Public License along with BOINC.  If not, see <http://www.gnu.org/licenses/>. -->
+<resources>
+<!-- Do not translate -->
+	<!--<string name="app_name">HTC Power To Give</string>-->
+<!-- Do not translate -->
+	<!--<string name="app_name_in_launcher">Power To Give</string>-->
+
+<!-- generic. used by multiple Activities/tabs -->
+    <string name="generic_loading">در حال بارگذاری! لطفاً صبر کنید...</string><!--Loading! Please wait&#8230;-->
+
+<!-- attach project -->
+<!-- project list -->
+    <string name="attachproject_list_header">یک پروژه انتخاب کنید</string><!--Choose a project-->
+    <string name="attachproject_list_manual_button">افزودن پروژه به وسیله URL</string><!--Add project by URL-->
+    <string name="attachproject_list_manual_dialog_title">URL پروژه را وارد کنید</string><!--Enter project URL-->
+    <string name="attachproject_list_manual_dialog_button">افزودن پروژه</string><!--Add project-->
+    <string name="attachproject_list_manual_no_url">لطفاً URL پروژه را وارد کنید</string><!--Please enter project URL-->
+    <string name="attachproject_list_acctmgr_button">افزودن مدیر حساب</string><!--Add account manager-->
+    <string name="attachproject_list_no_internet">اتصال به اينترنت وجود ندارد</string><!--No Internet connection-->
+
+<!-- project login -->
+    <string name="attachproject_login_loading">درحال اتصال به سرور پروژه...</string><!--Contacting project server&#8230;-->
+    <string name="attachproject_login_image_description">علامت پروژه.</string><!--Project logo.-->
+    <string name="attachproject_login_header_general_area">ناحیه عمومی:</string><!--General area:-->
+    <string name="attachproject_login_header_specific_area">ناحیه خاص:</string><!--Specific area:-->
+    <string name="attachproject_login_header_description">شرح</string><!--Description-->
+    <string name="attachproject_login_header_categories">گروه‌ها</string><!--Categories-->
+    <string name="attachproject_login_header_home">صفحه اصلی:</string><!--Home:-->
+    <string name="attachproject_login_header_url">وب سایت:</string><!--Website:-->
+    <string name="attachproject_login_header_platform">آندروید:</string><!--Android:-->
+    <string name="attachproject_login_platform_supported">نوع وسيله توسط این پروژه پشتیبانی می شود</string><!--Device type is supported by this project-->
+    <string name="attachproject_login_platform_not_supported">نوع وسيله توسط این پروژه پشتیبانی نمی شود</string><!--Device is not supported by this project-->
+    <string name="attachproject_login_category_terms_of_use">شرايط استفاده از</string><!--Terms of use for-->
+    <string name="attachproject_login_accept_terms_of_use">با ایجاد یک حساب توسط این پروژه، شما شرایط استفاده که در بالا نشان داده شده است را می پذیرید.</string><!--By creating an account with this project, you accept the terms of use as shown above.-->
+    <string name="attachproject_login_category_login">ورود با حساب فعلی</string><!--Sign in with existing account-->
+    <string name="attachproject_login_header_id_email">ایمیل</string><!--Email-->
+    <string name="attachproject_login_header_id_name">نام</string><!--Name-->
+    <string name="attachproject_login_header_id_username">نام كاربر</string><!--Username-->
+    <string name="attachproject_login_header_pwd">رمزعبور</string><!--Password-->
+<!-- ex. New to Einstein project?-->
+    <string name="attachproject_login_category_creation">جديد به</string><!--New to -->
+    <string name="attachproject_login_header_creation_enabled">يك حساب براي شرکت کردن ثبت كنيد:</string><!--Register an account to participate:-->
+    <string name="attachproject_login_header_creation_client_disabled">برای ایجاد یک حساب، از وب سایت پروژه بازدید کنید:</string><!--Visit project website to create an account:-->
+    <string name="attachproject_login_header_creation_disabled">پروژه در حال حاضر اجازه ایجاد حساب های جديد را نمی دهد!</string><!--Project does currently not allow creation of new accounts!-->
+    <string name="attachproject_login_button_registration">ثبت كردن</string><!--Register-->
+    <string name="attachproject_login_button_login">ورود</string><!--Sign in-->
+    <string name="attachproject_login_button_forgotpw">فراموشی رمزعبور</string><!--Forgot Password-->
+    <string name="attachproject_login_error_toast">اتصال به پروژه ناموفق بود!</string><!--Contacting project failed!-->
+    <string name="attachproject_login_attached">پیوست شد</string><!--Attached-->
+<!-- project registration -->
+<!-- ex. Account registration for Einstein project?-->
+    <string name="attachproject_registration_header">ثبت حساب برای</string><!--Account registration for -->
+    <string name="attachproject_registration_header_url">پروژه</string><!--Project-->
+    <string name="attachproject_registration_header_email">ایمیل</string><!--Email-->
+    <string name="attachproject_registration_header_username">نام</string><!--Name-->
+    <string name="attachproject_registration_header_teamname">تیم</string><!--Team-->
+    <string name="attachproject_registration_header_pwd">رمزعبور</string><!--Password-->
+<!-- Retype password -->
+    <string name="attachproject_registration_header_pwd_confirm">تایپ مجدد</string><!--Retype-->
+<!-- Create account -->
+    <string name="attachproject_registration_button">ایجاد</string><!--Create-->
+<!-- account manager -->
+    <string name="attachproject_acctmgr_header">افزودن مدیر حساب</string><!--Add account manager-->
+    <string name="attachproject_acctmgr_header_url">URL</string><!--URL-->
+    <string name="attachproject_acctmgr_header_name">کاربر</string><!--User-->
+    <string name="attachproject_acctmgr_header_pwd">رمزعبور</string><!--Password-->
+    <string name="attachproject_acctmgr_header_pwd_confirm">تایپ مجدد</string><!--Retype-->
+    <string name="attachproject_acctmgr_button">افزودن</string><!--Add-->
+<!-- error strings -->
+    <string name="attachproject_error_wrong_name">کاربر يافت نشد</string><!--User not found-->
+    <string name="attachproject_error_short_pwd">رمزعبور خیلی کوتاه است</string><!--Password too short-->
+    <string name="attachproject_error_no_internet">اشکال اتصال</string><!--Connection failure-->
+    <string name="attachproject_error_pwd_no_match">رمزهای عبور منطبق نیستند</string><!--Passwords do not match-->
+    <string name="attachproject_error_no_url">لطفاً URL را وارد کنید</string><!--Please enter URL-->
+    <string name="attachproject_error_no_email">لطفا آدرس ايميل را وارد كنيد</string><!--Please enter Email address-->
+    <string name="attachproject_error_no_pwd">لطفا یک رمزعبور وارد كنيد</string><!--Please enter a password-->
+    <string name="attachproject_error_no_name">لطفا نام کاربری را وارد كنيد</string><!--Please enter user name-->
+    <string name="attachproject_error_unknown">ناموفق</string><!--failed-->
+    <string name="attachproject_error_bad_username">نام کاربری رد شد</string><!--User name refused-->
+    <string name="attachproject_error_email_in_use">ایمیل فعلاً در حال استفاده است</string><!--Email is already in use-->
+    <string name="attachproject_error_project_down">پروژه آفلاین است</string><!--Project is offline-->
+    <string name="attachproject_error_email_bad_syntax">ایمیل رد شد</string><!--Email refused-->
+    <string name="attachproject_error_bad_pwd">رمزعبور رد شد</string><!--Password refused-->
+    <string name="attachproject_error_creation_disabled">ایجاد حساب در این پروژه غیرفعال شده است</string><!--Account creation is disabled on this project-->
+    <string name="attachproject_error_invalid_url">URL نامعتبر</string><!--Invalid URL-->
+<!-- working activity -->
+    <string name="attachproject_working_back_button">بازگشت</string><!--Back-->
+    <string name="attachproject_working_finish_button">پایان</string><!--Finish-->
+    <string name="attachproject_working_check_desc">موفق</string><!--Successful-->
+    <string name="attachproject_working_failed_desc">ناموفق</string><!--Failed-->
+    <string name="attachproject_working_ongoing">&#8230;</string>
+    <string name="attachproject_working_finished">.</string>
+    <string name="attachproject_working_description">:</string>
+    <string name="attachproject_working_connect">اتصال</string><!--Connect-->
+    <string name="attachproject_working_verify">تایید صحت حساب</string><!--Verify account-->
+    <string name="attachproject_working_register">ثبت حساب</string><!--Register account-->
+    <string name="attachproject_working_login">ورود</string><!--Log in-->
+    <string name="attachproject_working_acctmgr">افزودن مدیر حساب</string><!--Add account manager-->
+    <string name="attachproject_working_acctmgr_sync">همگام سازی</string><!--Synchronize-->
+
+<!-- tab names -->
+    <string name="tab_status">وضعيت</string><!--Status-->
+    <string name="tab_projects">پروژه ها</string><!--Projects-->
+    <string name="tab_tasks">كارها</string><!--Tasks-->
+    <string name="tab_transfers">انتقال ها</string><!--Transfers-->
+    <string name="tab_preferences">ترجیحات</string><!--Preferences-->
+    <string name="tab_notices">توجه ها</string><!--Notices-->
+    <string name="tab_desc">پیمایش</string><!--Navigation-->
+
+<!-- status strings -->
+    <string name="status_running">درحال محاسبه</string><!--Computing-->
+    <string name="status_running_long">با تشکر از شرکت شما.</string><!--Thank you for participating.-->
+    <string name="status_paused">معلق</string><!--Suspended-->
+    <string name="status_idle">هیچ چیز برای انجام دادن وجود ندارد</string><!--Nothing to do-->
+    <string name="status_idle_long">در انتظار کارها...</string><!--Waiting for tasks&#8230;-->
+    <string name="status_computing_disabled">معلق</string><!--Suspended-->
+    <string name="status_computing_disabled_long">برای ادامه شبکه و محاسبه، پخش را فشار دهید.</string><!--Press play to resume network and computation.-->
+    <string name="status_launching">درحال شروع كردن...</string><!--Starting&#8230;-->
+    <string name="status_noproject">یک پروژه را برای شرکت کردن انتخاب کنید.</string><!--Choose a project to participate in.-->
+    <string name="status_closing">درحال بستن...</string><!--Closing&#8230;-->
+    <string name="status_benchmarking">درحال محک زدن...</string><!--Benchmarking&#8230;-->
+    <string name="status_image_description">تصویر پروژه</string><!--project image-->
+    <string name="status_task_paused">کار معلق شد.</string><!--Tasks suspended.-->
+    <string name="status_task_idle">هیچ چیز برای انجام دادن وجود ندارد.</string><!--Nothing to do.-->
+    <string name="status_task_computing_disabled">کار معلق شد.</string><!--Tasks suspended.-->
+    
+<!-- preferences tab strings -->
+    <string name="prefs_loading">درحال خواندن ترجیحات...</string><!--Reading preferences&#8230;-->
+    <string name="prefs_submit_button">ذخيره</string><!--Save-->
+    <string name="prefs_dialog_title">مقدار جديد را وارد کنید</string><!--Enter new value-->
+    <string name="prefs_dialog_title_selection">انتخاب</string><!--Select-->
+    <string name="prefs_category_general">عمومی</string><!--General-->
+    <string name="prefs_category_network">شبکه</string><!--Network-->
+    <string name="prefs_category_power">نیرو</string><!--Power-->
+    <string name="prefs_category_cpu">CPU</string><!--CPU-->
+    <string name="prefs_category_storage">حافظه</string><!--Storage-->
+    <string name="prefs_category_memory">حافظه</string><!--Memory-->
+    <string name="prefs_category_debug">اشكال زدايي</string><!--Debug-->
+    <string name="prefs_show_advanced_header">نمایش ترجیحات و کنترل کننده های پيشرفته...</string><!--Show advanced preferences and controls&#8230;-->
+    <string name="prefs_suspend_when_screen_on">مكث در محاسبه هنگام روشن بودن صفحه</string><!--Pause computation when screen is on-->
+	<string name="prefs_stationary_device_mode_header">حالت دستگاه ساکن</string><!--Stationary device mode-->
+	<string name="prefs_stationary_device_mode_description">محاسبه را صرف نظر از ترجیحات نیرو مجاز می کند. فقط در صورتی فعال می شود که دستگاه دارای باتری نباشد.</string><!--Allows computation regardless of Power preferences. Only enable if device does not have a battery.-->
+    <string name="prefs_power_source_header">منابع نیرو برای محاسبه</string><!--Power sources for computation-->
+<!-- Not translate HTC Power To Give -->
+    <string name="prefs_power_source_description">منابع نیرو را انتخاب می کند، HTC Power To Give برای استفاده در محاسبه مجاز است.</string><!--Selects power sources HTC Power To Give is allowed to use for computation.-->
+    <string name="prefs_power_source_ac">سوکت دیواری</string><!--Wall socket-->
+    <string name="prefs_power_source_usb">اتصال USB</string><!--USB connection-->
+    <string name="prefs_power_source_wireless">شارژر بی‌سیم</string><!--Wireless charger-->
+    <string name="prefs_power_source_battery">باتری</string><!--Battery-->
+    <string name="battery_charge_min_pct_header">حداقل میزان باتری</string><!--Min. battery level-->
+<!-- Not translate HTC Power To Give -->
+    <string name="battery_charge_min_pct_description">اگر سطح شارژ باتری کمتر از مقدار مشخصی باشد، HTC Power To Give محاسبه را معلق می کند.</string><!--HTC Power To Give suspends computation below defined battery charge level.-->
+    <string name="battery_temperature_max_header">حداکثر دمای باتری</string><!--Max. battery temperature-->
+<!-- Not translate HTC Power To Give -->
+    <string name="battery_temperature_max_description">اگر دمای باتری بیشتر از مقدار مشخصی باشد، HTC Power To Give محاسبه را معلق می کند. تغيير این میزان توصیه نمی شود.</string><!--HTC Power To Give suspends computation above defined battery temperature. It is not recommended to change this value.-->
+    <string name="prefs_disk_max_pct_header">حداکثر فضای حافظه استفاده شده</string><!--Max. used storage space-->
+<!-- Not translate HTC Power To Give -->
+    <string name="prefs_disk_max_pct_description">HTC Power To Give مجاز به استفاده از چند درصد از فضای حافظه دستگاه شما است؟</string><!--How many percent of your device\'s storage space is HTC Power To Give allowed to use?-->
+    <string name="prefs_disk_min_free_gb_header">حداقل حافظه یدکی</string><!--Min. spare storage-->
+    <string name="prefs_disk_min_free_gb_description">چه میزان از فضای حافظه دستگاه شما باید آزاد بماند؟</string><!--How much of your device\'s storage space shall stay free?-->
+    <string name="prefs_disk_access_interval_header">فاصله زمانی دسترسی</string><!--Access interval-->
+    <string name="prefs_disk_access_interval_description">یک فاصله زمانی بین دسترسی به دیسک را پيشنهاد می کند</string><!--Suggests an interval between disk accesses-->
+    <string name="prefs_network_daily_xfer_limit_mb_header">سقف انتقال روزانه</string><!--Daily transfer limit-->
+<!-- Not translate HTC Power To Give -->
+    <string name="prefs_network_daily_xfer_limit_mb_description">ترافيك داده‌ روزانه ناشي از HTC Power To Give را محدود می کند.</string><!--Limits the daily data traffic caused by HTC Power To Give.-->
+    <string name="prefs_network_wifi_only_header">انتقال کارها فقط از طریق WiFi</string><!--Transfer tasks on WiFi only-->
+    <string name="prefs_autostart_header">شروع خودکار</string><!--Autostart-->
+    <string name="prefs_show_notification_header">نمایش اعلان‌ها در زمان تعلیق</string><!--Show notification when suspended-->
+    <string name="prefs_cpu_number_cpus_header">هسته های استفاده شده CPU</string><!--Used CPU cores-->
+<!-- Not translate HTC Power To Give -->
+    <string name="prefs_cpu_number_cpus_description">تعداد هسته های CPU که HTC Power To Give برای محاسبه استفاده می کند را محدود می کند.</string><!--Limits the number of CPU cores HTC Power To Give uses for computation.-->
+    <string name="prefs_cpu_other_load_suspension_header">مكث در مصرف CPU بالا</string><!--Pause at CPU usage above-->
+<!-- Not translate HTC Power To Give -->
+    <string name="prefs_cpu_other_load_suspension_description">زمان مكث کردن توسط HTC Power To Give به‌دلیل مصرف سایر برنامه های کاربردی از CPU را تعیین می کند.</string><!--Determines when HTC Power To Give pauses computation due to other app\'s CPU usage.-->
+    <string name="prefs_cpu_time_max_header">محدودیت CPU</string><!--CPU limit-->
+<!-- Not translate HTC Power To Give -->
+    <string name="prefs_cpu_time_max_description">مدت زمانی که HTC Power To Give از CPU برای محاسبه استفاده می کند را محدود می کند.</string><!--Limits the CPU time HTC Power To Give uses for computation.-->
+    <string name="prefs_memory_max_idle_header">محدودیت RAM</string><!--RAM limit-->
+    <string name="prefs_memory_max_idle_description">مقدار کارهای RAM که مجاز به اشغال است را محدود می کند.</string><!--Limits the amount of RAM tasks are allowed to occupy.-->
+<!-- Do not translate -->
+	<!--<string name="prefs_client_log_flags_header">HTC Power To Give Client log flags</string>-->
+<!-- Do not translate -->
+	<!--<string name="prefs_gui_log_level_header">GUI log level</string>-->
+<!-- Do not translate -->
+	<!--<string name="prefs_gui_log_level_description">Specifies verbosity of GUI log messages.</string>-->
+<!-- Do not translate -->
+	<!--<string name="prefs_unit_mb">MB</string>-->
+<!-- Do not translate -->
+	<!--<string name="prefs_unit_gb">GB</string>-->
+<!-- Do not translate -->
+	<!--<string name="prefs_unit_pct">%</string>-->
+<!-- Do not translate -->
+	<!--<string name="prefs_unit_celcius">&#0176;C</string>-->
+<!-- seconds -->
+    <string name="prefs_unit_seconds">ثانیه</string><!--s-->
+    <string name="prefs_romaing_option_alert">در هر برنامه داده ممکن است هزینه‌های اضافی اعمال شود.</string><!--Additional charges may apply per data plan.-->
+<!-- preferences confirm dialog -->
+    <string name="prefs_confirm_uncheck_wifi_only_title">هشدار بهاي داده</string><!--Data fee warning-->
+    <string name="prefs_confirm_uncheck_wifi_only_message">اگر يك طرح داده نامحدود نداريد، استفاده از اين سرويس روي اتصال شبكه تلفن همراه خود ممكن است موجب افزايش بها از طرف ارائه كننده شبكه بي سيم باشد. مایلید ادامه دهید؟</string><!--Using this service over your mobile network connection may result in additional fees from your wireless provider if you do not have an unlimited data plan. Do you want to continue?-->
+
+<!-- projects tab strings -->
+    <string name="projects_loading">درحال خواندن پروژه ها...</string><!--Reading projects&#8230;-->
+    <string name="projects_add">افزودن پروژه</string><!--Add project-->
+    <string name="projects_icon">نماد پروژه</string><!--Project icon-->
+    <string name="projects_credits_header">اعتبار:</string><!--Credit:-->
+    <string name="projects_credits_host_header">(در این دستگاه)</string><!--(on this device)-->
+    <string name="projects_credits_user_header">(كل)</string><!--(total)-->
+<!-- project status strings -->
+    <string name="projects_status_suspendedviagui">توسط کاربر معلق شد</string><!--Suspended by user-->
+    <string name="projects_status_dontrequestmorework">کارهای جديد نمی گیرد</string><!--Won\'t get new tasks-->
+    <string name="projects_status_ended">پروژه پایان یافت - تأیید کنید تا حذف شود</string><!--Project ended -/ OK to remove-->
+    <string name="projects_status_detachwhendone">پس از انجام کارها حذف خواهد شد</string><!--Will remove when tasks done-->
+    <string name="projects_status_schedrpcpending">درخواست برنامه زمانی معلق است</string><!--Scheduler request pending-->
+    <string name="projects_status_schedrpcinprogress">درخواست برنامه زمانی در حال انجام است</string><!--Scheduler request in progress-->
+    <string name="projects_status_trickleuppending">افزایش پیام معلق</string><!--Trickle up message pending-->
+    <string name="projects_status_backoff">ارتباطات برنامه ریزی شده در:</string><!--Communication scheduled in:-->
+<!-- project controls -->
+    <string name="projects_control_dialog_title">فرمان های پروژه:</string><!--Project commands:-->
+    <string name="projects_control_visit_website">ملاقات وب سايت</string><!--Visit website-->
+    <string name="projects_control_update">به روزرساني</string><!--Update-->
+    <string name="projects_control_remove">حذف</string><!--Remove-->
+    <string name="projects_control_suspend">معلق</string><!--Suspend-->
+    <string name="projects_control_resume">ادامه</string><!--Resume-->
+    <string name="projects_control_nonewtasks">کارهای جدید وجود ندارد</string><!--No new tasks-->
+    <string name="projects_control_allownewtasks">اجازه کارهای جديد</string><!--Allow new tasks-->
+    <string name="projects_control_reset">تنظيم مجدد</string><!--Reset-->
+    <string name="projects_control_dialog_title_acctmgr">فرمان های مدیر حساب:</string><!--Account manager commands:-->
+    <string name="projects_control_sync_acctmgr">همگام سازی</string><!--Synchronize-->
+    <string name="projects_control_remove_acctmgr">غيرفعال</string><!--Disable-->
+<!-- project confirm dialog -->
+    <string name="projects_confirm_detach_title">پروژه حذف شود؟</string><!--Remove project?-->
+<!-- Not translate HTC Power To Give -->
+    <string name="projects_confirm_detach_message">آيا اطمينان داريد مي خواهيد %1$s را از HTC Power To Give حذف كنيد؟</string><!--Are you sure you want to remove %1$s from HTC Power To Give?-->
+    <string name="projects_confirm_detach_confirm">حذف</string><!--Remove-->
+    <string name="projects_confirm_reset_title">تنظيم مجدد پروژه</string><!--Reset project-->
+    <string name="projects_confirm_reset_message">آیا مطمئن هستید که می خواهید %1$s\ بازنشانی کنید؟</string><!--Are you sure you want to reset %1$s\?-->
+    <string name="projects_confirm_reset_confirm">تنظيم مجدد</string><!--Reset-->
+    <string name="projects_confirm_remove_acctmgr_title">غیرفعال کردن مدیر حساب</string><!--Disable account manager-->
+    <string name="projects_confirm_remove_acctmgr_message">آیا مطمئن هستید که می خواهید با استفاده از %1$s\ متوقف کنید؟</string><!--Are you sure you want to stop using %1$s\?-->
+    <string name="projects_confirm_remove_acctmgr_confirm">غيرفعال</string><!--Disable-->
+
+<!-- tasks tab strings -->
+    <string name="tasks_header_name">نام کار:</string><!--Task Name:-->
+    <string name="tasks_header_elapsed_time">زمان سپری شده:</string><!--Elapsed time:-->
+    <string name="tasks_header_project_paused">(معلق)</string><!--(suspended)-->
+    <string name="tasks_header_deadline">زمان انجام</string><!--Deadline:-->
+    <string name="tasks_result_new">جديد</string><!--new-->
+    <string name="tasks_result_files_downloading">در انتظار دریافت</string><!--waiting for download-->
+    <string name="tasks_result_files_downloaded">دریافت كامل شد</string><!--download complete-->
+    <string name="tasks_result_compute_error">خطای محاسبه</string><!--computation error-->
+    <string name="tasks_result_files_uploading">در حال بارگذاری كردن</string><!--uploading-->
+    <string name="tasks_result_files_uploaded">بارگذاری تمام شد</string><!--upload complete-->
+    <string name="tasks_result_aborted">لغو شد</string><!--aborted-->
+    <string name="tasks_result_upload_failed">بارگذاری ناموفق بود</string><!--upload failed-->
+    <string name="tasks_result_overdue">overdue</string>
+    <string name="tasks_active_uninitialized">آماده</string><!--ready-->
+    <string name="tasks_active_executing">در حال اجرا</string><!--running-->
+    <string name="tasks_active_suspended">معلق</string><!--suspended-->
+    <string name="tasks_active_abort_pending">معلق</string><!--suspending-->
+    <string name="tasks_active_quit_pending">معلق</string><!--suspending-->
+    <string name="tasks_custom_suspended_via_gui">معلق</string><!--suspended-->
+    <string name="tasks_custom_project_suspended_via_gui">پروژه معلق شد</string><!--project suspended-->
+    <string name="tasks_custom_ready_to_report">آماده گزارش</string><!--ready to report-->
+    <string name="tasks_cmd_pause_task">مكث در کار</string><!--Pause Task-->
+    <string name="tasks_cmd_resume_task">ادامه کار</string><!--Resume Task-->
+    <string name="tasks_cmd_delete_task">حذف كار</string><!--Delete Task-->
+
+<!-- confirmation dialog -->
+    <string name="confirm_abort_task_title">کار لغو شود؟</string><!--Abort task?-->
+    <string name="confirm_abort_task_message">لغو کار:</string><!--Abort task:-->
+    <string name="confirm_abort_task_confirm">لغو</string><!--Abort-->
+    <string name="confirm_cancel">لغو</string><!--Cancel-->
+    <string name="confirm_image_desc">پنجره تایید</string><!--Confirmation dialog-->
+
+<!-- transfers tab strings -->
+    <string name="trans_loading">در حال خواندن انتقال ها...</string><!--Reading transfers&#8230;-->
+    <string name="trans_upload">بارگذاری</string><!--Upload-->
+    <string name="trans_download">دریافت</string><!--Download-->
+    <string name="trans_retryin">تلاش دوباره در</string><!--retry in-->
+    <string name="trans_failed">ناموفق</string><!--failed-->
+    <string name="trans_suspended">معلق</string><!--suspended-->
+    <string name="trans_active">فعال</string><!--active-->
+    <string name="trans_pending">معلق</string><!--pending-->
+    <string name="trans_projectbackoff">بازگشت پروژه</string><!--project backoff-->
+    <string name="trans_header_name">فایل:</string><!--File:-->
+    <string name="trans_control_retry">تلاش دوباره انتقال ها</string><!--Retry transfers-->
+    <string name="confirm_abort_trans_title">انتقال لغو شود؟</string><!--Abort transfer?-->
+    <string name="confirm_abort_trans_message">لغو فایل:</string><!--Abort File:-->
+    <string name="confirm_abort_trans_confirm">لغو</string><!--Abort-->
+
+<!-- notices tab strings -->
+    <string name="notices_loading">درحال خواندن توجه ها:</string><!--Reading notices&#8230;-->
+
+<!-- eventlog tab strings -->
+    <string name="eventlog_loading">در حال بارگذاري پيام های سابقه</string><!--Loading log messages&#8230;-->
+<!-- Do not translate -->
+	<!--<string name="eventlog_client_header">Client Messages</string>-->
+<!-- Do not translate -->
+	<!--<string name="eventlog_gui_header">GUI Messages</string>-->
+    <string name="eventlog_copy_toast">سابقه در کلیپ بورد کپی شد.</string><!--Log copied to clipboard.-->
+<!-- Not translate HTC Power To Give, Android -->
+    <string name="eventlog_email_subject">سابقه رويداد HTC Power To Give در آندروید:</string><!--Event Log for HTC Power To Give on Android:-->
+
+<!-- suspend reasons -->
+    <string name="suspend_unknown">محاسبه معلق شد.</string><!--Computation suspended.-->
+    <string name="suspend_batteries">برای ادامه محاسبه، دستگاه خود را به یک شارژر وصل کنید.</string><!--Connect your device to a charger to continue computing.-->
+    <string name="suspend_screen_on">برای ادامه محاسبه، صفحه را خاموش کنید.</string><!--Turn screen off to continue computing.-->
+    <string name="suspend_useractive">کاربر فعال است.</string><!--User is active.-->
+    <string name="suspend_tod">چارچوب زمانی محاسبه تمام شده است.</string><!--Out of computation time-/frame.-->
+<!-- Not translate HTC Power To Give -->
+    <string name="suspend_bm">HTC Power To Give درحال نشان کردن دستگاه شما است...</string><!--HTC Power To Give is benchmarking your device&#8230;-->
+    <string name="suspend_disksize">فضای دیسک تمام شده است.</string><!--Out of disk space.-->
+    <string name="suspend_cputhrottle">گلوگاه برنامه ریزی شده CPU.</string><!--Scheduled CPU throttle.-->
+    <string name="suspend_noinput">کاربر فعاليت جديدي ندارد.</string><!--No recent user activity.-->
+    <string name="suspend_delay">تاخير در مقداردهی اولیه.</string><!--Initialization delay.-->
+    <string name="suspend_exclusiveapp">یک برنامه انحصاری در حال اجراست.</string><!--An exclusive app is running.-->
+    <string name="suspend_cpu">دستگاه شما توسط ساير برنامه ها مشغول شده است.</string><!--Your device is busy with other apps.-->
+<!-- Not translate HTC Power To Give -->
+    <string name="suspend_network_quota">HTC Power To Give به سقف انتقال شبکه رسید.</string><!--HTC Power To Give reached network transfer limit.-->
+    <string name="suspend_os">توسط آندروید متوقف شد.</string><!--Stopped by Android.-->
+    <string name="suspend_wifi">به WiFi وصل نشده است.</string><!--Not connected to WiFi.-->
+    <string name="suspend_battery_charging">پیش از ادامه محاسبه، باتری باید شارژ شود.</string><!--Battery needs to charge before resuming computation.-->
+    <string name="suspend_battery_charging_long">وقتی شارژ باتری به %1$d%% رسید محاسبه ادامه خواهد یافت (در حال حاضر %2$d%%)</string><!--Computing will resume when battery charge reaches %1$d%% (currently %2$d%%)-->
+    <string name="suspend_battery_overheating">در انتظار خنک شدن باتری</string><!--Waiting for battery to cool down-->
+    <string name="suspend_user_req">ادامه محاسبه...</string><!--Resuming computation&#8230;-->
+    <string name="suspend_network_user_req">دستي.</string><!--manually.-->
+
+<!-- rpc reasons -->
+    <string name="rpcreason_userreq">درخواست شده توسط کاربر</string><!--Requested by user-->
+    <string name="rpcreason_needwork">دریافت کار جدید</string><!--To fetch work-->
+    <string name="rpcreason_resultsdue">برای گزارش کردن کارهای تکمیل شده</string><!--To report completed tasks-->
+    <string name="rpcreason_trickleup">ارسال پیام سیستمی</string><!--To send trickle-/up message-->
+    <string name="rpcreason_acctmgrreq">توسط مدیر حساب درخواست شده است</string><!--Requested by account manager-->
+    <string name="rpcreason_init">مقداردهی اولیه پروژه</string><!--Project initialization-->
+    <string name="rpcreason_projectreq">درخواست شده توسط پروژه</string><!--Requested by project-->
+    <string name="rpcreason_unknown">دلیل نامعلوم</string><!--Unknown reason-->
+
+<!-- menu -->
+    <string name="menu_refresh">بازآوری</string><!--Refresh-->
+    <string name="menu_emailto">ارسال به عنوان ایمیل</string><!--Send as Email-->
+    <string name="menu_copy">کپی به کلیپ بورد</string><!--Copy to Clipboard-->
+    <string name="menu_eventlog">سابقه رويداد</string><!--Event Log-->
+    <string name="menu_exit">خروج</string><!--Exit-->
+    <string name="menu_run_mode_disable">معلق</string><!--Suspend-->
+    <string name="menu_run_mode_enable">ادامه</string><!--Resume-->
+    <string name="menu_about">درباره</string><!--About-->
+    <string name="menu_help">راهنما</string><!--Help-->
+
+<!-- about dialog -->
+    <string name="about_button">بازگشت</string><!--Return-->
+    <string name="about_title">درباره</string><!--About-->
+<!-- Do not translate -->
+	<!--<string name="about_name">HTC Power To Give</string>-->
+    <string name="about_version">نسخه</string><!--Version-->
+<!-- Not translate HTC Power To Give, BOINC -->
+    <string name="about_name_desc">HTC، علامت HTC و HTC Power To Give علائم تجاری شرکت HTC هستند.\n\nHTC Power To Give با استفاده از BOINC (Berkeley Open Infrastructure for Network Computing) یک نرم‎افزار منبع باز ساخته شد که در دانشگاه برکلی کالیفرنیای ایالات متحده توسعه یافته است و توسط بنیاد علوم ملی سرمایه گذاری شده است.</string><!--HTC, the HTC logo, and HTC Power To Give are trademarks of HTC Corporation.\n\nHTC Power To Give was built using BOINC (Berkeley Open Infrastructure for Network Computing), open source software developed at University of California, Berkeley, USA with funding from the National Science Foundation.-->
+    <string name="about_copyright">حق نسخه‌برداری \u00A9 2014 شرکت HTC. تمام حقوق محفوظ است.</string><!--Copyright \u00A9 2014 HTC Corporation. All Rights Reserved.-->
+    
+<!-- welcome -->
+    <string name="welcome_title">خوش آمدید</string><!--Welcome-->
+<!-- Not translate HTC Power To Give, Web Url -->
+    <string name="welcome_message">به برنامه كاربردي HTC Power To Give خوش آمدید. شما اکنون بخشی از بزرگترین شبکه محاسبه داوطلبی توزیع شده جهان هستید..\n\nبا شرکت در HTC Power To Give یک کار جالب انجام می دهید.\n\nاین برنامه کاربردی به شما امکان می دهد که نیروی پردازشی زمان فراغت خود را در همه پروژه های سراسر دنیا شامل تحقیقات علمی، محیطی و پزشکی توزیع کنید که می تواند تأثیر عمیقی در کل آینده ما داشته باشد.\n\nهمه کاری که باید انجام دهید این است که پروژه هایی که نیاز به پشتیبانی دارند را ثبت کنید و به محض وصل شدن تلفن شما به WiFi و شارژ شدن، شروع به دریافت قطعات کوچک پروژه های تحقیقاتی بزرگ می کند، روی آنها کار می کند و آنها را باز می گرداند.\n\nبا دنبال کردن جدیدترین اخبار در کانال های HTC می توانید به‌روزترین اخبار را دریافت کنید، پروژه های جدید موجود در HTC Power To Give را کاوش کنید و توسعه های جالب در تحقیقات را مشاهده نمایید که بدون تلاش های جمعی ما امکان پذیر نمی شد.\n\nبنابراین لطفاً وارد شوید و بخشی از آینده باشید.\n\nبرای کسب اطلاعات بیشتر، لطفا از این سایت بازدید کنید <a href="http://www.htc.com/ptg">www.htc.com/ptg/</a>.</string><!--Welcome to the HTC Power To Give app. You are now part of the world\'s largest distributed volunteer computing network.\n\nBy participating in HTC Power To Give you are doing something amazing.\n\nThis app allows you to contribute your spare processing power to projects all around the world, including scientific, environmental and medical research, which could have a profound effect on all of our futures.\n\nAll you need to do now is choose the projects you want to support, register with them, and -/ once your phone is connected to WiFi and being charged -/ it will start receiving small pieces of big research projects, works them out and sends them back.\n\nBy following the latest news on HTC\'s channels, you can keep up to date on the latest news, discover new projects available through the HTC Power To Give platform, and see the amazing developments in research that without our collective efforts wouldn\'t be possible.\n\nSo please, plug in and be a part of the future.\n\nFor more information, please visit <a href="http://www.htc.com/ptg">www.htc.com/ptg/</a>.-->
+    <string name="welcome_begin">شروع</string><!--BEGIN-->
+    
+<!-- terms of use -->
+    <string name="terms_of_use_title">شرايط استفاده</string><!--Terms of Use-->
+    <string name="terms_of_use_agree">موافق</string><!--AGREE-->
+    <string name="terms_of_use_disagree">ناموافق</string><!--DISAGREE-->
+    
+<!-- generic -->
+    <string name="generic_yes">بله</string><!--YES-->
+    <string name="generic_no">خیر</string><!--NO-->
+
+</resources>

@@ -1,0 +1,355 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <!-- Message that is displayed when drm file has no valid license -->
+    <string name="drm_license_not_valid">Sorry, you have no license for this file.</string>
+    <!-- Message that is displayed when drm license has expired during consumption -->
+    <string name="drm_license_expired">The license for this file has expired.</string>
+    <!-- Title of the message that is displayed when the user tries to consume locked file -->
+    <string name="drm_file_locked">File Locked</string>
+    <!-- Title of the Details page -->  
+    <string name="details_page_title">Details</string>
+    <!-- Caption of the "Close" button in the Details page -->
+    <string name="details_page_close">Close</string>
+    <!-- Caption of the "Renew" button in the Details page -->
+    <string name="details_page_renew">Renew</string>
+    <!-- Caption of "No" button -->
+    <string name="button_caption_no">No</string>
+    <!-- Caption of "Yes" button -->
+    <string name="button_caption_yes">Yes</string>
+    <!-- Caption of "OK" button -->
+    <string name="button_caption_ok">OK</string>
+    <!-- Caption of "Cancel" button -->
+    <string name="button_caption_cancel">Cancel</string>
+        <!-- Caption of "Skip" button -->
+    <string name="button_caption_skip">Skip</string>
+
+    <!-- Prompt for an input box that allows the user to enter their login name -->
+    <string name="username">Name</string>
+    <!-- Prompt for an input box that allows the user to enter their password -->
+    <string name="password">Password</string>
+    
+    <!-- Sign-in dialog -->
+    <!-- This is used as the title of a dialog which is used to sign in to a secure site.   "%s1"is replaced with the host and "%s2" with realm -->
+    <string name="sign_in_to">Sign in to <xliff:g id="hostname">%s1</xliff:g> \"<xliff:g id="realm">%s2</xliff:g>\"</string>
+    
+    <!-- Label of the "Title" field in the Details page -->
+    <string name="drm_license_info_title">Title:</string>
+    <!-- Label of the "Album" field in the Details page -->
+    <string name="drm_license_info_album">Album:</string>
+    <!-- Label of the "Artist" field in the Details page -->
+    <string name="drm_license_info_artist">Artist:</string>
+    <!-- Label of the "License" field in the Details page -->
+    <string name="drm_license_str">License:</string>
+    <!-- Label of the "File Size" field in the Details page -->
+    <string name="drm_info_file_size">File Size:</string>
+    <!-- Label of the "Resolution" field in the Details page -->
+    <string name="drm_info_image_resolution">Resolution:</string>
+    <!-- Label of the "Duration" field in the Details page -->
+    <string name="drm_info_duration">Duration:</string>
+    <!-- Label of the "Frame Rate" field in the Details page -->
+    <string name="drm_info_frame_rate">Frame Rate:</string>
+    <!-- Label of the "Bit Rate" field in the Details page -->
+    <string name="drm_info_bit_rate">Bit rate:</string>
+    <!-- Label of the "Format" field in the Details page -->
+    <string name="drm_info_format">Format:</string>
+    <!-- Label of the "Codec" field in the Details page -->
+    <string name="drm_info_codec">Codec:</string>
+    <!-- Label of the "Description" field in the Details page -->
+    <string name="drm_info_description">Description:</string>
+    <!-- Label of the "Vendor" field in the Details page -->
+    <string name="drm_info_vendor">Vendor:</string>
+    <!-- Label of the "More Info link" field in the Details page -->
+    <string name="drm_info_more_info_link">More Info</string>
+    <!-- Label of the "Version" field in the Details page -->
+    <string name="drm_info_version">Version:</string>
+    <!-- Label of the "Location" field in the Details page -->
+    <string name="drm_info_location">Location:</string>
+    <!-- Label of the "Shoooting Location" field in the Details page -->
+    <string name="drm_info_shooting_location">Shooting Location:</string>
+    <!-- Label of the "Real Location" field in the Details page -->
+    <string name="drm_info_real_location">Real Location:</string>
+    <!-- Label of the "Fictional Location" field in the Details page -->
+    <string name="drm_info_fictional_location">Fictional Location:</string>
+    <!-- Label of the "Profile" field in the Details page -->
+    <string name="drm_info_profile">Profile:</string>
+    <!-- Label of the "Recording Year" field in the Details page -->
+    <string name="drm_info_recording_year">Recording Year:</string>
+    <!-- Label of the "Copyright Notice" field in the Details page -->
+    <string name="drm_info_copyright_notice">Copyright Notice:</string>
+    <!-- Label of the "Author" field in the Details page -->
+    <string name="drm_info_author">Author:</string>
+    <!-- Label of the "Composer" field in the Details page -->
+    <string name="drm_info_composer">Composer:</string>
+    <!-- Label of the "Genre" field in the Details page -->
+    <string name="drm_info_genre">Genre:</string>
+    <!-- Label of the "Track No." field in the Details page -->
+    <string name="drm_info_track_no">Track No.:</string>
+    <!-- Label of the "Rating" field in the Details page -->
+    <string name="drm_info_rating">Rating:</string>
+    <!-- Label of the "Date Taken" field in the Details page -->
+    <string name="drm_info_date_taken">Date Taken:</string>
+    <!-- Label of the "Purchase Id" field in the Details page -->
+    <string name="drm_info_purchase_id">Purchase Id:</string>
+
+    <!-- Used to format image dimensions in Details dialog. e.g. 64 x 64 -->
+    <string name="drm_info_dimension_x">%1$d x %2$d</string>
+    <!-- Used to format short video duration in Details dialog. minutes:seconds e.g. 00:30 -->
+    <string name="drm_info_ms">%1$02d:%2$02d</string>
+    <!-- Used to format video duration in Details dialog. hours:minutes:seconds e.g. 0:21:30 -->
+    <string name="drm_info_hms">%1$d:%2$02d:%3$02d</string>
+    <!-- Unit of measure in the Details dialog frames per second. e.g. 20 fps -->
+    <string name="drm_info_fps">%1$d fps</string>
+    <!-- Unit of measure in the Details dialog K bits per second. e.g. 192 Kbps -->
+    <string name="drm_info_kbps">%1$d Kbps</string>
+    <!-- Unit of measure in the Details dialog M bits per second. e.g. 2.3 Mbps -->
+    <string name="drm_info_mbps">%1$g Mbps</string>
+    
+    <!-- Used to format duration of license. e.g. Play for 1 second from first use -->
+    <string name="IDS_DX_SECOND">%1 second</string>
+    <!-- Used to format duration of license. e.g. Play for 10 second from first use -->
+    <string name="IDS_DX_SECONDS">%1 seconds</string>
+    <!-- Used to format duration of license. e.g. Play for 1 minute from first use -->
+    <string name="IDS_DX_MINUTE">%1 minute</string>
+    <!-- Used to format duration of license. e.g. Play for 10 minutes from first use -->
+    <string name="IDS_DX_MINUTES">%1 minutes</string>
+    <!-- Used to format duration of license. e.g. Play for 1 hour from first use -->
+    <string name="IDS_DX_HOUR">%1 hour</string>
+    <!-- Used to format duration of license. e.g. Play for 10 hours from first use -->
+    <string name="IDS_DX_HOURS">%1 hours</string>
+    <!-- Used to format duration of license. e.g. Play for 1 day from first use -->
+    <string name="IDS_DX_DAY">%1 day</string>
+    <!-- Used to format duration of license. e.g. Play for 10 days from first use -->
+    <string name="IDS_DX_DAYS">%1 days</string>
+    <!-- Used to format duration of license. e.g. Play for 1 month from first use -->
+    <string name="IDS_DX_MONTH">%1 month</string>
+    <!-- Used to format duration of license. e.g. Play for 10 months from first use -->
+    <string name="IDS_DX_MONTHS">%1 months</string>
+    <!-- Used to format duration of license. e.g. Play for 1 year from first use -->
+    <string name="IDS_DX_YEAR">%1 year</string>
+    <!-- Used to format duration of license. e.g. Play for 10 years from first use -->
+    <string name="IDS_DX_YEARS">%1 years</string>
+    <!-- Used to format number of times a content can be used. e.g. Play 1 time -->
+    <string name="IDS_DX_TIME">%1 time</string>
+    <!-- Used to format number of times a content can be used. e.g. Play 10 times -->
+    <string name="IDS_DX_TIMES">%1 times</string>
+    
+    <!-- This Message is displayed to the user when rights arrive to the device and are installed successfully -->
+    <string name="IDS_DX_RIGHTS_RECEIVED_SUCCESSFULLY">License installed successfully</string>
+
+    <!-- This string may be used in the registration trigger installation string -->
+    <string name="IDS_DX_UI_RI_ALIAS_ALTERNATIVE">the server</string>
+
+    <!-- This Message is displayed to the user when registration trigger is processed successfully -->
+    <string name="IDS_DX_REGISTRATION_COMPLETE">The device is registered to %1</string>
+    <!-- This Message is displayed to the user when join domain trigger is installed successfully -->
+    <string name="IDS_DX_JOIN_DOMAIN_COMPLETE">The device is now part of %1</string>
+    <!-- This Message is displayed to the user when leave domain trigger is installed successfully -->
+    <string name="IDS_DX_LEAVE_DOMAIN_COMPLETE">The device has left %1</string>
+	<!-- This Message is displayed to the user when  rights uploading trigger is installed successfully -->
+	<string name="IDS_DX_RIGHTS_UPLOADING_COMPLETE">Licenses were uploaded successfully.</string>	
+    <!-- This Message is displayed to the user when  metering trigger is installed successfully -->
+	<string name="IDS_DX_RIGHTS_METERING_COMPLETE">Usage data was sent to %1</string>	
+    <!-- This Message is displayed to the user when  device identification trigger is installed successfully -->
+    <string name="IDS_DX_RIGHTS_IDENTIFYING_COMPLETE">Device was identified to %1</string>
+	
+	
+     <!-- This message is displayed when the user tries to consume content with no valid license but the rights should arrive soon to the device. -->
+    <string name="IDS_DX_FILE_LOCKED_RIGHTS_PENDING">%1 is locked.\nLicense will arrive shortly.</string>
+
+    <!-- This message is displayed when download of DRM content is completed -->
+    <string name="IDS_DX_FILE_DOWNLOADED_GET_USE_CONSENT">Download complete.</string>
+     
+    <!-- This question is displayed to the user when user conset for registration is required. -->
+    <string name="IDS_DX_REGISTER_DEVICE">Do you want to register to %1?</string>
+    <!-- This question is displayed to the user when user conset for registration is required as part of Join Domain operation. -->
+    <string name="IDS_DX_REGISTER_FOR_JOIN_DOMAIN">In order to connect to %1 you need to register to %2.\nRegister now?</string>
+    <!-- This question is displayed to the user when user conset for registration is required as part of Leave Domain operation. -->
+    <string name="IDS_DX_REGISTER_FOR_LEAVE_DOMAIN">In order to leave %1 you need to register to %2.\nRegister now?</string>
+    <!-- This question is displayed to the user when user conset for registration is required as part of Rights Acquisition. -->
+    <string name="IDS_DX_REGISTER_FOR_RO_ACQUISITION">In order to acquire %1 you need to register to %2.\nRegister now?</string>
+    <!-- This question is displayed to the user when user conset for registration is required as part of Embedded rights installation. -->
+    <string name="IDS_DX_REGISTER_FOR_EMBEDDED_RIGHTS">The file contains embedded rights.\nTo install them you need to register to %1.\nDo you want to register now?</string>
+    <!-- This question is displayed to the user when user conset for registration is required as part of 1-Pass RO installation. -->
+    <string name="IDS_DX_REGISTER_FOR_RO_INSTALLATION">You have just received new license.\nTo install it you need to register to %1.\nRegister now?</string>
+    <!-- This question is displayed to the user when user conset for registration is required as part of uploading rights. -->
+    <string name="IDS_DX_REGISTER_FOR_RO_UPLOAD">In order to upload licenses you need to register to %1.\nRegister now?</string>
+    <!-- This question is displayed to the user when user conset for registration is required as part of metering process. -->
+    <string name="IDS_DX_REGISTER_FOR_METERING">In order to send content usage data you need to register to %1.\nRegister now?</string>
+    <!-- This question is displayed to the user when user conset for registration is required as part of rights acquisition. -->
+    <string name="IDS_DX_REGISTER_FOR_CONTENT_UNLOCK">In order to unlock this file you need to register to %1.\nRegister now?</string>
+    <!-- This question is displayed to the user tries to consume content whose license requires metering. -->
+    <string name="IDS_DX_METERING_CONSENT_OPTIONAL">Do you allow %1 to collect information regarding your content usage habits?</string>
+    <!-- This question is displayed to the user tries to consume content whose license requires metering. -->
+    <string name="IDS_DX_METERING_CONSENT">In order to use this file %1 needs to collect information regarding your content usage habits. Do you agree?</string>   
+    <!-- This question is displayed to the user when user consent for identification is required. -->
+    <string name="IDS_DX_IDENTIFICATION_CONSENT">Do you want to identify the device to %1?</string>
+    
+    <!-- This question is displayed to the user when user conset for RO upload is required. -->
+    <string name="IDS_DX_RO_UPLOAD_CONSENT">Do you want to upload your licenses to %1?</string>
+    
+    <!-- This question is displayed to the user when user conset for Join Domain is required. -->
+    <string name="IDS_DX_DOMAIN_JOIN">Do you want to connect to %1?</string>
+    <!-- This question is displayed to the user when user conset for Leave Domain is required. -->
+    <string name="IDS_DX_DOMAIN_LEAVE">Do you want to leave %1?</string>
+    
+    <!-- This question is displayed to the user when user conset for Join Domain is required as part of RO acquisition -->
+    <string name="IDS_DX_DOMAIN_JOIN_FOR_RO_ACQUISITION">In order to acquire %1 you have to connect to %2.\nConnect now?</string>
+    <!-- This question is displayed to the user when user conset for JoinDomain is required as part of Embedded RO installation -->
+    <string name="IDS_DX_DOMAIN_JOIN_FOR_EMBEDDED_RIGHTS">The file contains embedded license.\nTo install it you have to connect to %1.\nConnect now?</string>
+    <!-- This question is displayed to the user when user conset for JoinDomain is required as part of 1-Pass RO installation -->
+    <string name="IDS_DX_DOMAIN_JOIN_FOR_RIGHTS_INSTALLATION">You have just received new license.\nTo install it you have to connect to %1.\nConnect now?</string>
+    <!-- This strings should not be used. We use IDS_DX_PREVIEW_CONTENT_DOMAIN instead -->
+    <!-- This question is displayed to the user when user conset for JoinDomain is required as part of preview rights acquistion -->
+    <string name="IDS_DX_DOMAIN_JOIN_FOR_PREVIEW">To preview the content you need to connect to %1.\nConnect now?</string>
+    
+    <!-- This message is displayed in the Download entry title (in the Browser's download page) when registration trigger is processed -->
+    <string name="IDS_DX_OPERATION_REGISTER">Registering device...</string>
+    <!-- This message is displayed in the Download entry title (in the Browser's download page) when Join Domain trigger is processed -->
+    <string name="IDS_DX_OPERATION_JOIN_DOMAIN">Connecting Device Network...</string>
+    <!-- This message is displayed in the Download entry title (in the Browser's download page) when Leave Domain trigger is processed -->
+    <string name="IDS_DX_OPERATION_LEAVE_DOMAIN">Leaving Device Network...</string>
+    <!-- This message is displayed in the Download entry title (in the Browser's download page) when RO Acquisition trigger is processed -->
+    <string name="IDS_DX_OPERATION_RIGHTS_ACQ">Acquiring License...</string>
+    <!-- This message is displayed in the Download entry title (in the Browser's download page) when device identification trigger is processed -->
+    <string name="IDS_DX_OPERATION_IDENTIFICATION">Identifying Device...</string>
+    <!-- This message is displayed in the Download entry title (in the Browser's download page) when metering trigger is processed -->
+    <string name="IDS_DX_OPERATION_METERING">Sending content usage data...</string>
+    <!-- This message is displayed in the Download entry title (in the Browser's download page) when uploading licenses trigger is processed -->
+    <string name="IDS_DX_OPERATION_RIGHTS_UPLOAD">Uploading Licenses...</string>
+   	
+    <!-- This message is displayed in the Download entry (in the Browser's download page) when a roap operation fails. -->
+   	<string name="IDS_DX_ERROR_GENERAL_FAILURE">Operation Failed</string>
+    <!-- This message is displayed in the Download entry (in the Browser's download page) when a roap operation fails. -->
+   	<string name="IDS_DX_ERROR_GENERAL_FAILURE_REASON">Failure Reason:</string>
+
+   	<!-- This message is displayed to the user when DRM agent process DRM content or performing silent communication with the Rights Issuer. -->
+    <string name="IDS_DX_OPERATION_PROCESSING">Processing...</string>
+    
+    <!-- This keyword is used in building different messages. -->
+    <string name="IDS_DX_KEYWORD_THIS_LICENSE">this license</string>
+    
+    <!-- Used to indicate license permission. e.g.: Unlimited Use -->
+    <string name="IDS_DX_SHOW_LICENSE_USE">Use</string>
+    <!-- Used to indicate license permission. e.g.: Unlimited Play -->
+    <string name="IDS_DX_SHOW_LICENSE_PLAY">Play</string>
+    <!-- Used to indicate license permission. e.g.: Unlimited Display -->
+    <string name="IDS_DX_SHOW_LICENSE_DISPLAY">Display</string>
+    <!-- Used to indicate license permission. e.g.: Unlimited Print -->
+    <string name="IDS_DX_SHOW_LICENSE_PRINT">Print</string>
+    <!-- Used to indicate license permission. e.g.: Unlimited Execute -->
+    <string name="IDS_DX_SHOW_LICENSE_EXECUTE">Execute</string>
+    <!-- Used to indicate license permission. e.g.: Unlimited Use -->
+    <string name="IDS_DX_SHOW_LICENSE_UNLIMITED_PERMISSION">Unlimited %1</string>
+    <!-- Used to indicate time contraint that start in the future. e.g.: Play from 1/1/2010 -->
+    <string name="IDS_DX_SHOW_LICENSE_FROM_TIME">from %1</string>
+    <!-- Used to indicate time contraint that ends in the future. e.g.: Play until 1/1/2010 -->
+    <string name="IDS_DX_SHOW_LICENSE_UNTIL_TIME">until %1</string>
+    <!-- Used to indicate interval contraint. e.g.: Play for 10 minutes from first use -->
+    <string name="IDS_DX_SHOW_LICENSE_FROM_FIRST_USE">for %1 from first use</string>
+    <!-- Used to indicate accumulated contraint. e.g.: Play for a total of 10 minutes -->
+    <string name="IDS_DX_SHOW_LICENSE_FOR_TOTAL_OF">for a total of %1</string>
+    <!-- Used to indicate contraint that restrict the content from being used as ringtone.
+         e.g.: Unlimited Play (Cannot be used as ringtone) -->
+    <string name="IDS_DX_SHOW_LICENSE_CANNOT_RINGTONE">Cannot be used as ringtone</string>
+    <!-- Used to indicate contraint that restrict the content to be used only as ringtone.
+         e.g.: Unlimited Play (Can be used only as ringtone) -->
+    <string name="IDS_DX_SHOW_LICENSE_CAN_ONLY_RINGTONE">Can be used only as ringtone</string>
+    <!-- Used to indicate contraint that restrict the content from being used as wallpaper.
+             e.g.: Unlimited Display (Cannot be used as wallpaper) -->
+    <string name="IDS_DX_SHOW_LICENSE_CANNOT_WALLPAPER">Cannot be used as wallpaper</string>
+    <!-- Used to indicate  contraint that restrict the content to be used only as wallpaper.
+         e.g.: Unlimited Display (Can be used only as wallpaper) -->
+    <string name="IDS_DX_SHOW_LICENSE_CAN_ONLY_WALLPAPER">Can be used only as wallpaper</string>
+    <!-- Used to indicate  not valid status of a license -->
+    <string name="IDS_DX_SHOW_LICENSE_STATE_NOT_VALID">Not Valid</string>
+    <!-- Used to indicate Individual contraint that restrict the content from being used using the current SIM.
+         e.g.: Unlimited Play (SIM Mismatch) -->   
+    <string name="IDS_DX_SHOW_LICENSE_STATE_SIM_MISMATCH">SIM Mismatch</string>
+    <!-- Used to indicate that license is a Domain RO whose Domain context does not exist. 
+         The user must join the domain in order to use this license.
+         e.g.: Unlimited Play (Disabled) -->   
+    <string name="IDS_DX_SHOW_LICENSE_STATE_NOT_IN_DOMAIN">Disabled</string>
+
+    <!-- Used to indicate that has time based constraint that allows it to be used only in the future
+         e.g.: Play from 1/1/2010 (Future) -->   
+    <string name="IDS_DX_SHOW_LICENSE_STATE_FUTURE">Future</string>
+    <!-- Used to indicate that the content cannot be sent to others (e.g. Forward Lock) -->   
+    <string name="IDS_DX_SHOW_LICENSE_NOT_FORWARDABLE">Cannot be sent to others.</string>
+    <!-- Used to indicate that the content has no license -->   
+    <string name="IDS_DX_SHOW_UI_LICENSE_IS_NOT_VALID">No license available.</string>
+    
+    <!-- This error message may be used in the Download process --> 
+  	<string name="IDS_DX_ERROR_COMMUNICATION_FAILURE">Operation failed due to communication failure.</string>
+
+    <!-- This message is used in the Download process in case there is not enough space on the storage card--> 
+    <string name="IDS_DX_ERROR_INSUFFICIENT_SPACE">Cannot finish download. There is not enough space.</string>
+    <!-- This message is used in the Download process in case that the rights object downloaded is not valid.--> 
+    <string name="IDS_DX_ERROR_RECEIVED_INVALID_RIGHTS">The received license is not valid and cannot be used.</string>
+    <!-- This message is used in the Download process in case that the rights object downloaded is not valid.--> 
+    <string name="IDS_DX_ERROR_RIGHTS_INVALID_CANNOT_USE_FILE">The file cannot be used because its license is not valid.\nDownload was aborted.</string>
+ 	<!-- This message is used in the Download process in case that the content is of a type that is not supported on the device.--> 
+    <string name="IDS_DX_CONTENT_NOT_SUPPORTED_ON_DEVICE">Cannot download. The content is not supported on the phone.</string>
+    <!-- This message is used in the Download process in case that the content has invalid format.-->
+    <string name="IDS_DX_ERROR_DL_FAILED_INVALID_CONTENT_FORMAT">Content format is invalid.\nDownload failed.</string>
+  	<!-- This message is used in the Download process in case that the content contains invalid license.-->
+  	<string name="IDS_DX_ERROR_DL_FAILED_INVALID_RIGHTS">Cannot download. Content contains invalid license.</string>
+    
+    <!-- this string is used in the title of different user messages-->
+ 	<string name="IDS_DX_TITLE_RIGHTS_ARRIVED">License Arrived</string>
+    <!-- This question is displayed to the user when the license for the content he is trying to open is about to expire -->
+ 	<string name="IDS_DX_RIGHTS_COUNT_SOON_TO_EXPIRE">Need to port!</string>
+    
+    <!-- this string is used in the title of different user messages-->
+	<string name="IDS_DX_MEDIA_LICENSE_NOTICE">Content License Notice</string>
+    <!-- this string is used in the title of different error messages-->
+	<string name="IDS_DX_TITLE_ERROR">Error</string>
+    <!-- this string is used in the title of different user messages-->
+    <string name="IDS_DX_TITLE_INFORMATION">Information</string>
+    <!-- this string is used in the title of different error messages-->
+	<string name="IDS_DX_TITLE_DOWNLOAD_FAILED">Download Failed</string>
+    <!-- this string is used in the title of different user messages-->
+	<string name="IDS_DX_TITLE_DOWNLOAD_COMPLETED">Download Completed</string>
+    
+    <!-- This message is displayed when the user tries to consume content with no valid license and the DRM agent could not obtain license silently -->
+    <string name="IDS_DX_FILE_LOCKED">%1 is locked. Do you want to unlock it?</string>
+    <!-- This message is displayed when the user tries to consume content with no valid license, but has alicense that will be valid in the future and the DRM agent could not obtain license silently -->
+    <string name="IDS_DX_FILE_LOCKED_FUTURE">%1 is locked with future license. Do you want to unlock it?</string>
+    <!-- This message is displayed when the user tries to consume content with no valid license and the DRM agent could not obtain license silently since the device is in roaming mode-->
+    <string name="IDS_DX_FILE_LOCKED_ROAMING">%1 is locked. Do you want to unlock it?\nAdditional charges may apply.</string>
+    <!-- This message is displayed when the user tries to consume content with no valid license (but have a license that will be valid in the future) and the DRM agent could not obtain license silently since the device is in roaming mode-->
+    <string name="IDS_DX_FILE_LOCKED_FUTURE_ROAMING">"%1 is locked with future license. Do you want to unlock it?\nAdditional charges may apply.</string>
+    <!-- This message is displayed when the user tries to consume content with no valid license and the device needs to join a domain before acquirung the license -->
+    <string name="IDS_DX_FILE_LOCKED_DOMAIN">In order to unlock this file you need to connect to %1.\nConnect now?</string>
+    <!-- This message is displayed when the user tries to consume content with no valid license and the device needs to register before acquirung the license -->
+    <string name="IDS_DX_FILE_LOCKED_REGISTRATION">In order to unlock this file you need to register to %1.\nRegister now?</string>
+    
+    <!-- This message is displayed when the user tries to consume content with no valid license , but have a valid preview license-->
+    <string name="IDS_DX_PREVIEW_CONTENT">%1 is locked. Do you want to preview it?</string>
+    <!-- This message is displayed when the user tries to consume content with no valid license , but have a valid preview license and the device is in roaming mode-->
+    <string name="IDS_DX_PREVIEW_CONTENT_ROAMING">%1 is locked. Do you want to preview it?\nAdditional charges may apply.</string>
+    <!-- This message is displayed when the user tries to consume content with no valid license (the license it has will be valid in the future)  , but have a valid preview license-->
+    <string name="IDS_DX_PREVIEW_CONTENT_FUTURE">%1 is locked with future license. Do you want to preview it?</string>
+    <!-- This message is displayed when the user tries to consume content with no valid license (the license it has will be valid in the future)  , but have a valid preview license and the device is in roaming mode-->
+    <string name="IDS_DX_PREVIEW_CONTENT_FUTURE_ROAMING">%1 is locked with future license. Do you want to preview it?\nAdditional charges may apply.</string>
+    <!-- This message is displayed when the user tries to consume content with no valid license , but have a valid preview license that requires joining a domain-->
+    <string name="IDS_DX_PREVIEW_CONTENT_DOMAIN">In order to preview this file you need to connect to %1.\nConnect now?</string>
+    <!-- This message is displayed when the user tries to consume content with no valid license , but have a valid preview license that requires registration-->
+    <string name="IDS_DX_PREVIEW_CONTENT_REGISTRATION">In order to preview this file you need to register to %1.\nRegister now?</string>
+    
+    <!-- This message is displayed when the user tries to consume content with no valid license , and a new license cannot be acquired.-->
+    <string name="IDS_DX_FILE_CANNOT_UNLOCK">%1 cannot be unlocked.</string>
+    <!-- This message is displayed when the user tries to consume content with no valid license (the license is only valid in the future) , and a new license cannot be acquired.-->
+    <string name="IDS_DX_FILE_CANNOT_UNLOCK_FUTURE">%1 is locked. It can only be used in the future.</string>
+
+    <!-- This message is displayed when the user tries to consume content that cannot be consumed autimatically.-->
+    <string name="IDS_DX_FILE_CANNOT_USE_FOR_AUTO_CONSUMPTION">%1 cannot be used for automatic consumption.</string>
+
+    <!-- This message is displayed when the user tries to use a content as ringtone, when this content cannot be used as ringtone.-->
+    <string name="IDS_DX_FILE_CANNOT_USE_AS_RINGTONE">%1 cannot be used as ringtone.</string>
+
+</resources>
+
+
+
+ 
+ 

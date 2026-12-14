@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <declare-styleable name="ActionBarTextView">
+        <attr name="android:textAppearance" />
+        <attr name="android:layout" />
+        <attr name="android:maxLines" />
+    </declare-styleable>
+    <declare-styleable name="ActionBarImageView">
+        <attr name="android:layout" />
+    </declare-styleable>
+</resources>

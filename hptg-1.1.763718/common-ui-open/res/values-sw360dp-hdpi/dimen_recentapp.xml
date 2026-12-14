@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- RecentApp Port dimens -->
+    <dimen name="recent_item_width">183px</dimen>
+    <dimen name="recent_item_height">323px</dimen>
+    <dimen name="recent_thumbnail_width">175px</dimen>
+    <dimen name="recent_thumbnail_height">315px</dimen>
+    <dimen name="recent_text_height">45px</dimen>
+    <!-- RecentApp Land dimens -->
+    <dimen name="recent_item_width_land">323px</dimen>
+    <dimen name="recent_item_height_land">183px</dimen>
+    <dimen name="recent_thumbnail_width_land">315px</dimen>
+    <dimen name="recent_thumbnail_height_land">175px</dimen>
+    <!-- Scale-in animation position in Port -->
+    <dimen name="thumbnail_transition_portrait_left">365px</dimen>
+    <dimen name="thumbnail_transition_portrait_top">645px</dimen>
+    <dimen name="thumbnail_transition_portrait_right">540px</dimen>
+    <dimen name="thumbnail_transition_portrait_bottom">960px</dimen>
+    <!-- Scale-in animation position in Land -->
+    <dimen name="thumbnail_transition_landscape_left">645px</dimen>
+    <dimen name="thumbnail_transition_landscape_top">365px</dimen>
+    <dimen name="thumbnail_transition_landscape_right">960px</dimen>
+    <dimen name="thumbnail_transition_landscape_bottom">540px</dimen>
+</resources>

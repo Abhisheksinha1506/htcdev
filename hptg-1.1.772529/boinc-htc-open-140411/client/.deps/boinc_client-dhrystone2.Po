@@ -1,0 +1,30 @@
+boinc_client-dhrystone2.o: dhrystone2.cpp \
+ /home/aska/androidarm-tc/sysroot/usr/include/string.h \
+ /home/aska/androidarm-tc/sysroot/usr/include/sys/cdefs.h \
+ /home/aska/androidarm-tc/sysroot/usr/include/sys/cdefs_elf.h \
+ /home/aska/androidarm-tc/sysroot/usr/include/android/api-level.h \
+ /home/aska/androidarm-tc/bin/../lib/gcc/arm-linux-androideabi/4.6/include/stddef.h \
+ /home/aska/androidarm-tc/sysroot/usr/include/malloc.h cpp.h ../config.h \
+ ../version.h ../project_specific_defines.h dhrystone.h
+
+/home/aska/androidarm-tc/sysroot/usr/include/string.h:
+
+/home/aska/androidarm-tc/sysroot/usr/include/sys/cdefs.h:
+
+/home/aska/androidarm-tc/sysroot/usr/include/sys/cdefs_elf.h:
+
+/home/aska/androidarm-tc/sysroot/usr/include/android/api-level.h:
+
+/home/aska/androidarm-tc/bin/../lib/gcc/arm-linux-androideabi/4.6/include/stddef.h:
+
+/home/aska/androidarm-tc/sysroot/usr/include/malloc.h:
+
+cpp.h:
+
+../config.h:
+
+../version.h:
+
+../project_specific_defines.h:
+
+dhrystone.h:

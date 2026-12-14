@@ -1,0 +1,8 @@
+<resources>
+
+    <color name="black_overlay">#66000000</color>
+    <color name="counter">#FF1A7AD9</color>
+    <color name="drawer_focused_item">#FF85D3EF</color>
+    <color name="status_bar">#FFDFDFDF</color>
+
+</resources>

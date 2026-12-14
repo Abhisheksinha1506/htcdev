@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<resources>
+
+    <!-- Sense 4.0 start -->
+    <dimen name="htc_list_item_separator_with_nothing_height">2px</dimen>
+    <dimen name="htc_list_item_separator_with_text_height">22px</dimen>
+    <dimen name="htc_list_item_separator_with_actionbutton_height">30px</dimen>
+    <dimen name="htc_list_item_separator_with_image_button_width">50px</dimen>
+    <dimen name="htc_list_item_separator_automotive_dark_height">26px</dimen>
+    <!-- Sense 4.0 end -->
+
+    <!-- not used in Sense 4.0? -->
+    <dimen name="htc_list_item_separator_height">30px</dimen>
+    <!-- -->
+
+</resources>

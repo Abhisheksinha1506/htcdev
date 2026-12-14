@@ -1,0 +1,397 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  This file is part of BOINC.
+  http://boinc.berkeley.edu
+  Copyright (C) 2012 University of California
+  
+  BOINC is free software; you can redistribute it and/or modify it
+  under the terms of the GNU Lesser General Public License
+  as published by the Free Software Foundation,
+  either version 3 of the License, or (at your option) any later version.
+  
+  BOINC is distributed in the hope that it will be useful,
+  but WITHOUT ANY WARRANTY; without even the implied warranty of
+  MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.
+  See the GNU Lesser General Public License for more details.
+  
+  You should have received a copy of the GNU Lesser General Public License
+  along with BOINC.  If not, see <http://www.gnu.org/licenses/>.
+-->
+
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="fill_parent"
+    android:layout_height="fill_parent" >
+
+    <LinearLayout
+        android:id="@+id/wrapper"
+        android:layout_width="fill_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical" >
+
+        <!-- data in this section only available after list selection -->
+        <LinearLayout
+            android:id="@+id/project_header"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="@com.htc.ptg:dimen/margin_xs_2"
+            android:layout_marginLeft="@com.htc.ptg:dimen/margin_m"
+            android:layout_marginRight="@com.htc.ptg:dimen/margin_m"
+            android:layout_marginTop="@com.htc.ptg:dimen/spacing_2"
+            android:orientation="horizontal" >
+
+            <ImageView
+                android:id="@+id/logo"
+                android:layout_width="fill_parent"
+                android:layout_height="fill_parent"
+                android:layout_gravity="center_vertical"
+                android:layout_marginRight="@com.htc.ptg:dimen/margin_m"
+                android:adjustViewBounds="true"
+                android:contentDescription="@string/attachproject_login_image_description" />
+
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:orientation="vertical" >
+
+                <TextView
+                    android:id="@+id/project_name"
+                    android:layout_height="wrap_content"
+                    android:layout_width="wrap_content"
+                    style="@com.htc.ptg:style/list_primary_m_bold" />
+
+                <TextView
+                    android:id="@+id/based_at"
+                    android:layout_height="wrap_content"
+                    android:layout_width="wrap_content"
+                    style="@com.htc.ptg:style/list_secondary_m" />
+
+                <TextView
+                    android:clickable="true"
+                    android:id="@+id/project_url"
+                    android:layout_height="wrap_content"
+                    android:layout_width="wrap_content"
+                    android:textColor="#0066cc"
+                    style="@com.htc.ptg:style/list_secondary_xs" />
+            </LinearLayout>
+        </LinearLayout>
+
+        <!-- attached -->
+        <LinearLayout 
+		    android:id="@+id/status_wrapper"
+            android:layout_height="wrap_content"
+            android:layout_width="fill_parent"
+            android:orientation="vertical"
+            android:visibility="gone">
+            <View
+                android:layout_width="fill_parent"
+                android:layout_height="wrap_content"
+                android:background="@drawable/common_list_divider" />
+            <com.htc.sense.widget.HtcListItemSeparator
+                android:id="@+id/header_status"
+                android:layout_height="wrap_content"
+                android:layout_width="fill_parent"
+                leftText="@string/tab_status"
+                style="@com.htc.ptg:style/HtcListItemSeparatorStyle"/>
+            <View
+                android:layout_width="fill_parent"
+                android:layout_height="wrap_content"
+                android:background="@drawable/common_list_divider" />
+            
+		    <TextView
+		        android:id="@+id/status_text"
+		        android:layout_width="wrap_content"
+		        android:layout_height="wrap_content"
+		        android:paddingLeft="@com.htc.ptg:dimen/margin_m"
+		        android:paddingTop="@com.htc.ptg:dimen/spacing_2"
+		        android:paddingRight="@com.htc.ptg:dimen/margin_m"
+		        android:paddingBottom="@com.htc.ptg:dimen/margin_xs_2"
+		        style="@com.htc.ptg:style/list_body_primary_m" />
+	    </LinearLayout>
+	    
+	    <View
+	        android:layout_width="fill_parent"
+	        android:layout_height="wrap_content"
+	        android:background="@drawable/common_list_divider" />
+        <com.htc.sense.widget.HtcListItemSeparator
+            android:id="@+id/header_description"
+            style="@com.htc.ptg:style/HtcListItemSeparatorStyle"
+            android:layout_width="fill_parent"
+            android:layout_height="wrap_content"
+            leftText="@string/attachproject_login_header_description" />
+        <View
+	        android:layout_width="fill_parent"
+	        android:layout_height="wrap_content"
+	        android:background="@drawable/common_list_divider" />
+
+        <LinearLayout
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="@com.htc.ptg:dimen/margin_m"
+            android:layout_marginTop="@com.htc.ptg:dimen/spacing_2"
+            android:layout_marginRight="@com.htc.ptg:dimen/margin_m"
+            android:layout_marginBottom="@com.htc.ptg:dimen/margin_xs_2"
+            android:layout_width="match_parent"
+            android:orientation="vertical"
+            >
+            <!-- General area -->
+            <LinearLayout
+                android:id="@+id/general_area_wrapper"
+                android:layout_height="wrap_content"
+                android:layout_width="match_parent"
+                android:orientation="vertical" >
+
+                <TextView
+                    android:id="@+id/header_general_area"
+                    android:layout_height="wrap_content"
+                    android:layout_width="match_parent"
+                    android:text="@string/attachproject_login_header_general_area"
+                    android:textStyle="bold"
+                    style="@com.htc.ptg:style/list_body_primary_m" />
+
+                <TextView
+                    android:id="@+id/general_area"
+                    android:layout_height="wrap_content"
+                    android:layout_width="wrap_content"
+                    style="@com.htc.ptg:style/list_body_primary_m" />
+            </LinearLayout>
+            <!-- End General area -->
+            
+            <TextView
+                 android:id="@+id/specific_area_separator"
+                 android:layout_width="wrap_content"
+                 android:layout_height="wrap_content"
+                 android:text=""
+                 android:visibility="gone"
+                 style="@com.htc.ptg:style/list_body_primary_m" />
+            
+            <!-- Specific area wrapper -->
+            <LinearLayout
+                android:id="@+id/specific_area_wrapper"
+                android:layout_height="wrap_content"
+                android:layout_width="match_parent"
+                android:orientation="vertical" >
+
+                <TextView
+                    android:id="@+id/header_specific_area"
+                    android:layout_height="wrap_content"
+                    android:layout_width="match_parent"
+                    android:text="@string/attachproject_login_header_specific_area"
+                    android:textStyle="bold"
+                    style="@com.htc.ptg:style/list_body_primary_m" />
+
+                <TextView
+                    android:id="@+id/specific_area"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    style="@com.htc.ptg:style/list_body_primary_m" />
+            </LinearLayout>
+            <!-- End Specific area wrapper -->
+            
+            <TextView
+                 android:id="@+id/description_area_separator"
+                 android:layout_width="wrap_content"
+                 android:layout_height="wrap_content"
+                 android:text=""
+                 android:visibility="gone"
+                 style="@com.htc.ptg:style/list_body_primary_m" />
+            
+            <!-- description -->
+            <TextView
+                android:id="@+id/description"
+                android:layout_height="wrap_content"
+                android:layout_width="wrap_content"
+                style="@com.htc.ptg:style/list_body_primary_m" />
+            
+            <TextView
+                 android:id="@+id/android_area_separator"
+                 android:layout_width="wrap_content"
+                 android:layout_height="wrap_content"
+                 android:text=""
+                 android:visibility="gone"
+                 style="@com.htc.ptg:style/list_body_primary_m" />
+            <!-- End description -->
+             
+            <!-- Android -->
+	        <LinearLayout
+	            android:layout_height="wrap_content"
+	            android:layout_width="match_parent"
+	            android:orientation="vertical" >
+	
+	            <TextView
+	                android:id="@+id/header_platform"
+	                android:layout_height="wrap_content"
+	                android:layout_width="match_parent"
+	                android:text="@string/attachproject_login_header_platform"
+	                android:textStyle="bold"
+	                style="@com.htc.ptg:style/list_body_primary_m" />
+	
+	            <TextView
+	                android:id="@+id/project_platform"
+	                android:layout_width="wrap_content"
+	                android:layout_height="wrap_content"
+	                style="@com.htc.ptg:style/list_body_primary_m" />
+	        </LinearLayout>
+            <!-- End Android -->
+        </LinearLayout>
+        <!-- END: data in this section only available after list selection -->
+
+        <!-- terms of use -->
+        <LinearLayout
+            android:id="@+id/terms_of_use_wrapper"
+            android:layout_width="fill_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:paddingTop="20dp"
+            android:visibility="gone" >
+
+            <include
+                android:id="@+id/category_terms_of_use"
+                layout="@android:layout/preference_category" />
+
+            <LinearLayout
+                android:layout_width="fill_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="10dp" >
+
+                <TextView
+                    android:id="@+id/project_terms_of_use"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginRight="10dp"
+                    android:textAppearance="?android:attr/textAppearanceSmall" />
+
+                <TextView
+                    android:id="@+id/accept_terms_of_use"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginRight="10dp"
+                    android:layout_marginTop="10dp"
+                    android:text="@string/attachproject_login_accept_terms_of_use"
+                    android:textAppearance="?android:attr/textAppearanceSmall"
+                    android:textColor="@color/warning" />
+            </LinearLayout>
+        </LinearLayout>
+
+        <!-- account creation -->
+
+        <LinearLayout
+            android:id="@+id/creation_wrapper"
+            android:layout_width="fill_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical" >
+            <View
+                android:layout_width="fill_parent"
+                android:layout_height="wrap_content"
+                android:background="@drawable/common_list_divider" />
+            <com.htc.sense.widget.HtcListItemSeparator
+                android:id="@+id/category_creation"
+                style="@com.htc.ptg:style/HtcListItemSeparatorStyle"
+                android:layout_width="fill_parent"
+                android:layout_height="wrap_content" />
+            <View
+                android:layout_width="fill_parent"
+                android:layout_height="wrap_content"
+                android:background="@drawable/common_list_divider" />
+
+            <LinearLayout
+                android:layout_width="fill_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal" >
+
+                <TextView
+                    android:id="@+id/creation_action"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="center_vertical"
+                    android:layout_weight="0.66"
+                    android:layout_marginLeft="@com.htc.ptg:dimen/margin_s"
+                    android:layout_marginTop="@com.htc.ptg:dimen/margin_m"
+                    android:layout_marginRight="@com.htc.ptg:dimen/margin_l"
+                    android:layout_marginBottom="@com.htc.ptg:dimen/margin_m"
+                    style="@com.htc.ptg:style/list_body_primary_m" />
+
+                <com.htc.sense.widget.HtcRimButton
+                    android:id="@+id/registration_button"
+                    style="@com.htc.ptg:style/HtcButton"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="center_vertical"
+                    android:layout_margin="@com.htc.ptg:dimen/margin_m"
+                    android:layout_weight="0.33"
+                    android:onClick="register"
+                    android:text="@string/attachproject_login_button_registration" />
+            </LinearLayout>
+        </LinearLayout>
+
+        <!-- login -->
+
+        <LinearLayout
+            android:id="@+id/login_wrapper"
+            android:layout_width="fill_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical" >
+            <View
+                android:layout_width="fill_parent"
+                android:layout_height="wrap_content"
+                android:background="@drawable/common_list_divider" />
+            <com.htc.sense.widget.HtcListItemSeparator
+                android:id="@+id/category_login"
+                style="@com.htc.ptg:style/HtcListItemSeparatorStyle"
+                android:layout_width="fill_parent"
+                android:layout_height="wrap_content"
+                leftText="@string/attachproject_login_category_login" />
+            <View
+                android:layout_width="fill_parent"
+                android:layout_height="wrap_content"
+                android:background="@drawable/common_list_divider" />
+
+            <com.htc.sense.widget.HtcEditText
+                android:id="@+id/id_input"
+                style="@com.htc.ptg:style/htcEditTextStyleDefault"
+                android:layout_width="fill_parent"
+                android:layout_height="wrap_content"
+                android:layout_margin="@com.htc.ptg:dimen/margin_m"
+                android:hint="@string/attachproject_login_header_id_email"
+                android:inputType="textEmailAddress" />
+
+            <com.htc.sense.widget.HtcEditText
+                android:id="@+id/pwd_input"
+                style="@com.htc.ptg:style/htcEditTextStyleDefault"
+                android:layout_width="fill_parent"
+                android:layout_height="wrap_content"
+                android:layout_margin="@com.htc.ptg:dimen/margin_m"
+                android:hint="@string/attachproject_login_header_pwd"
+                android:inputType="textPassword" />
+
+            <LinearLayout
+                android:layout_width="fill_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@com.htc.ptg:dimen/margin_m"
+                android:layout_marginRight="@com.htc.ptg:dimen/margin_m"
+                android:layout_marginBottom="@com.htc.ptg:dimen/margin_m"
+                android:orientation="horizontal">
+
+                <com.htc.sense.widget.HtcRimButton
+                    android:id="@+id/forgotpwd_button"
+                    style="@com.htc.ptg:style/HtcButton"
+                    android:layout_width="fill_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginLeft="@com.htc.ptg:dimen/margin_m"
+                    android:layout_weight="1"
+                    android:onClick="forgotPasswd"
+                    android:text="@string/attachproject_login_button_forgotpw" />
+
+                <com.htc.sense.widget.HtcRimButton
+                    android:id="@+id/login_button"
+                    style="@com.htc.ptg:style/HtcButton"
+                    android:layout_width="fill_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginLeft="@com.htc.ptg:dimen/margin_m"
+                    android:layout_weight="1"
+                    android:onClick="login"
+                    android:text="@string/attachproject_login_button_login" />
+            </LinearLayout>
+        </LinearLayout>
+    </LinearLayout>
+
+</ScrollView>

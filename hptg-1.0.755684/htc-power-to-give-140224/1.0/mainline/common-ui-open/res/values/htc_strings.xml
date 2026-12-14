@@ -1,0 +1,569 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+	<!-- + [YYYY-MM-DD-Team - Name] Common String Description-->
+	<!--string name="common_string_xxx_xxx">Xxx Xxx</string-->
+	<!-- - [YYYY-MM-DD-Team - Name] Common String Description-->
+
+	<!-- + [2010-02-08-U57-Johan Chen] To add this string for common string test-->
+	<string name="common_string_test_string">Test String</string>
+	<!-- - [2010-02-08-U57-Johan Chen] To add this string for common string test-->
+
+	<!-- + [2010-02-11-U2-Albert Yen] The title of additional data charge warning alert dialog-->
+	<string name="common_string_alert_data_warning_title">Data fee warning</string>
+	<!-- - [2010-02-11-U2-Albert Yen] The title of additional data charge warning alert dialog-->
+
+	<!-- + [2010-02-11-U2-Albert Yen] The message of data warning alert dialog-->
+	<string name="common_string_alert_data_warning_msg">Using this service over your mobile network connection may result in additional fees from your wireless provider if you do not have an unlimited data plan.</string>
+	<!-- - [2010-02-11-U2-Albert Yen] The message of data warning activity which warn user about additional charges-->
+
+	<!-- + [2010-02-11-U2-Albert Yen] The title of unable to connect warning alert dialog-->
+	<string name="common_string_alert_unable_to_connect_title">Unable to connect</string>
+	<!-- - [2010-02-11-U2-Albert Yen] The title of unable to connect warning alert dialog-->
+
+	<!-- + [2010-02-11-U2-Albert Yen] The message of unable to connect warning alert dialog-->
+	<string name="common_string_alert_unable_to_connect_msg">You need a network connection to use this application. Please turn on mobile network or Wi-Fi in Settings.</string>
+	<!-- - [2010-02-11-U2-Albert Yen] The message of unable to connect warning alert dialog-->
+
+	<!-- + [2010-02-11-U2-Albert Yen] Hint of input field for people search-->
+	<string name="common_string_hint_search_people">Search People</string>
+	<!-- - [2010-02-11-U2-Albert Yen] Hint of input field for people search-->
+
+	<!-- + [2010-02-15-U2-Albert Yen] The message of no SD card-->
+	<string name="common_string_no_SD_card">Please insert an SD card</string>
+	<!-- + [2010-02-15-U2-Albert Yen] The message of no SD card-->
+
+	<!-- + [2010-02-15-U2-Albert Yen] The title of share-->
+	<string name="common_string_share_title">Share via</string>
+	<!-- + [2010-02-15-U2-Albert Yen] The title of share-->
+
+	<!-- + [2010-02-23-U2-Albert Yen] Loading data-->
+	<string name="common_string_loading">Loading...</string>
+	<!-- + [2010-02-23-U2-Albert Yen] Loading data-->
+
+	<!-- + [2010-02-23-U2-Albert Yen] Updating data-->
+	<string name="common_string_updating">Updating</string>
+	<!-- + [2010-02-23-U2-Albert Yen] Updating data-->
+
+	<!-- + [2010-02-25-U2-Albert Yen] Setting option for Auto update-->
+	<string name="common_string_update_schedule_title">Update schedule</string>
+	<!-- + [2010-02-25-U2-Albert Yen] Setting option for Auto update-->
+	
+    <!-- + [2010-06-22-U5D-Sean Huang] Device administrator premission description-->
+    <!-- Description of policy access to limiting the user's password choices -->
+    <string name="htc_policydesc_limitPassword">Restrict the types of passwords that you are allowed to use.</string>
+    <!-- Description of policy access to watch user login attempts -->
+    <string name="htc_policydesc_watchLogin">Monitor failed attempts to log into your device.</string>
+    <!-- Description of policy access to limiting the user's password choices -->
+    <string name="htc_policydesc_forceLock">Control when your device locks, requiring that you re-enter your password.</string>
+    <!-- Description of policy access to wipe the user's data -->
+    <string name="htc_policydesc_wipeData"> Perform a factory reset, which deletes all of your data without any confirmation.</string>
+    <!-- Label of policy access to device functional limitation -->
+    <string name="htc_policylab_device_limit_function">Device function limitation</string>
+    <!-- Description of policy access to device functional limitation -->
+    <string name="htc_policydesc_device_limit_function">Restrict some function on device like Wifi, Bluetooth, Camera etc.</string>
+    <!-- - [2010-06-22-U5D-Sean Huang] Device administrator premission description-->
+
+    <string name="htctethered_notification_title">Wi-Fi hotspot active</string>
+    
+    <!-- To dismiss a notification -->
+    <string name="dismiss">Dismiss</string>
+    
+    <!-- To snooze a notification -->
+    <string name="snooze">Snooze</string>
+
+    <!--  + [2010-03-19-U2-Albert Yen] Menu item for adding a new contact --> 
+    <string name="common_string_add_contact">Add contact</string><!--ToDo duplicate with va_add_contact, deprecate in 5+ --> 
+    <!--  + [2010-03-19-U2-Albert Yen] Menu item for adding a new contact --> 
+    <!--  + [2010-03-19-U2-Albert Yen] Menu item for saving a new contact info to existing contact --> 
+    <string name="common_string_save_to_existing_contact">Save to existing contact</string> 
+    <!--  + [2010-03-19-U2-Albert Yen] Menu item for saving a new contact info to existing contact --> 
+    <!--  + [2010-03-19-U2-Albert Yen] Menu item for saving a new contact info --> 
+    <string name="common_string_save_to_people">Save to People</string> 
+    <!--  + [2010-03-19-U2-Albert Yen] Menu item for saving a new contact info --> 
+
+    <string name="assoc_count_message">%d connected user</string>
+    <string name="assoc_counts_message">%d connected users</string>
+    
+    <!-- The default hint on lockscreen to indicate what to do. Drag down the arc are to dismiss current reminder. -->
+    <string name="lockscreen_hint_dismiss">Drag down to dismiss</string>
+
+    <!-- Time/Date picker -->
+    <string name="label_year">Year</string>
+    <string name="label_month">Month</string>
+    <string name="label_day">Day</string>
+    <string name="label_hour">Hour</string>
+    <string name="label_minute">Minute</string>
+    <string name="label_second">Second</string>
+
+    <!--  + HtcActionList Item Text --> 
+    <string name="common_string_send_message">Send message</string>
+    <string name="common_string_open_contact">Open contact</string>
+    <!--  - HtcActionList Item Text --> 
+    <!-- +Ausmus [Not need to translate] -->
+    <string name="permlab_blockinputevent">Block all input event</string>
+    <string name="permdesc_blockinputevent">
+ 		Allows an application to block all input event or not.
+    </string>
+    <!-- -Ausmus [Not need to translate] -->
+
+    <!-- + [2011-06-16-GB50-Mark.SL_Chen] To add this string for menu to enter Tab plus edit mode-->
+	<string name="common_string_tab_customization">Edit tabs</string>
+    
+    <!-- + [2011-06-21-GB50-Mark.SL_Chen] To add these strings for Tabplus remove dialog-->
+	<string name="tab_remove_dialog_title">Tabs Removed</string>
+	<string name="tab_remove_dialog_message">You have one tab left. To add more tabs for this app, choose Edit tabs/Filters on the menu.</string>
+
+    <!-- + [2011-11-03-U16-Mark.SL_Chen] add string for default skin name for Arabic to align right -->
+	<string name="default_skin_name">HTC</string>
+	
+    <!-- action bar overflow menu usage -->
+    <string name="action_bar_menu">Menu</string>
+
+    <!-- add for HtcStatusView Mark.SL_Chen-->
+    <string name="st_percent_remaining">%d%% Remaining</string>
+    <string name="st_low_battery">low battery</string>
+
+	<!-- common string start maintain by felka_chang@htc.com -->
+	<string name="va_cancel">Cancel</string>
+	<string name="nn_settings">Settings</string>
+	<string name="va_ok">OK</string>
+	<string name="va_delete">Delete</string>
+	<string name="va_done">Done</string>
+	<string name="va_save">Save</string>
+	<string name="va_add">Add</string>
+	<string name="va_edit">Edit</string>
+	<string name="va_no">No</string>
+	<string name="va_yes">Yes</string>
+	<string name="st_none">None</string>
+	<string name="tm_yesterday">Yesterday</string>
+	<string name="st_warning">Warning</string>
+	<string name="st_unknown">Unknown</string>
+	<string name="va_refresh">Refresh</string>
+	<string name="va_next">Next</string>
+	<string name="nn_location">Location</string>
+	<string name="nn_phone">Phone</string>
+	<string name="va_back">Back</string>
+	<string name="st_off">Off</string>
+	<string name="va_call">Call</string>
+	<string name="st_loading">Loading...</string>
+	<string name="nn_bluetooth">Bluetooth</string>
+	<string name="va_search">Search</string>
+	<string name="st_error">Error</string>
+	<string name="va_share">Share</string>
+	<string name="va_close">Close</string>
+	<string name="st_disabled">Disabled</string>
+	<string name="va_remove">Remove</string>
+	<string name="st_auto">Auto</string>
+	<string name="st_all">All</string>
+	<string name="va_view">View</string>
+	<string name="nn_name">Name</string>
+	<string name="nn_first_last_name">Name</string>
+	<string name="st_unable_connect">Unable to connect</string>
+	<string name="st_attention">Attention</string>
+	<string name="va_stop">Stop</string>
+	<string name="va_open">Open</string>
+	<string name="nn_camera">Camera</string>
+	<string name="va_wait">Please wait...</string>
+	<string name="st_never">Never</string>
+	<string name="nn_mail">Mail</string>
+	<string name="st_updating">Updating</string>
+	<string name="va_play">Play</string>
+	<string name="va_sign_in">Sign in</string>
+	<string name="nn_help">Help</string>
+	<string name="tm_today">Today</string>
+	<string name="va_send">Send</string>
+	<string name="nn_details">Details</string>
+	<string name="va_decline">Decline</string>
+	<string name="st_manual">Manual</string>
+	<string name="st_connection_failed">Connection failed</string>
+	<string name="va_clear">Clear</string>
+	<string name="tm_once_a_day">Once a day</string>
+	<string name="nn_general_settings">General settings</string>
+	<string name="nn_wifi">Wi-Fi</string>
+	<string name="nn_google">Google</string>
+	<string name="nn_sort">Sort</string>
+	<string name="va_new">New</string>
+	<string name="st_custom">Custom</string>
+	<string name="va_send_mail">Send mail</string>
+	<string name="st_medium">Medium</string>
+	<string name="va_send_message">Send message</string>
+	<string name="st_automatic">Automatic</string>
+	<string name="va_add_contact">Add contact</string>
+	<string name="va_create_new_contact">Create new contact</string>
+	<string name="va_download">Download</string>
+	<string name="st_storage_full">Storage full</string>
+	<string name="va_rename">Rename</string>
+	<string name="nn_ringtone">Ringtone</string>
+	<string name="st_default">Default</string>
+	<string name="nn_email">Email</string>
+	<string name="nn_voicemail">Voicemail</string>
+	<string name="nn_notifications">Notifications</string>
+	<string name="tm_current">Current</string>
+	<string name="va_to">to</string>
+	<string name="nn_favorites">Favorites</string>
+	<string name="ls_insert_sd">Please insert an SD card</string>
+	<string name="nn_gallery">Gallery</string>
+	<string name="st_high">High</string>
+	<string name="nn_other">Other</string>
+	<string name="nn_accounts">Accounts</string>
+	<string name="nn_people">People</string>
+	<string name="nn_status">Status</string>
+	<string name="nn_messages">Messages</string>
+	<string name="nn_phone_storage">Phone storage</string>
+	<string name="pr_from">From</string>
+	<string name="tm_every_4_hours">Every 4 hours</string>
+	<string name="nn_description">Description</string>
+	<string name="st_connected">Connected</string>
+	<string name="tm_every_2_hours">Every 2 hours</string>
+	<string name="st_more">More</string>
+	<string name="nn_facebook">Facebook</string>
+	<string name="nn_music">Music</string>
+	<string name="nn_calendar">Calendar</string>
+	<string name="va_disable">Disable</string>
+	<string name="nn_contacts">Contacts</string>
+	<string name="va_discard">Discard</string>
+	<string name="st_enable">Enable</string>
+	<string name="tm_10_minutes">10 minutes</string>
+	<string name="va_retry">Retry</string>
+	<string name="nn_notification_sound">Notification sound</string>
+	<string name="nn_roaming">Roaming</string>
+	<string name="va_dismiss">Dismiss</string>
+	<string name="nn_footprints">Footprints</string>
+	<string name="st_on">On</string>
+	<string name="nn_current_location">Current location</string>
+	<string name="nn_address">Address</string>
+	<string name="st_vibrate">Vibrate</string>
+	<string name="nn_options">Options</string>
+	<string name="nn_password">Password</string>
+	<string name="nn_list">List</string>
+	<string name="st_low">Low</string>
+	<string name="nn_account_settings">Account settings</string>
+	<string name="tm_1_hour">1 hour</string>
+	<string name="nn_friends">Friends</string>
+	<string name="st_connection_error">Connection error</string>
+	<string name="tm_date">Date</string>
+	<string name="va_continue">Continue</string>
+	<string name="nn_history">History</string>
+	<string name="st_processing">Processing...</string>
+	<string name="va_forward">Forward</string>
+	<string name="va_reply">Reply</string>
+	<string name="nn_sort_by">Sort by</string>
+	<string name="tm_30_minutes">30 minutes</string>
+	<string name="va_accept">Accept</string>
+	<string name="nn_alarm">Alarm</string>
+	<string name="nn_sd_card">SD card</string>
+	<string name="nn_unknown_error">Unknown error</string>
+	<string name="tm_every_hour">Every hour</string>
+	<string name="nn_video_call">Video call</string>
+	<string name="nn_volume">Volume</string>
+	<string name="va_view_contact">View contact</string>
+	<string name="va_downloading">Downloading</string>
+	<string name="nn_wallpaper">Wallpaper</string>
+	<string name="va_deselect_all">Deselect all</string>
+	<string name="tm_1_minute">1 minute</string>
+	<string name="st_no_recent_updates">No recent updates</string>
+	<string name="nn_my_profile">My profile</string>
+	<string name="va_import">Import</string>
+	<string name="st_large">Large</string>
+	<string name="nn_email_address">Email address</string>
+	<string name="va_post">Post</string>
+	<string name="va_update_when_opened">Update when opened</string>
+	<string name="va_comment">Comment</string>
+	<string name="nn_share_via">Share via</string>
+	<string name="ls_application_requires_network">This application requires network access. Enable mobile network or Wi-Fi to download data.</string>
+	<string name="nn_show_me">Show Me</string>
+	<string name="va_print">Print</string>
+	<string name="nn_my_location">My Location</string>
+	<string name="st_small">Small</string>
+	<string name="va_update">Update</string>
+	<string name="va_compose">Compose</string>
+	<string name="tm_3_days">3 days</string>
+	<string name="ls_connection_prompt">You need a data connection to use this app. Please turn on Mobile Data or Wi-Fi in Settings.</string>
+	<string name="nn_photos">Photos</string>
+	<string name="va_erase_usb_storage">Erase USB storage</string>
+	<string name="tm_every_12_hours">Every 12 hours</string>
+	<string name="va_exit">Exit</string>
+	<string name="va_display">Display</string>
+	<string name="st_disconnected">Disconnected</string>
+	<string name="nn_weather">Weather</string>
+	<string name="nn_country">Country</string>
+	<string name="nn_account">Account</string>
+	<string name="pr_about">About</string>
+	<string name="nn_flickr">Flickr</string>
+	<string name="va_attach">Attach</string>
+	<string name="nn_applications">Applications</string>
+	<string name="va_create">Create</string>
+	<string name="va_select_all">Select all</string>
+	<string name="nn_software_update">Software update</string>
+	<string name="va_show_password">Show password</string>
+	<string name="nn_events">Events</string>
+	<string name="nn_usb_storage">USB storage</string>
+	<string name="tm_1_day">1 day</string>
+	<string name="va_move_to">Move to</string>
+	<string name="st_no_sd_card">No SD card</string>
+	<string name="nn_others">others</string>
+	<string name="st_no_videos_found">No videos found</string>
+	<string name="nn_birthday">Birthday</string>
+	<string name="nn_storage">Storage</string>
+	<string name="va_new_message">New message</string>
+	<string name="ls_no_weather_data_available">No weather data available</string>
+	<string name="nn_city">City</string>
+	<string name="nn_username">Username</string>
+	<string name="nn_title">Title</string>
+	<string name="nn_video">Video</string>
+	<string name="va_connect">Connect</string>
+	<string name="st_download_complete">Download complete</string>
+	<string name="st_auto_sync">Auto sync</string>
+	<string name="va_try_again">Try again</string>
+	<string name="va_finish">Finish</string>
+	<string name="va_replace">Replace</string>
+	<string name="st_airplane_mode">Airplane mode</string>
+	<string name="nn_me">Me</string>
+	<string name="va_forwarding_to">Forwarding to {0}</string>
+	<string name="nn_group">Group</string>
+	<string name="va_unlock">Unlock</string>
+	<string name="nn_message">Message</string>
+	<string name="va_learn_more">Learn more</string>
+	<string name="tm_sat">Sat</string>
+	<string name="st_best_fit">Best fit</string>
+	<string name="va_sync_now">Sync now</string>
+	<string name="nn_htc_corporation">HTC Corporation</string>
+	<string name="tm_daily">Daily</string>
+	<string name="nn_htc_sense">HTC Sense</string>
+	<string name="nn_brightness">Brightness</string>
+	<string name="nn_inbox">Inbox</string>
+	<string name="st_no_data">No data</string>
+	<string name="st_private">Private</string>
+	<string name="va_away">Away</string>
+	<string name="nn_information">Information</string>
+	<string name="nn_notification_settings">Notification settings</string>
+	<string name="va_rearrange">Rearrange</string>
+	<string name="nn_internal_storage">Internal storage</string>
+	<string name="va_cancel_download">Cancel download</string>
+	<string name="tm_mon">Mon</string>
+	<string name="va_cancel_sync">Cancel sync</string>
+	<string name="nn_storage_card">Storage card</string>
+	<string name="st_linked">Linked</string>
+	<string name="tm_thu">Thu</string>
+	<string name="nn_card_number">Card number</string>
+	<string name="nn_trash">Trash</string>
+	<string name="va_uninstall">Uninstall</string>
+	<string name="va_reset">Reset</string>
+	<string name="va_unmount_sd_card">Unmount SD card</string>
+	<string name="va_reset_to_default">Reset to default</string>
+	<string name="nn_notification">Notification</string>
+	<string name="ls_dont_ask_again">Don\'t ask again</string>
+	<string name="nn_data_fee_warning">Data fee warning</string>
+	<string name="st_offline">Offline</string>
+	<string name="nn_bluetooth_device">bluetooth device</string>
+	<string name="va_change_password">Change Password</string>
+	<string name="nn_outbox">Outbox</string>
+	<string name="va_lock_screen">Lock screen</string>
+	<string name="va_pause">Pause</string>
+	<string name="va_save_existing_contact">Save to existing contact</string>
+	<string name="va_hide">Hide</string>
+	<string name="nn_scenes">Scenes</string>
+	<string name="va_answer">Answer</string>
+	<string name="nn_albums">Albums</string>
+	<string name="nn_4g">4G</string>
+	<string name="tm_tue">Tue</string>
+	<string name="tm_wed">Wed</string>
+	<string name="st_searching">Searching...</string>
+	<string name="tm_every_30_minutes">Every 30 minutes</string>
+	<string name="tm_second">second</string>
+	<string name="nn_audio">Audio</string>
+	<string name="va_select">Select</string>
+	<string name="tm_tomorrow">Tomorrow</string>
+	<string name="va_select_city">Select a city</string>
+	<string name="tm_fri">Fri</string>
+	<string name="st_downloaded">Downloaded</string>
+	<string name="st_unavailable">Unavailable</string>
+	<string name="nn_all_accounts">All accounts</string>
+	<string name="tm_1_week">1 week</string>
+	<string name="nn_drafts">Drafts</string>
+	<string name="nn_action">Action</string>
+	<string name="tm_all_day">All day</string>
+	<string name="va_set">Set</string>
+	<string name="va_update_schedule">Update schedule</string>
+	<string name="va_set_as">Set as</string>
+	<string name="st_updated">Updated</string>
+	<string name="va_edit_tabs">Edit tabs</string>
+	<string name="va_setup">Setup</string>
+	<string name="va_usb_tethering">USB tethering</string>
+	<string name="st_free">Free</string>
+	<string name="nn_company">Company</string>
+	<string name="tm_day">Day</string>
+	<string name="nn_mobile_network">Mobile network</string>
+	<string name="va_add_account">Add account</string>
+	<string name="tm_month">Month</string>
+	<string name="va_delete_all">Delete all</string>
+	<string name="nn_emergency_call">Emergency call</string>
+	<string name="nn_size">Size:</string>
+	<string name="va_skip">Skip</string>
+	<string name="nn_wibro_4g">WiBro 4G</string>
+	<string name="st_and">AND</string>
+	<string name="tm_12_hours">12 hours</string>
+	<string name="tm_year">Year</string>
+	<string name="st_mute">Mute</string>
+	<string name="va_add_number">Add number</string>
+	<string name="va_confirm">Confirm</string>
+	<string name="nn_sound">Sound</string>
+	<string name="tm_sun">Sun</string>
+	<!-- [Add][Start] accept from common string request from sharepoint --> 
+	<string name="va_restart">Restart</string>
+	<string name="tm_am">AM</string>
+	<string name="tm_pm">PM</string>
+	<string name="ls_emergency_only">Emergency calls only</string>
+	<string name="st_sim_locked">SIM card is locked</string>
+	<string name="st_imei_locked">IMEI Locked</string>
+	<string name="st_no_service">No service</string>
+	<string name="ls_enterd_incorrect_password">The password you entered is incorrect.</string>
+	<string name="ls_pin_at_least_characters">PIN must be at least %d characters</string>
+	<string name="ls_deleting_device_data">Deleting device data\u2026</string>
+	<string name="ls_remain_times_unlock_phone"><xliff:g id="number">%d</xliff:g> attempt remains before device data is deleted</string>
+	<string name="ls_enter_password_tap_unlock">Enter your password and tap Unlock</string>
+	<string name="st_phone_locked">Phone is locked</string>
+	<string name="st_searching_default_player">Searching for default player...</string>
+	<string name="nn_category">Category</string>
+	<string name="st_storage_card_full">Storage card full</string>
+	<string name="va_go_to">Go to</string>
+	<string name="ls_sd_full_delete_content">"You don't have enough free space on your storage card. Please delete some content to make more free space."</string>
+	<string name="ls_no_content_tap_refresh">No available content.\nTap to refresh.</string>
+	<string name="ls_insert_sd_download">Please insert an SD card. You need an SD card to download files.</string>
+	<string name="tm_release_date">Release date</string>
+	<string name="ls_forgot_password">Forgot your password?</string>
+	<string name="nn_task">Task</string>
+	<string name="va_previous">Previous</string>
+	<string name="va_create_account">Create account</string>
+	<string name="va_log_in">Log in</string>
+	<string name="nn_home">Home</string>
+	<!-- [Add][End] accept from common string request from sharepoint --> 
+	<!-- [Add][Start] add beats string (original is in beats_strings.xml) -->
+	<string name="nn_beats_audio">Beats Audio</string>
+	<string name="nn_beats_audio_enhancement">Beats Audio enhancement</string>
+	<string name="st_beats_audio_disable">Turn off Beats Audio</string>
+	<string name="st_beats_audio_enable">Turn on Beats Audio</string>
+	<string name="nn_htc_enhancer">HTC enhancer</string>
+	<string name="st_urbeats_headphones_detected">urBeats headphones detected.</string>
+	<string name="st_solo_headphones_detected">Solo headphones detected.</string>
+	<string name="st_studio_headphones_detected">Studio headphones detected.</string>
+	<string name="st_pro_headphone_detected">Pro headphone detected.</string>
+	<string name="st_beats_audio_on">Beats Audio on.</string>
+	<string name="st_htc_enhancer_on">HTC enhancer on.</string>
+	<string name="st_audio_effects_off">Audio effects off.</string>
+	<string name="ls_enhancer_not_available_hdmi">Sound enhancer is not available over HDMI connections.</string>
+    <string name="ls_beats_not_available_format">Beats Audio is not available over %1$s connections%2$s</string>
+	<!-- [Add][End] add beats string (original is in beats_strings.xml) -->
+	<!-- [Add][Start] add beats string by UX team request -->
+	<string name="ls_phone_storage_error">An error was encountered on your phone storage. Please reboot your device or format the storage.</string>
+	<string name="ls_tablet_storage_error">An error was encountered on your tablet storage. Please reboot your device or format the storage.</string>
+	<!-- [Add][End] add beats string  by UX team request -->
+
+	<!-- [Add][Start] add hotmail by Thomas/Cherry's request -->
+	<!--Do not translate-->
+	<string name="nn_microsoft_hotmail">Microsoft Hotmail</string>
+	<!--Do not translate-->
+	<string name="nn_hotmail">Hotmail</string>
+	<!-- [Add][End] add hotmail by Thomas/Cherry's request -->
+	<!-- common string end maintained by felka_chang@htc.com -->
+
+	<!-- [Add][Start] add microsoft exchange activesync and Gmail by Cherry Tsai's request -->
+	<string name="nn_microsoft_exchange_activesync">Microsoft Exchange ActiveSync</string>
+	<string name="nn_gmail">Gmail</string>
+	<!-- [Add][End] add microsoft exchange activesync and Gmail by Cherry Tsai's request -->
+
+	<!-- [Add][Start] add menu by Yen Tung's request -->
+	<string name="nn_menu">@string/action_bar_menu</string>
+	<!-- [Add][End] add menu by Yen Tung's request -->
+	<!-- [Add][Start] add beats string by Timothy Hsia's request -->
+	<string name="nn_beats_wireless">Beats Wireless</string>
+	<string name="nn_beatbox_portable">Beatbox Portable</string>
+	<!--Do not translate-->
+    <string name="nn_beats_pill">BeatsPill</string>
+    <string name="nn_connected_to_beats_pill_format">Connected to BeatsPill%1$s</string>
+	<string name="ls_beats_not_available_speaker">Beats Audio is not available on phone speaker</string>
+	<!-- [Add][End] add beats string by Timothy Hsia's request -->
+	<!-- [Add][Start] add "Tips & Help" by Yami Day's request -->
+	<string name="nn_tips_help">Tips &amp; Help</string>
+	<!-- [Add][End] add "Tips & Help" by Yami Day's request -->
+	<!-- [Add][Start] add action bar string for new feature pull down refresh -->
+	<string name="st_action_bar_pull_down">Release to refresh</string>
+	<string name="st_action_bar_updating">Updating...</string>
+	<!-- [Add][End] add action bar string for new feature pull down refresh -->
+    <!-- [Add][Start] Add for ContentUri, called back from soundPicker(Mail/Calendar/Message) -->
+	<string name="st_silent">Silent</string>
+    <!-- [Add][End] Add for ContentUri, called back from soundPicker(Mail/Calendar/Message) -->
+
+    <!-- henry added for HtcRingtonePickerActivity [ -->
+    <string name="va_apply">Apply</string>
+    <string name="nn_ringtones">Ringtones</string>
+    <!-- henry added for HtcRingtonePickerActivity ] -->
+
+    <!-- [Add][Start]Bill Lin for HtcMultiSeekBarDialog Accessibility [ -->
+    <string name="ls_doubletap_drag">double tap and drag to adjust</string>
+    <!-- [Add][End]Bill Lin for HtcMultiSeekBarDialog Accessibility [ -->
+
+    <!-- [Add][Start]Fisherson Lin for HtcReorderListView Accessibility -->
+    <string name="st_draggable_item">Draggable item</string>
+    <string name="va_move_above">Move above</string>
+    <string name="va_move_below">Move below</string>
+    <!-- [Add][End]Fisherson Lin for HtcReorderListView Accessibility -->
+
+    <!-- [Add][Start]Josh Kang for HtcExpandableListView Accessibility -->
+    <string name="st_expandable_item">Expandable Item</string>
+    <string name="st_expanded_item">Expanded Item</string>
+    <string name="va_click">Click</string>
+    <!-- [Add][End]Josh Kang for HtcExpandableListView Accessibility -->
+    <!-- [Add][Start] Add for dual SIM projects, application need to identify slot 1/2 -->
+    <string name="nn_slot_number">Slot %d</string>
+    <!-- [Add][End] Add for dual SIM projects, application need to identify slot 1/2 -->
+
+    <!-- [Add][Start] HtcEmptyView string for pull down refresh -->
+    <string name="st_pull_down_refresh">Pull down to refresh</string>
+    <!-- [Add][End] HtcEmptyView string for pull down refresh -->
+    <!-- [Add][Start]Gallery and VideoPlayer have the same usage for warning dialog strings -->
+    <string name="ls_cannot_play_video">Cannot play video</string>
+    <string name="ls_video_cannot_be_played">Sorry, this video cannot be played.</string>
+    <!-- [Add][End]Gallery and VideoPlayer have the same usage for warning dialog strings -->
+    <!-- [Add][Start] 3D music visualizer templates name in share module -->
+    <string name="nn_cubic">Cubic</string>
+    <string name="nn_plasma">Plasma</string>
+    <string name="nn_nova">Nova</string>
+    <string name="nn_solar">Solar</string>
+    <string name="nn_electric_horizon">Electric horizon</string>
+    <string name="nn_atoms">Atoms</string>
+    <!-- [Add][End] 3D music visualizer templates name in share module -->
+
+    <!-- [Add][Begin] Add for TimeZonePicker -->
+    <string name="ls_local_city">Local cities found</string>
+    <string name="ls_online_city">More cities</string>
+    <string name="ls_search_text">Search for more cities online</string>
+    <string name="ls_city_not_found_title">No city found</string>
+    <string name="ls_city_not_found_msg">Your search did not match any cities</string>
+    <string name="ls_extra_fee_roaming">You are roaming, and you need a network connection to use this application. Please turn on cellular data and data roaming or Wi-Fi in Settings.</string>
+    <string name="ls_city_not_found">CITY NOT FOUND</string>
+    <string name="ls_storage_full_description">You don\'t have enough free space remaining in your phone\'s storage.Please delete some content or applications.Tap \"Settings\" below to manage your apps.</string>
+    <string name="ls_addcity_search">Search cities</string>
+    <string name="ls_city_duplicate">This city is already in the list</string>
+    <string name="nn_time_zone_picker">Time Zone Picker</string>
+    <!-- [Add][End] Add for TimeZonePicker -->
+
+    <!-- [Add][Begin] Add for DataActionPicker -->
+    <string name="ls_edit_number_before_calling">Edit number before calling</string>
+    <string name="ls_open_in_map">Open in map</string>
+    <string name="ls_add_to_bookmark">Add to bookmark</string>
+    <string name="va_copy">Copy</string>
+    <!-- [Add][End] Add for DataActionPicker -->
+
+    <!-- [Add][Begin] Add for RecipientBlock -->
+    <string name="va_show_all">Show all</string>
+    <!-- [Add][End] Add for RecipientBlock -->
+
+    <!-- [Add][Begin] Add common strings -->
+    <string name="st_weather_unavailable">Weather unavailable</string>
+    <string name="st_auto_sync_off">Auto sync is off</string>
+    <string name="st_location_service_off">Location service is off</string>
+    <string name="fm_tap_to_see">Tap to see %s</string>
+    <!-- [Add][End] Add commom strings -->
+
+</resources>

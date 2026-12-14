@@ -1,0 +1,375 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- This file is part of BOINC. http://boinc.berkeley.edu Copyright (C) 2012 University of California  BOINC is free software; you can redistribute it and/or modify it under the terms of the GNU Lesser General Public License as published by the Free Software Foundation, either version 3 of the License, or (at your option) any later version.  BOINC is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the GNU Lesser General Public License for more details.  You should have received a copy of the GNU Lesser General Public License along with BOINC.  If not, see <http://www.gnu.org/licenses/>. -->
+<resources>
+<!-- Do not translate -->
+	<!--<string name="app_name">HTC Power To Give</string>-->
+<!-- Do not translate -->
+	<!--<string name="app_name_in_launcher">Power To Give</string>-->
+
+<!-- generic. used by multiple Activities/tabs -->
+    <string name="generic_loading">Įkeliama! Prašome palaukti&#8230;</string><!--Loading! Please wait&#8230;-->
+
+<!-- attach project -->
+<!-- project list -->
+    <string name="attachproject_list_header">Pasirinkti projektą</string><!--Choose a project-->
+    <string name="attachproject_list_manual_button">Įtraukti projektą per URL</string><!--Add project by URL-->
+    <string name="attachproject_list_manual_dialog_title">Įvesti projekto URL</string><!--Enter project URL-->
+    <string name="attachproject_list_manual_dialog_button">Įtraukti projektą</string><!--Add project-->
+    <string name="attachproject_list_manual_no_url">Įveskite projekto URL</string><!--Please enter project URL-->
+    <string name="attachproject_list_acctmgr_button">Įtraukti paskyrų tvarkytuvę</string><!--Add account manager-->
+    <string name="attachproject_list_no_internet">Nėra interneto ryšio</string><!--No Internet connection-->
+
+<!-- project login -->
+    <string name="attachproject_login_loading">Mėginama susisiekti su projekto serveriu&#8230;</string><!--Contacting project server&#8230;-->
+    <string name="attachproject_login_image_description">Projekto logotipas.</string><!--Project logo.-->
+    <string name="attachproject_login_header_general_area">Bendroji sritis:</string><!--General area:-->
+    <string name="attachproject_login_header_specific_area">Specifinė sritis:</string><!--Specific area:-->
+    <string name="attachproject_login_header_description">Aprašymas</string><!--Description-->
+    <string name="attachproject_login_header_categories">Kategorijos</string><!--Categories-->
+    <string name="attachproject_login_header_home">Namai:</string><!--Home:-->
+    <string name="attachproject_login_header_url">Interneto svetainė:</string><!--Website:-->
+    <string name="attachproject_login_header_platform">Android:</string><!--Android:-->
+    <string name="attachproject_login_platform_supported">Šis projektas dera su įrenginio tipu</string><!--Device type is supported by this project-->
+    <string name="attachproject_login_platform_not_supported">Šis projektas nedera su įrenginio tipu</string><!--Device is not supported by this project-->
+    <string name="attachproject_login_category_terms_of_use">Naudojimo sąlygos:</string><!--Terms of use for-->
+    <string name="attachproject_login_accept_terms_of_use">Sukurdami šio projekto paskyrą, sutinkate su naudojimo sąlygomis, kaip parodyta pirmiau.</string><!--By creating an account with this project, you accept the terms of use as shown above.-->
+    <string name="attachproject_login_category_login">Prisijungti su esamąja paskyra</string><!--Sign in with existing account-->
+    <string name="attachproject_login_header_id_email">El. paštas</string><!--Email-->
+    <string name="attachproject_login_header_id_name">Vardas</string><!--Name-->
+    <string name="attachproject_login_header_id_username">Naudotojo vardas</string><!--Username-->
+    <string name="attachproject_login_header_pwd">Slaptažodis</string><!--Password-->
+<!-- ex. New to Einstein project?-->
+    <string name="attachproject_login_category_creation">Naujokas</string><!--New to -->
+    <string name="attachproject_login_header_creation_enabled">Užregistruokite paskyrą, kad galėtumėte dalyvauti:</string><!--Register an account to participate:-->
+    <string name="attachproject_login_header_creation_client_disabled">Paskyrai sukurti apsilankykite projekto interneto svetainėje:</string><!--Visit project website to create an account:-->
+    <string name="attachproject_login_header_creation_disabled">Projektas šiuo metu neleidžia kurti naujų paskyrų!</string><!--Project does currently not allow creation of new accounts!-->
+    <string name="attachproject_login_button_registration">Registruoti</string><!--Register-->
+    <string name="attachproject_login_button_login">Prisijungti</string><!--Sign in-->
+    <string name="attachproject_login_button_forgotpw">Pamiršau slaptažodį</string><!--Forgot Password-->
+    <string name="attachproject_login_error_toast">Nepavyko susisiekti su projektu!</string><!--Contacting project failed!-->
+    <string name="attachproject_login_attached">Pridėta</string><!--Attached-->
+<!-- project registration -->
+<!-- ex. Account registration for Einstein project?-->
+    <string name="attachproject_registration_header">Paskyros registracija</string><!--Account registration for -->
+    <string name="attachproject_registration_header_url">Projektas</string><!--Project-->
+    <string name="attachproject_registration_header_email">El. paštas</string><!--Email-->
+    <string name="attachproject_registration_header_username">Vardas</string><!--Name-->
+    <string name="attachproject_registration_header_teamname">Komanda</string><!--Team-->
+    <string name="attachproject_registration_header_pwd">Slaptažodis</string><!--Password-->
+<!-- Retype password -->
+    <string name="attachproject_registration_header_pwd_confirm">Pakartoti</string><!--Retype-->
+<!-- Create account -->
+    <string name="attachproject_registration_button">Sukurti</string><!--Create-->
+<!-- account manager -->
+    <string name="attachproject_acctmgr_header">Įtraukti paskyrų tvarkytuvę</string><!--Add account manager-->
+    <string name="attachproject_acctmgr_header_url">URL</string><!--URL-->
+    <string name="attachproject_acctmgr_header_name">Naudotojas</string><!--User-->
+    <string name="attachproject_acctmgr_header_pwd">Slaptažodis</string><!--Password-->
+    <string name="attachproject_acctmgr_header_pwd_confirm">Pakartoti</string><!--Retype-->
+    <string name="attachproject_acctmgr_button">Įtraukti</string><!--Add-->
+<!-- error strings -->
+    <string name="attachproject_error_wrong_name">Naudotojo nerasta</string><!--User not found-->
+    <string name="attachproject_error_short_pwd">Slaptažodis per trumpas</string><!--Password too short-->
+    <string name="attachproject_error_no_internet">Prisijungti nepavyko</string><!--Connection failure-->
+    <string name="attachproject_error_pwd_no_match">Slaptažodžiai nesutampa</string><!--Passwords do not match-->
+    <string name="attachproject_error_no_url">Įveskite URL</string><!--Please enter URL-->
+    <string name="attachproject_error_no_email">Įveskite el. pašto adresą</string><!--Please enter Email address-->
+    <string name="attachproject_error_no_pwd">Įveskite slaptažodį</string><!--Please enter a password-->
+    <string name="attachproject_error_no_name">Įveskite naudotojo vardą</string><!--Please enter user name-->
+    <string name="attachproject_error_unknown">nepavyko</string><!--failed-->
+    <string name="attachproject_error_bad_username">Naudotojo vardas atmestas</string><!--User name refused-->
+    <string name="attachproject_error_email_in_use">Toks el. pašto adresas jau naudojamas</string><!--Email is already in use-->
+    <string name="attachproject_error_project_down">Projektas atjungtas</string><!--Project is offline-->
+    <string name="attachproject_error_email_bad_syntax">El. pašto adresas atmestas</string><!--Email refused-->
+    <string name="attachproject_error_bad_pwd">Slaptažodis atmestas</string><!--Password refused-->
+    <string name="attachproject_error_creation_disabled">Šiame projekte paskyros kūrimo funkcija išjungta</string><!--Account creation is disabled on this project-->
+    <string name="attachproject_error_invalid_url">Negaliojantis URL</string><!--Invalid URL-->
+<!-- working activity -->
+    <string name="attachproject_working_back_button">Atgal</string><!--Back-->
+    <string name="attachproject_working_finish_button">Baigti</string><!--Finish-->
+    <string name="attachproject_working_check_desc">Sėkmingas</string><!--Successful-->
+    <string name="attachproject_working_failed_desc">Nepavyko</string><!--Failed-->
+    <string name="attachproject_working_ongoing">&#8230;</string>
+    <string name="attachproject_working_finished">.</string>
+    <string name="attachproject_working_description">:</string>
+    <string name="attachproject_working_connect">Prisijungti</string><!--Connect-->
+    <string name="attachproject_working_verify">Patikrinti paskyrą</string><!--Verify account-->
+    <string name="attachproject_working_register">Užregistruoti paskyrą</string><!--Register account-->
+    <string name="attachproject_working_login">Prisijungti</string><!--Log in-->
+    <string name="attachproject_working_acctmgr">Įtraukti paskyrų tvarkytuvę</string><!--Add account manager-->
+    <string name="attachproject_working_acctmgr_sync">Sinchronizuoti</string><!--Synchronize-->
+
+<!-- tab names -->
+    <string name="tab_status">Būsena</string><!--Status-->
+    <string name="tab_projects">Projektai</string><!--Projects-->
+    <string name="tab_tasks">Užduotys</string><!--Tasks-->
+    <string name="tab_transfers">Persiuntimai</string><!--Transfers-->
+    <string name="tab_preferences">Nuostatos</string><!--Preferences-->
+    <string name="tab_notices">Pranešimai</string><!--Notices-->
+    <string name="tab_desc">Navigacija</string><!--Navigation-->
+
+<!-- status strings -->
+    <string name="status_running">Skaičiavimas</string><!--Computing-->
+    <string name="status_running_long">Dėkojame už dalyvavimą.</string><!--Thank you for participating.-->
+    <string name="status_paused">Sulaikyta</string><!--Suspended-->
+    <string name="status_idle">Nėra ką veikti</string><!--Nothing to do-->
+    <string name="status_idle_long">Laukiama užduočių&#8230;</string><!--Waiting for tasks&#8230;-->
+    <string name="status_computing_disabled">Sulaikyta</string><!--Suspended-->
+    <string name="status_computing_disabled_long">Paspauskite „Leisti“, kad pratęstumėte tinklo veiklą ir skaičiavimą.</string><!--Press play to resume network and computation.-->
+    <string name="status_launching">Paleidžiama&#8230;</string><!--Starting&#8230;-->
+    <string name="status_noproject">Pasirinkite projektą, kuriame norite dalyvauti.</string><!--Choose a project to participate in.-->
+    <string name="status_closing">Užveriama&#8230;</string><!--Closing&#8230;-->
+    <string name="status_benchmarking">Matuojamas našumas&#8230;</string><!--Benchmarking&#8230;-->
+    <string name="status_image_description">projekto vaizdas</string><!--project image-->
+    <string name="status_task_paused">Užduotys sulaikytos.</string><!--Tasks suspended.-->
+    <string name="status_task_idle">Nėra ką veikti.</string><!--Nothing to do.-->
+    <string name="status_task_computing_disabled">Užduotys sulaikytos.</string><!--Tasks suspended.-->
+    
+<!-- preferences tab strings -->
+    <string name="prefs_loading">Skaitomos nuostatos&#8230;</string><!--Reading preferences&#8230;-->
+    <string name="prefs_submit_button">Įrašyti</string><!--Save-->
+    <string name="prefs_dialog_title">Įvesti naują vertę</string><!--Enter new value-->
+    <string name="prefs_dialog_title_selection">Pasirinkti</string><!--Select-->
+    <string name="prefs_category_general">Bendra</string><!--General-->
+    <string name="prefs_category_network">Tinklas</string><!--Network-->
+    <string name="prefs_category_power">Maitinimas</string><!--Power-->
+    <string name="prefs_category_cpu">Procesorius</string><!--CPU-->
+    <string name="prefs_category_storage">Atminties įtaisas</string><!--Storage-->
+    <string name="prefs_category_memory">Atmintis</string><!--Memory-->
+    <string name="prefs_category_debug">Derinti</string><!--Debug-->
+    <string name="prefs_show_advanced_header">Rodyti išplėstines nuostatas ir valdiklius&#8230;</string><!--Show advanced preferences and controls&#8230;-->
+    <string name="prefs_suspend_when_screen_on">Pristabdyti skaičiavimą, kai ekranas įjungtas</string><!--Pause computation when screen is on-->
+	<string name="prefs_stationary_device_mode_header">Stacionariojo įrenginio režimas</string><!--Stationary device mode-->
+	<string name="prefs_stationary_device_mode_description">Leidžia skaičiuoti neatsižvelgiant į maitinimo nuostatas. Įjunkite tik jei įrenginyje nėra akumuliatoriaus.</string><!--Allows computation regardless of Power preferences. Only enable if device does not have a battery.-->
+    <string name="prefs_power_source_header">Maitinimo šaltiniai skaičiavimams vykdyti</string><!--Power sources for computation-->
+<!-- Not translate HTC Power To Give -->
+    <string name="prefs_power_source_description">Parenka maitinimo šaltinius, kuriuos „HTC Power To Give“ galės naudoti skaičiavimams vykdyti.</string><!--Selects power sources HTC Power To Give is allowed to use for computation.-->
+    <string name="prefs_power_source_ac">Sieninis lizdas</string><!--Wall socket-->
+    <string name="prefs_power_source_usb">USB jungtis</string><!--USB connection-->
+    <string name="prefs_power_source_wireless">Belaidis įkroviklis</string><!--Wireless charger-->
+    <string name="prefs_power_source_battery">Akumuliatorius</string><!--Battery-->
+    <string name="battery_charge_min_pct_header">Min. akumuliatoriaus įkrovos lygis</string><!--Min. battery level-->
+<!-- Not translate HTC Power To Give -->
+    <string name="battery_charge_min_pct_description">Jei akumuliatoriaus įkrovos lygis nesiekia nustatytos vertės, „HTC Power To Give“ sulaiko skaičiavimus.</string><!--HTC Power To Give suspends computation below defined battery charge level.-->
+    <string name="battery_temperature_max_header">Maks. akumuliatoriaus temperatūra</string><!--Max. battery temperature-->
+<!-- Not translate HTC Power To Give -->
+    <string name="battery_temperature_max_description">Jei akumuliatoriaus temperatūra viršija nustatytą vertę, „HTC Power To Give“ sulaiko skaičiavimus. Šios vertės keisti nerekomenduojama.</string><!--HTC Power To Give suspends computation above defined battery temperature. It is not recommended to change this value.-->
+    <string name="prefs_disk_max_pct_header">Maks. panaudotos vietos atminties įtaise</string><!--Max. used storage space-->
+<!-- Not translate HTC Power To Give -->
+    <string name="prefs_disk_max_pct_description">Kiek procentų jūsų įrenginio atminties „HTC Power To Give“ gali naudoti?</string><!--How many percent of your device\'s storage space is HTC Power To Give allowed to use?-->
+    <string name="prefs_disk_min_free_gb_header">Min. laisvos vietos atmintyje</string><!--Min. spare storage-->
+    <string name="prefs_disk_min_free_gb_description">Kiek atminties jūsų įrenginyje turi likti laisva?</string><!--How much of your device\'s storage space shall stay free?-->
+    <string name="prefs_disk_access_interval_header">Kreipties intervalas</string><!--Access interval-->
+    <string name="prefs_disk_access_interval_description">Pasiūlo intervalą tarp kreipčių į diską</string><!--Suggests an interval between disk accesses-->
+    <string name="prefs_network_daily_xfer_limit_mb_header">Dieninė persiuntimo riba</string><!--Daily transfer limit-->
+<!-- Not translate HTC Power To Give -->
+    <string name="prefs_network_daily_xfer_limit_mb_description">Apriboja, kiek „HTC Power To Give“ gali per dieną persiųsti duomenų.</string><!--Limits the daily data traffic caused by HTC Power To Give.-->
+    <string name="prefs_network_wifi_only_header">Persiuntimo užduotys – tik per „Wi-Fi“</string><!--Transfer tasks on WiFi only-->
+    <string name="prefs_autostart_header">Automatinis paleidimas</string><!--Autostart-->
+    <string name="prefs_show_notification_header">Rodyti pranešimą sulaikius</string><!--Show notification when suspended-->
+    <string name="prefs_cpu_number_cpus_header">Naudojamas procesoriaus branduolių skaičius</string><!--Used CPU cores-->
+<!-- Not translate HTC Power To Give -->
+    <string name="prefs_cpu_number_cpus_description">Riboja skaičių procesoriaus branduolių, kuriuos „HTC Power To Give“ gali naudoti skaičiavimams.</string><!--Limits the number of CPU cores HTC Power To Give uses for computation.-->
+    <string name="prefs_cpu_other_load_suspension_header">Pristabdyti, kai procesoriaus panaudojimas viršija</string><!--Pause at CPU usage above-->
+<!-- Not translate HTC Power To Give -->
+    <string name="prefs_cpu_other_load_suspension_description">Nurodo, kada „HTC Power To Give“ turi pristabdyti skaičiavimus, nes procesorių naudoja kita programa.</string><!--Determines when HTC Power To Give pauses computation due to other app\'s CPU usage.-->
+    <string name="prefs_cpu_time_max_header">Procesoriaus riba</string><!--CPU limit-->
+<!-- Not translate HTC Power To Give -->
+    <string name="prefs_cpu_time_max_description">Riboja procesoriaus veikimo trukmę, kurią „HTC Power To Give“ gali naudoti skaičiavimams.</string><!--Limits the CPU time HTC Power To Give uses for computation.-->
+    <string name="prefs_memory_max_idle_header">RAM riba</string><!--RAM limit-->
+    <string name="prefs_memory_max_idle_description">Nurodo, kiek RAM užduočių galima užimti.</string><!--Limits the amount of RAM tasks are allowed to occupy.-->
+<!-- Do not translate -->
+	<!--<string name="prefs_client_log_flags_header">HTC Power To Give Client log flags</string>-->
+<!-- Do not translate -->
+	<!--<string name="prefs_gui_log_level_header">GUI log level</string>-->
+<!-- Do not translate -->
+	<!--<string name="prefs_gui_log_level_description">Specifies verbosity of GUI log messages.</string>-->
+<!-- Do not translate -->
+	<!--<string name="prefs_unit_mb">MB</string>-->
+<!-- Do not translate -->
+	<!--<string name="prefs_unit_gb">GB</string>-->
+<!-- Do not translate -->
+	<!--<string name="prefs_unit_pct">%</string>-->
+<!-- Do not translate -->
+	<!--<string name="prefs_unit_celcius">&#0176;C</string>-->
+<!-- seconds -->
+    <string name="prefs_unit_seconds">s</string><!--s-->
+    <string name="prefs_romaing_option_alert">Gali būti taikomi papildomi mokesčiai pagal duomenų perdavimo planą.</string><!--Additional charges may apply per data plan.-->
+<!-- preferences confirm dialog -->
+    <string name="prefs_confirm_uncheck_wifi_only_title">Įspėjimas apie mokestį už duomenų perdavimą</string><!--Data fee warning-->
+    <string name="prefs_confirm_uncheck_wifi_only_message">Naudojantis šia paslauga per jūsų mobiliojo ryšio tinklo ryšį, gali reikėti papildomai mokėti ryšio tiekėjui, jei neturite neriboto duomenų plano. Ar norite tęsti?</string><!--Using this service over your mobile network connection may result in additional fees from your wireless provider if you do not have an unlimited data plan. Do you want to continue?-->
+
+<!-- projects tab strings -->
+    <string name="projects_loading">Skaitomi projektai&#8230;</string><!--Reading projects&#8230;-->
+    <string name="projects_add">Įtraukti projektą</string><!--Add project-->
+    <string name="projects_icon">Projekto piktograma</string><!--Project icon-->
+    <string name="projects_credits_header">Kreditas:</string><!--Credit:-->
+    <string name="projects_credits_host_header">(šiame įrenginyje)</string><!--(on this device)-->
+    <string name="projects_credits_user_header">(viso)</string><!--(total)-->
+<!-- project status strings -->
+    <string name="projects_status_suspendedviagui">Sulaikė naudotojas</string><!--Suspended by user-->
+    <string name="projects_status_dontrequestmorework">Naujų užduočių negaus</string><!--Won\'t get new tasks-->
+    <string name="projects_status_ended">Projektas užbaigtas, galima pašalinti</string><!--Project ended -/ OK to remove-->
+    <string name="projects_status_detachwhendone">Atlikus užduotis, bus pašalinta</string><!--Will remove when tasks done-->
+    <string name="projects_status_schedrpcpending">Laukianti planuoklio užklausa</string><!--Scheduler request pending-->
+    <string name="projects_status_schedrpcinprogress">Vykdoma planuoklio užklausa</string><!--Scheduler request in progress-->
+    <string name="projects_status_trickleuppending">Laukia „Trickle Up“ žinutė</string><!--Trickle up message pending-->
+    <string name="projects_status_backoff">Ryšys suplanuotas po:</string><!--Communication scheduled in:-->
+<!-- project controls -->
+    <string name="projects_control_dialog_title">Projekto komandos:</string><!--Project commands:-->
+    <string name="projects_control_visit_website">Apsilankyti svetainėje</string><!--Visit website-->
+    <string name="projects_control_update">Naujinti</string><!--Update-->
+    <string name="projects_control_remove">Pašalinti</string><!--Remove-->
+    <string name="projects_control_suspend">Sulaikyti</string><!--Suspend-->
+    <string name="projects_control_resume">Tęsti</string><!--Resume-->
+    <string name="projects_control_nonewtasks">Naujų užduočių nėra</string><!--No new tasks-->
+    <string name="projects_control_allownewtasks">Leisti naujas užduotis</string><!--Allow new tasks-->
+    <string name="projects_control_reset">Atstatyti</string><!--Reset-->
+    <string name="projects_control_dialog_title_acctmgr">Paskyros tvarkytuvės komandos:</string><!--Account manager commands:-->
+    <string name="projects_control_sync_acctmgr">Sinchronizuoti</string><!--Synchronize-->
+    <string name="projects_control_remove_acctmgr">Išjungti</string><!--Disable-->
+<!-- project confirm dialog -->
+    <string name="projects_confirm_detach_title">Ar šalinti projektą?</string><!--Remove project?-->
+<!-- Not translate HTC Power To Give -->
+    <string name="projects_confirm_detach_message">Ar tikrai norite pašalinti %1$s iš „HTC Power To Give“?</string><!--Are you sure you want to remove %1$s from HTC Power To Give?-->
+    <string name="projects_confirm_detach_confirm">Pašalinti</string><!--Remove-->
+    <string name="projects_confirm_reset_title">Atstatyti projektą</string><!--Reset project-->
+    <string name="projects_confirm_reset_message">Ar tikrai norite atstatyti %1$s\?</string><!--Are you sure you want to reset %1$s\?-->
+    <string name="projects_confirm_reset_confirm">Atstatyti</string><!--Reset-->
+    <string name="projects_confirm_remove_acctmgr_title">Išjungti paskyrų tvarkytuvę</string><!--Disable account manager-->
+    <string name="projects_confirm_remove_acctmgr_message">Ar tikrai norite nebenaudoti %1$s\?</string><!--Are you sure you want to stop using %1$s\?-->
+    <string name="projects_confirm_remove_acctmgr_confirm">Išjungti</string><!--Disable-->
+
+<!-- tasks tab strings -->
+    <string name="tasks_header_name">Užduoties pavadinimas:</string><!--Task Name:-->
+    <string name="tasks_header_elapsed_time">Praėjo laiko:</string><!--Elapsed time:-->
+    <string name="tasks_header_project_paused">(sulaikyta)</string><!--(suspended)-->
+    <string name="tasks_header_deadline">Terminas:</string><!--Deadline:-->
+    <string name="tasks_result_new">naujas</string><!--new-->
+    <string name="tasks_result_files_downloading">laukiama atsisiųsti</string><!--waiting for download-->
+    <string name="tasks_result_files_downloaded">atsisiųsta</string><!--download complete-->
+    <string name="tasks_result_compute_error">skaičiavimo klaida</string><!--computation error-->
+    <string name="tasks_result_files_uploading">nusiunčiama</string><!--uploading-->
+    <string name="tasks_result_files_uploaded">nusiųsta</string><!--upload complete-->
+    <string name="tasks_result_aborted">nutraukta</string><!--aborted-->
+    <string name="tasks_result_upload_failed">nusiųsti nepavyko</string><!--upload failed-->
+    <string name="tasks_result_overdue">overdue</string>
+    <string name="tasks_active_uninitialized">parengta</string><!--ready-->
+    <string name="tasks_active_executing">veikia</string><!--running-->
+    <string name="tasks_active_suspended">sulaikyta</string><!--suspended-->
+    <string name="tasks_active_abort_pending">sulaikoma</string><!--suspending-->
+    <string name="tasks_active_quit_pending">sulaikoma</string><!--suspending-->
+    <string name="tasks_custom_suspended_via_gui">sulaikyta</string><!--suspended-->
+    <string name="tasks_custom_project_suspended_via_gui">projektas sulaikytas</string><!--project suspended-->
+    <string name="tasks_custom_ready_to_report">parengta pranešti</string><!--ready to report-->
+    <string name="tasks_cmd_pause_task">Pristabdyti užduotį</string><!--Pause Task-->
+    <string name="tasks_cmd_resume_task">Tęsti užduotį</string><!--Resume Task-->
+    <string name="tasks_cmd_delete_task">Naikinti užduotį</string><!--Delete Task-->
+
+<!-- confirmation dialog -->
+    <string name="confirm_abort_task_title">Ar nutraukti užduotį?</string><!--Abort task?-->
+    <string name="confirm_abort_task_message">Nutraukti užduotį:</string><!--Abort task:-->
+    <string name="confirm_abort_task_confirm">Nutraukti</string><!--Abort-->
+    <string name="confirm_cancel">Atšaukti</string><!--Cancel-->
+    <string name="confirm_image_desc">Patvirtinimo dialogo langas</string><!--Confirmation dialog-->
+
+<!-- transfers tab strings -->
+    <string name="trans_loading">Skaitomi persiuntimai&#8230;</string><!--Reading transfers&#8230;-->
+    <string name="trans_upload">Įkelti</string><!--Upload-->
+    <string name="trans_download">Atsisiųsti</string><!--Download-->
+    <string name="trans_retryin">vėl bandyti po</string><!--retry in-->
+    <string name="trans_failed">nepavyko</string><!--failed-->
+    <string name="trans_suspended">sulaikyta</string><!--suspended-->
+    <string name="trans_active">aktyvu</string><!--active-->
+    <string name="trans_pending">laukia</string><!--pending-->
+    <string name="trans_projectbackoff">projektas atsitraukė</string><!--project backoff-->
+    <string name="trans_header_name">Failas:</string><!--File:-->
+    <string name="trans_control_retry">Kartoti persiuntimus</string><!--Retry transfers-->
+    <string name="confirm_abort_trans_title">Ar nutraukti persiuntimą?</string><!--Abort transfer?-->
+    <string name="confirm_abort_trans_message">Nutraukti failą:</string><!--Abort File:-->
+    <string name="confirm_abort_trans_confirm">Nutraukti</string><!--Abort-->
+
+<!-- notices tab strings -->
+    <string name="notices_loading">Skaitomi pranešimai&#8230;</string><!--Reading notices&#8230;-->
+
+<!-- eventlog tab strings -->
+    <string name="eventlog_loading">Įkeliamos žurnalų žinutės&#8230;</string><!--Loading log messages&#8230;-->
+<!-- Do not translate -->
+	<!--<string name="eventlog_client_header">Client Messages</string>-->
+<!-- Do not translate -->
+	<!--<string name="eventlog_gui_header">GUI Messages</string>-->
+    <string name="eventlog_copy_toast">Žurnalas nukopijuotas į mainų sritį.</string><!--Log copied to clipboard.-->
+<!-- Not translate HTC Power To Give, Android -->
+    <string name="eventlog_email_subject">„Android“ sistemos programos „HTC Power To Give“ įvykių žurnalas:</string><!--Event Log for HTC Power To Give on Android:-->
+
+<!-- suspend reasons -->
+    <string name="suspend_unknown">Skaičiavimai sulaikyti.</string><!--Computation suspended.-->
+    <string name="suspend_batteries">Kad tęstumėte skaičiavimus, prijunkite savo įrenginį prie įkroviklio.</string><!--Connect your device to a charger to continue computing.-->
+    <string name="suspend_screen_on">Kad tęstumėte skaičiavimus, išjunkite ekraną.</string><!--Turn screen off to continue computing.-->
+    <string name="suspend_useractive">Naudotojas aktyvus.</string><!--User is active.-->
+    <string name="suspend_tod">Baigėsi skaičiavimo laikas.</string><!--Out of computation time-/frame.-->
+<!-- Not translate HTC Power To Give -->
+    <string name="suspend_bm">„HTC Power To Give“ matuoja jūsų įrenginio našumą&#8230;</string><!--HTC Power To Give is benchmarking your device&#8230;-->
+    <string name="suspend_disksize">Trūksta vietos diske.</string><!--Out of disk space.-->
+    <string name="suspend_cputhrottle">Planinis procesoriaus spartos keitimas.</string><!--Scheduled CPU throttle.-->
+    <string name="suspend_noinput">Naudotojas paskutiniu metu nieko neveikė.</string><!--No recent user activity.-->
+    <string name="suspend_delay">Inicijavimo delsa.</string><!--Initialization delay.-->
+    <string name="suspend_exclusiveapp">Veikia išskirtinė programa.</string><!--An exclusive app is running.-->
+    <string name="suspend_cpu">Jūsų įrenginys užimtas kitomis programomis.</string><!--Your device is busy with other apps.-->
+<!-- Not translate HTC Power To Give -->
+    <string name="suspend_network_quota">„HTC Power To Give“ pasiekė duomenų persiuntimo tinklu ribą.</string><!--HTC Power To Give reached network transfer limit.-->
+    <string name="suspend_os">Sustabdė sistema „Android“.</string><!--Stopped by Android.-->
+    <string name="suspend_wifi">Neprisijungta prie „Wi-Fi“.</string><!--Not connected to WiFi.-->
+    <string name="suspend_battery_charging">Prieš tęsiant skaičiavimus, reikia įkrauti akumuliatorių.</string><!--Battery needs to charge before resuming computation.-->
+    <string name="suspend_battery_charging_long">Skaičiavimai bus pratęsti, akumuliatoriaus įkrovos lygiui pasiekus %1$d%% (šiuo metu jis siekia %2$d%%)</string><!--Computing will resume when battery charge reaches %1$d%% (currently %2$d%%)-->
+    <string name="suspend_battery_overheating">Laukiama, kol atvės akumuliatorius</string><!--Waiting for battery to cool down-->
+    <string name="suspend_user_req">Tęsiami skaičiavimai&#8230;</string><!--Resuming computation&#8230;-->
+    <string name="suspend_network_user_req">rankiniu būdu.</string><!--manually.-->
+
+<!-- rpc reasons -->
+    <string name="rpcreason_userreq">Užklausė naudotojas</string><!--Requested by user-->
+    <string name="rpcreason_needwork">Paimti darbą</string><!--To fetch work-->
+    <string name="rpcreason_resultsdue">Pranešti apie užbaigtas užduotis</string><!--To report completed tasks-->
+    <string name="rpcreason_trickleup">Išsiųsti „Trickle Up“ žinutę</string><!--To send trickle-/up message-->
+    <string name="rpcreason_acctmgrreq">Užklausė paskyros tvarkytuvė</string><!--Requested by account manager-->
+    <string name="rpcreason_init">Projekto inicijavimas</string><!--Project initialization-->
+    <string name="rpcreason_projectreq">Užklausė projektas</string><!--Requested by project-->
+    <string name="rpcreason_unknown">Nežinoma priežastis</string><!--Unknown reason-->
+
+<!-- menu -->
+    <string name="menu_refresh">Atnaujinti</string><!--Refresh-->
+    <string name="menu_emailto">Išsiųsti el. paštu</string><!--Send as Email-->
+    <string name="menu_copy">Kopijuoti į mainų sritį</string><!--Copy to Clipboard-->
+    <string name="menu_eventlog">Įvykių žurnalas</string><!--Event Log-->
+    <string name="menu_exit">Išeiti</string><!--Exit-->
+    <string name="menu_run_mode_disable">Sulaikyti</string><!--Suspend-->
+    <string name="menu_run_mode_enable">Tęsti</string><!--Resume-->
+    <string name="menu_about">Apie</string><!--About-->
+    <string name="menu_help">Žinynas</string><!--Help-->
+
+<!-- about dialog -->
+    <string name="about_button">Grįžti</string><!--Return-->
+    <string name="about_title">Apie</string><!--About-->
+<!-- Do not translate -->
+	<!--<string name="about_name">HTC Power To Give</string>-->
+    <string name="about_version">Versija</string><!--Version-->
+<!-- Not translate HTC Power To Give, BOINC -->
+    <string name="about_name_desc">HTC, HTC logotipas ir „HTC Power To Give“ yra „HTC Corporation“ prekių ženklai.\n\n„HTC Power To Give“ sukurta naudojant sistemą BOINC (Berklio atviroji tinklinių skaičiavimų infrastruktūra). Tai – Nacionaliniam Mokslo Fondui finansuojant Kalifornijos Universiteto (Berklis, JAV) sukurta atvirojo kodo programinė įranga.</string><!--HTC, the HTC logo, and HTC Power To Give are trademarks of HTC Corporation.\n\nHTC Power To Give was built using BOINC (Berkeley Open Infrastructure for Network Computing), open source software developed at University of California, Berkeley, USA with funding from the National Science Foundation.-->
+    <string name="about_copyright">Autorių teisės \u00A9 2014 HTC Corporation. Visos teisės saugomos.</string><!--Copyright \u00A9 2014 HTC Corporation. All Rights Reserved.-->
+    
+<!-- welcome -->
+    <string name="welcome_title">Sveiki</string><!--Welcome-->
+<!-- Not translate HTC Power To Give, Web Url -->
+    <string name="welcome_message">Sveiki, tai – programa „HTC Power To Give“. Jūs ką tik tapote stambiausio pasaulyje savanoriško paskirstytojo skaičiavimo tinklo dalimi.\n\nDalyvaudami programoje „HTC Power To Give“, elgiatės išties šauniai.\n\nŠi programa leidžia jums suteikti projektams iš viso pasaulio galimybę panaudoti jūsų įrenginio laisvus skaičiavimo pajėgumus. Tarp tokių projektų – mokslo, aplinkosaugos ir medicininių tyrimų projektai, kurie gali žymiai pagerinti mūsų visų ateitį.\n\nJums tereikia pasirinkti, kokį projektą norite remti, užsiregistruoti ir – telefonui prisijungus prie „Wi-Fi“ tinklo ir įsikraunant – jis pradės siųstis nedidelius stambių tyrimo projektų fragmentus, apdoros juos ir išsiųs atgal.\n\nSekdami paskutines naujienas HTC kanaluose, galėsite sužinoti naujausią informaciją, atrasti naujų projektų, prie kurių vykdymo galite prisidėti su platforma „HTC Power To Give“, ir pamatyti, kokių laimėjimų pasiekta įvairiausiose tyrimų srityse, kurių nebūtų įmanoma pasiekti be mūsų visų suvienytų pastangų.\n\nTaigi, prisijunkite ir tapkite ateities dalimi.\n\nPapildomos informacijos rasite čia: <a href="http://www.htc.com/ptg">www.htc.com/ptg/</a>.</string><!--Welcome to the HTC Power To Give app. You are now part of the world\'s largest distributed volunteer computing network.\n\nBy participating in HTC Power To Give you are doing something amazing.\n\nThis app allows you to contribute your spare processing power to projects all around the world, including scientific, environmental and medical research, which could have a profound effect on all of our futures.\n\nAll you need to do now is choose the projects you want to support, register with them, and -/ once your phone is connected to WiFi and being charged -/ it will start receiving small pieces of big research projects, works them out and sends them back.\n\nBy following the latest news on HTC\'s channels, you can keep up to date on the latest news, discover new projects available through the HTC Power To Give platform, and see the amazing developments in research that without our collective efforts wouldn\'t be possible.\n\nSo please, plug in and be a part of the future.\n\nFor more information, please visit <a href="http://www.htc.com/ptg">www.htc.com/ptg/</a>.-->
+    <string name="welcome_begin">PRADĖTI</string><!--BEGIN-->
+    
+<!-- terms of use -->
+    <string name="terms_of_use_title">Naudojimo sąlygos</string><!--Terms of Use-->
+    <string name="terms_of_use_agree">SUTINKU</string><!--AGREE-->
+    <string name="terms_of_use_disagree">NESUTINKU</string><!--DISAGREE-->
+    
+<!-- generic -->
+    <string name="generic_yes">TAIP</string><!--YES-->
+    <string name="generic_no">NE</string><!--NO-->
+
+</resources>

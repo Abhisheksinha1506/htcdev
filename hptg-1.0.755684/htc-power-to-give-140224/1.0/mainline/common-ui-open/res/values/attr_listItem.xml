@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <declare-styleable name="HtcListItemImageComponentMode">
+        <attr name="imageMode">
+            <enum name="none"       value="0" />
+            <enum name="textBubble" value="1" />
+            <enum name="indicator"  value="2" />
+        </attr>
+    </declare-styleable>
+    
+    <declare-styleable name="HtcListItemTextComponentMode">
+        <attr name="textMode">
+            <enum name="whitelist" value="0" />
+            <enum name="darklist"  value="1" />
+            <enum name="automotive_whitelist" value="2" />
+            <enum name="automotive_darklist" value="4" />
+        </attr>
+        <attr name="isMarquee"  format="boolean"/>
+    </declare-styleable>
+
+    <declare-styleable name="HtcListItem2LineText">
+        <attr name="indicator" format="reference" />
+    </declare-styleable>
+
+    <declare-styleable name="HtcListItem">
+        <attr name="hasTexture">
+            <enum name="all"      value="0" />
+            <enum name="gradient" value="1" />
+            <enum name="none"     value="2" />
+        </attr>
+        <attr name="itemMode">
+            <enum name="defaultMode" value="0" />
+            <enum name="customizedMode" value="1" />
+            <enum name="keepMediumHeightMode" value="2" />
+            <enum name="automotiveMode" value="3" />
+            <enum name="popupMenuMode" value="4" />
+        </attr>
+        <attr name="android:background" />
+        <attr name="android:drawable" />
+        <attr name="android:divider" />
+    </declare-styleable>
+
+    <declare-styleable name="HtcListItemBubbleCount">
+        <attr name="android:repeatCount" />
+        <attr name="bubbleText" format="string" />
+    </declare-styleable>
+
+    <declare-styleable name="HtcListItemSeparator">
+        <attr name="leftText"   format="string" />
+        <attr name="middleText" format="string" />
+        <attr name="rightText"  format="string" />
+        
+        <attr name="leftIcon"   format="reference" />
+        <attr name="rightIcon"  format="reference" />
+        <attr name="android:icon" />
+    </declare-styleable>
+
+</resources>

@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<FrameLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    >
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+
+        android:paddingLeft="@dimen/margin_l"
+        android:paddingTop="@dimen/margin_s_2"
+        android:paddingRight="@dimen/margin_l"
+        android:paddingBottom="@dimen/margin_l"
+        android:gravity="center_vertical"
+        android:orientation="horizontal">
+
+        <com.htc.sense.widget.HtcCheckBox
+            android:id="@android:id/checkbox"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            backgroundMode="automotiveLight"
+        />
+        <TextView
+            android:id="@android:id/text1"
+            android:layout_width="0px"
+            android:layout_height="wrap_content"
+            android:layout_weight="1.0"
+
+            android:paddingLeft="@dimen/margin_m"
+            style="@style/automotive_darklist_secondary_m"
+        />
+    </LinearLayout>
+</FrameLayout>

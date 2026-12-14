@@ -1,0 +1,375 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- This file is part of BOINC. http://boinc.berkeley.edu Copyright (C) 2012 University of California  BOINC is free software; you can redistribute it and/or modify it under the terms of the GNU Lesser General Public License as published by the Free Software Foundation, either version 3 of the License, or (at your option) any later version.  BOINC is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the GNU Lesser General Public License for more details.  You should have received a copy of the GNU Lesser General Public License along with BOINC.  If not, see <http://www.gnu.org/licenses/>. -->
+<resources>
+<!-- Do not translate -->
+	<!--<string name="app_name">HTC Power To Give</string>-->
+<!-- Do not translate -->
+	<!--<string name="app_name_in_launcher">Power To Give</string>-->
+
+<!-- generic. used by multiple Activities/tabs -->
+    <string name="generic_loading">Завантаження! Зачекайте&#8230;</string><!--Loading! Please wait&#8230;-->
+
+<!-- attach project -->
+<!-- project list -->
+    <string name="attachproject_list_header">Виберіть проект</string><!--Choose a project-->
+    <string name="attachproject_list_manual_button">Додайте проект за допомогою URL</string><!--Add project by URL-->
+    <string name="attachproject_list_manual_dialog_title">Введіть URL проекта</string><!--Enter project URL-->
+    <string name="attachproject_list_manual_dialog_button">Додайте проект</string><!--Add project-->
+    <string name="attachproject_list_manual_no_url">Введіть URL проекта</string><!--Please enter project URL-->
+    <string name="attachproject_list_acctmgr_button">Додати менеджер облікового запису</string><!--Add account manager-->
+    <string name="attachproject_list_no_internet">Немає з\'єднання з Інтернетом</string><!--No Internet connection-->
+
+<!-- project login -->
+    <string name="attachproject_login_loading">З\'єднання з сервером проекту&#8230;</string><!--Contacting project server&#8230;-->
+    <string name="attachproject_login_image_description">Емблема проекту.</string><!--Project logo.-->
+    <string name="attachproject_login_header_general_area">Загальна область:</string><!--General area:-->
+    <string name="attachproject_login_header_specific_area">Специфічна область:</string><!--Specific area:-->
+    <string name="attachproject_login_header_description">Опис</string><!--Description-->
+    <string name="attachproject_login_header_categories">Категорії</string><!--Categories-->
+    <string name="attachproject_login_header_home">Домашній:</string><!--Home:-->
+    <string name="attachproject_login_header_url">Веб-сайт:</string><!--Website:-->
+    <string name="attachproject_login_header_platform">Android:</string><!--Android:-->
+    <string name="attachproject_login_platform_supported">Тип пристрою підтримується цим проектом</string><!--Device type is supported by this project-->
+    <string name="attachproject_login_platform_not_supported">Пристрій не підтримується цим проектом</string><!--Device is not supported by this project-->
+    <string name="attachproject_login_category_terms_of_use">Умови використання для</string><!--Terms of use for-->
+    <string name="attachproject_login_accept_terms_of_use">Створюючи обліковий запис у цьому проекті, ви приймаєте умови використання, як показано вище.</string><!--By creating an account with this project, you accept the terms of use as shown above.-->
+    <string name="attachproject_login_category_login">Увійти за допомогою існуючого облікового запису</string><!--Sign in with existing account-->
+    <string name="attachproject_login_header_id_email">Email</string><!--Email-->
+    <string name="attachproject_login_header_id_name">Ім\'я</string><!--Name-->
+    <string name="attachproject_login_header_id_username">Ім\'я користувача</string><!--Username-->
+    <string name="attachproject_login_header_pwd">Пароль</string><!--Password-->
+<!-- ex. New to Einstein project?-->
+    <string name="attachproject_login_category_creation">Новий у</string><!--New to -->
+    <string name="attachproject_login_header_creation_enabled">Зареєструйте обліковий запис, щоб брати участь:</string><!--Register an account to participate:-->
+    <string name="attachproject_login_header_creation_client_disabled">Відвідайте веб-сайт проекту, щоб створити обліковий запис:</string><!--Visit project website to create an account:-->
+    <string name="attachproject_login_header_creation_disabled">Проект в даний час не дозволяє створювати облікові записи!</string><!--Project does currently not allow creation of new accounts!-->
+    <string name="attachproject_login_button_registration">Зареєструватися</string><!--Register-->
+    <string name="attachproject_login_button_login">Увійти</string><!--Sign in-->
+    <string name="attachproject_login_button_forgotpw">Забули пароль</string><!--Forgot Password-->
+    <string name="attachproject_login_error_toast">Не вдалося з\'єднатися з проектом!</string><!--Contacting project failed!-->
+    <string name="attachproject_login_attached">Вкладення</string><!--Attached-->
+<!-- project registration -->
+<!-- ex. Account registration for Einstein project?-->
+    <string name="attachproject_registration_header">Реєстрація облікового запису для</string><!--Account registration for -->
+    <string name="attachproject_registration_header_url">Проект</string><!--Project-->
+    <string name="attachproject_registration_header_email">Email</string><!--Email-->
+    <string name="attachproject_registration_header_username">Ім\'я</string><!--Name-->
+    <string name="attachproject_registration_header_teamname">Команда</string><!--Team-->
+    <string name="attachproject_registration_header_pwd">Пароль</string><!--Password-->
+<!-- Retype password -->
+    <string name="attachproject_registration_header_pwd_confirm">Введіть повторно</string><!--Retype-->
+<!-- Create account -->
+    <string name="attachproject_registration_button">Створити</string><!--Create-->
+<!-- account manager -->
+    <string name="attachproject_acctmgr_header">Додати менеджер облікового запису</string><!--Add account manager-->
+    <string name="attachproject_acctmgr_header_url">URL</string><!--URL-->
+    <string name="attachproject_acctmgr_header_name">Користувач</string><!--User-->
+    <string name="attachproject_acctmgr_header_pwd">Пароль</string><!--Password-->
+    <string name="attachproject_acctmgr_header_pwd_confirm">Введіть повторно</string><!--Retype-->
+    <string name="attachproject_acctmgr_button">Додати</string><!--Add-->
+<!-- error strings -->
+    <string name="attachproject_error_wrong_name">Користувача не знайдено</string><!--User not found-->
+    <string name="attachproject_error_short_pwd">Пароль дуже короткий</string><!--Password too short-->
+    <string name="attachproject_error_no_internet">Помилка з\'єднання</string><!--Connection failure-->
+    <string name="attachproject_error_pwd_no_match">Паролі не співпадають</string><!--Passwords do not match-->
+    <string name="attachproject_error_no_url">Введіть URL</string><!--Please enter URL-->
+    <string name="attachproject_error_no_email">Введіть Email</string><!--Please enter Email address-->
+    <string name="attachproject_error_no_pwd">Введіть пароль</string><!--Please enter a password-->
+    <string name="attachproject_error_no_name">Введіть ім\'я користувача</string><!--Please enter user name-->
+    <string name="attachproject_error_unknown">помилка</string><!--failed-->
+    <string name="attachproject_error_bad_username">Ім\'я користувача відхилено</string><!--User name refused-->
+    <string name="attachproject_error_email_in_use">Email вже використовується</string><!--Email is already in use-->
+    <string name="attachproject_error_project_down">Проект у режимі офлайн</string><!--Project is offline-->
+    <string name="attachproject_error_email_bad_syntax">Email відхилено</string><!--Email refused-->
+    <string name="attachproject_error_bad_pwd">Пароль відхилено</string><!--Password refused-->
+    <string name="attachproject_error_creation_disabled">Створення облікового запису вимкнено у цьому проекті</string><!--Account creation is disabled on this project-->
+    <string name="attachproject_error_invalid_url">Недійсний URL</string><!--Invalid URL-->
+<!-- working activity -->
+    <string name="attachproject_working_back_button">Назад</string><!--Back-->
+    <string name="attachproject_working_finish_button">Завершити</string><!--Finish-->
+    <string name="attachproject_working_check_desc">Успішно</string><!--Successful-->
+    <string name="attachproject_working_failed_desc">Помилка</string><!--Failed-->
+    <string name="attachproject_working_ongoing">&#8230;</string>
+    <string name="attachproject_working_finished">.</string>
+    <string name="attachproject_working_description">:</string>
+    <string name="attachproject_working_connect">Під\'єднати</string><!--Connect-->
+    <string name="attachproject_working_verify">Перевірити обліковий запис</string><!--Verify account-->
+    <string name="attachproject_working_register">Зареєструвати обліковий запис</string><!--Register account-->
+    <string name="attachproject_working_login">Увійти</string><!--Log in-->
+    <string name="attachproject_working_acctmgr">Додати менеджер облікового запису</string><!--Add account manager-->
+    <string name="attachproject_working_acctmgr_sync">Синхронізувати</string><!--Synchronize-->
+
+<!-- tab names -->
+    <string name="tab_status">Стан</string><!--Status-->
+    <string name="tab_projects">Проекти</string><!--Projects-->
+    <string name="tab_tasks">Завдання</string><!--Tasks-->
+    <string name="tab_transfers">Передавання</string><!--Transfers-->
+    <string name="tab_preferences">Уподобання</string><!--Preferences-->
+    <string name="tab_notices">Примітки</string><!--Notices-->
+    <string name="tab_desc">Навігація</string><!--Navigation-->
+
+<!-- status strings -->
+    <string name="status_running">Обробка даних</string><!--Computing-->
+    <string name="status_running_long">Дякуємо за участь.</string><!--Thank you for participating.-->
+    <string name="status_paused">Призупинено</string><!--Suspended-->
+    <string name="status_idle">Нічого не робити</string><!--Nothing to do-->
+    <string name="status_idle_long">Очікування завдань&#8230;</string><!--Waiting for tasks&#8230;-->
+    <string name="status_computing_disabled">Призупинено</string><!--Suspended-->
+    <string name="status_computing_disabled_long">Натисніть &quot;Відтворення&quot;, щоб відновити мережу і обробку даних.</string><!--Press play to resume network and computation.-->
+    <string name="status_launching">Запуск&#8230;</string><!--Starting&#8230;-->
+    <string name="status_noproject">Виберіть проект, у якому брати участь.</string><!--Choose a project to participate in.-->
+    <string name="status_closing">Закриття&#8230;</string><!--Closing&#8230;-->
+    <string name="status_benchmarking">Оцінювання&#8230;</string><!--Benchmarking&#8230;-->
+    <string name="status_image_description">зображення проекту</string><!--project image-->
+    <string name="status_task_paused">Призупинені завдання.</string><!--Tasks suspended.-->
+    <string name="status_task_idle">Нічого робити.</string><!--Nothing to do.-->
+    <string name="status_task_computing_disabled">Призупинені завдання.</string><!--Tasks suspended.-->
+    
+<!-- preferences tab strings -->
+    <string name="prefs_loading">Читання вподобань&#8230;</string><!--Reading preferences&#8230;-->
+    <string name="prefs_submit_button">Зберегти</string><!--Save-->
+    <string name="prefs_dialog_title">Введіть нове значення</string><!--Enter new value-->
+    <string name="prefs_dialog_title_selection">Вибрати</string><!--Select-->
+    <string name="prefs_category_general">Загальні</string><!--General-->
+    <string name="prefs_category_network">Мережа</string><!--Network-->
+    <string name="prefs_category_power">Живлення</string><!--Power-->
+    <string name="prefs_category_cpu">ЦП</string><!--CPU-->
+    <string name="prefs_category_storage">Місце збереження</string><!--Storage-->
+    <string name="prefs_category_memory">Пам\'ять</string><!--Memory-->
+    <string name="prefs_category_debug">Налагодити</string><!--Debug-->
+    <string name="prefs_show_advanced_header">Показати додаткові налаштування та елементи управління&#8230;</string><!--Show advanced preferences and controls&#8230;-->
+    <string name="prefs_suspend_when_screen_on">Пауза обробки даних, якщо екран увімкнено</string><!--Pause computation when screen is on-->
+	<string name="prefs_stationary_device_mode_header">Стаціонарний режим пристрою</string><!--Stationary device mode-->
+	<string name="prefs_stationary_device_mode_description">Дозволяє обробку даних незалежно від параметрів живлення. Увімкнення у випадку, якщо пристрій не має акумулятора.</string><!--Allows computation regardless of Power preferences. Only enable if device does not have a battery.-->
+    <string name="prefs_power_source_header">Джерела живлення для обчислення</string><!--Power sources for computation-->
+<!-- Not translate HTC Power To Give -->
+    <string name="prefs_power_source_description">Вибір джерел живлення HTC Power To Give дозволяє використовувати для обчислення.</string><!--Selects power sources HTC Power To Give is allowed to use for computation.-->
+    <string name="prefs_power_source_ac">Розетка</string><!--Wall socket-->
+    <string name="prefs_power_source_usb">USB під\'єднання</string><!--USB connection-->
+    <string name="prefs_power_source_wireless">Бездротовий зарядний пристрій</string><!--Wireless charger-->
+    <string name="prefs_power_source_battery">Акумулятор</string><!--Battery-->
+    <string name="battery_charge_min_pct_header">Мінімальний рівень заряду акумулятора</string><!--Min. battery level-->
+<!-- Not translate HTC Power To Give -->
+    <string name="battery_charge_min_pct_description">HTC Power To Give призупиняє обробку даних, якщо заряд акумулятора нижче певного рівня.</string><!--HTC Power To Give suspends computation below defined battery charge level.-->
+    <string name="battery_temperature_max_header">Максимальна температура акумулятора</string><!--Max. battery temperature-->
+<!-- Not translate HTC Power To Give -->
+    <string name="battery_temperature_max_description">HTC Power To Give призупиняє обчислення, якщо температура акумулятора вище певного рівня. Не рекомендується змінювати це значення.</string><!--HTC Power To Give suspends computation above defined battery temperature. It is not recommended to change this value.-->
+    <string name="prefs_disk_max_pct_header">Максимальне місце для збереження, що використовується</string><!--Max. used storage space-->
+<!-- Not translate HTC Power To Give -->
+    <string name="prefs_disk_max_pct_description">Скільки відсотків місця для збереження пристрою дозволено використовувати програмі HTC Power To Give?</string><!--How many percent of your device\'s storage space is HTC Power To Give allowed to use?-->
+    <string name="prefs_disk_min_free_gb_header">Мінімальне місце для збереження</string><!--Min. spare storage-->
+    <string name="prefs_disk_min_free_gb_description">Скільки місця для зберігання вашого пристрою повинно залишатися вільним?</string><!--How much of your device\'s storage space shall stay free?-->
+    <string name="prefs_disk_access_interval_header">Інтервал доступу</string><!--Access interval-->
+    <string name="prefs_disk_access_interval_description">Пропонує інтервал між доступами до диску</string><!--Suggests an interval between disk accesses-->
+    <string name="prefs_network_daily_xfer_limit_mb_header">Денне обмеження на передавання</string><!--Daily transfer limit-->
+<!-- Not translate HTC Power To Give -->
+    <string name="prefs_network_daily_xfer_limit_mb_description">Обмежує щоденний трафік даних, спричинений HTC Power To Give.</string><!--Limits the daily data traffic caused by HTC Power To Give.-->
+    <string name="prefs_network_wifi_only_header">Передача завдань лише по Wi-Fi</string><!--Transfer tasks on WiFi only-->
+    <string name="prefs_autostart_header">Автозапуск</string><!--Autostart-->
+    <string name="prefs_show_notification_header">Показати повідомлення, якщо призупинено</string><!--Show notification when suspended-->
+    <string name="prefs_cpu_number_cpus_header">Ядра ЦП, які використовуються</string><!--Used CPU cores-->
+<!-- Not translate HTC Power To Give -->
+    <string name="prefs_cpu_number_cpus_description">Обмежує число ядер ЦП, які HTC Power To Give використовує для обчислень.</string><!--Limits the number of CPU cores HTC Power To Give uses for computation.-->
+    <string name="prefs_cpu_other_load_suspension_header">Пауза при використанні ЦП вище</string><!--Pause at CPU usage above-->
+<!-- Not translate HTC Power To Give -->
+    <string name="prefs_cpu_other_load_suspension_description">Визначає, якщо HTC Power To Give робить паузу обчислення через іншу програму, яка використовує ЦП.</string><!--Determines when HTC Power To Give pauses computation due to other app\'s CPU usage.-->
+    <string name="prefs_cpu_time_max_header">Обмеження ЦП</string><!--CPU limit-->
+<!-- Not translate HTC Power To Give -->
+    <string name="prefs_cpu_time_max_description">Обмежує час ЦП, який HTC Power To Give використовує для обчислень.</string><!--Limits the CPU time HTC Power To Give uses for computation.-->
+    <string name="prefs_memory_max_idle_header">Обмеження оперативної пам\'яті</string><!--RAM limit-->
+    <string name="prefs_memory_max_idle_description">Обмежує обсяг завдань оперативної пам\'яті, який дозволяється займати.</string><!--Limits the amount of RAM tasks are allowed to occupy.-->
+<!-- Do not translate -->
+	<!--<string name="prefs_client_log_flags_header">HTC Power To Give Client log flags</string>-->
+<!-- Do not translate -->
+	<!--<string name="prefs_gui_log_level_header">GUI log level</string>-->
+<!-- Do not translate -->
+	<!--<string name="prefs_gui_log_level_description">Specifies verbosity of GUI log messages.</string>-->
+<!-- Do not translate -->
+	<!--<string name="prefs_unit_mb">MB</string>-->
+<!-- Do not translate -->
+	<!--<string name="prefs_unit_gb">GB</string>-->
+<!-- Do not translate -->
+	<!--<string name="prefs_unit_pct">%</string>-->
+<!-- Do not translate -->
+	<!--<string name="prefs_unit_celcius">&#0176;C</string>-->
+<!-- seconds -->
+    <string name="prefs_unit_seconds">с</string><!--s-->
+    <string name="prefs_romaing_option_alert">Може стягуватися плата відповідно до вашого тарифного плану передавання даних.</string><!--Additional charges may apply per data plan.-->
+<!-- preferences confirm dialog -->
+    <string name="prefs_confirm_uncheck_wifi_only_title">Попередження про оплату передавання даних</string><!--Data fee warning-->
+    <string name="prefs_confirm_uncheck_wifi_only_message">Використання цієї служби через ваше з\'єднання мобільної мережі може призвести до додаткових платежів вашому провайдеру бездротового зв\'язку, якщо у вас не безлімітний тарифний план. Продовжити?</string><!--Using this service over your mobile network connection may result in additional fees from your wireless provider if you do not have an unlimited data plan. Do you want to continue?-->
+
+<!-- projects tab strings -->
+    <string name="projects_loading">Читання проектів&#8230;</string><!--Reading projects&#8230;-->
+    <string name="projects_add">Додайте проект</string><!--Add project-->
+    <string name="projects_icon">Піктограма проекту</string><!--Project icon-->
+    <string name="projects_credits_header">Кредит:</string><!--Credit:-->
+    <string name="projects_credits_host_header">(у цьому пристрої)</string><!--(on this device)-->
+    <string name="projects_credits_user_header">(усього)</string><!--(total)-->
+<!-- project status strings -->
+    <string name="projects_status_suspendedviagui">Призупинено користувачем</string><!--Suspended by user-->
+    <string name="projects_status_dontrequestmorework">Не отримувати нові завдання</string><!--Won\'t get new tasks-->
+    <string name="projects_status_ended">Проект завершено - ОК для видалення</string><!--Project ended -/ OK to remove-->
+    <string name="projects_status_detachwhendone">Буде видалено по завершенню завдання</string><!--Will remove when tasks done-->
+    <string name="projects_status_schedrpcpending">Запит планувальника відкладено</string><!--Scheduler request pending-->
+    <string name="projects_status_schedrpcinprogress">Виконується запит планувальника</string><!--Scheduler request in progress-->
+    <string name="projects_status_trickleuppending">Повідомлення про проходження відкладено</string><!--Trickle up message pending-->
+    <string name="projects_status_backoff">Зв\'язок планується в:</string><!--Communication scheduled in:-->
+<!-- project controls -->
+    <string name="projects_control_dialog_title">Команди проекту:</string><!--Project commands:-->
+    <string name="projects_control_visit_website">Відвідати веб-сайт</string><!--Visit website-->
+    <string name="projects_control_update">Оновити</string><!--Update-->
+    <string name="projects_control_remove">Видалити</string><!--Remove-->
+    <string name="projects_control_suspend">Призупинити</string><!--Suspend-->
+    <string name="projects_control_resume">Відновити</string><!--Resume-->
+    <string name="projects_control_nonewtasks">Немає нових завдань</string><!--No new tasks-->
+    <string name="projects_control_allownewtasks">Дозволити нові завдання</string><!--Allow new tasks-->
+    <string name="projects_control_reset">Скидання</string><!--Reset-->
+    <string name="projects_control_dialog_title_acctmgr">Команди менеджера облікового запису:</string><!--Account manager commands:-->
+    <string name="projects_control_sync_acctmgr">Синхронізувати</string><!--Synchronize-->
+    <string name="projects_control_remove_acctmgr">Вимкнути</string><!--Disable-->
+<!-- project confirm dialog -->
+    <string name="projects_confirm_detach_title">Видалити проект?</string><!--Remove project?-->
+<!-- Not translate HTC Power To Give -->
+    <string name="projects_confirm_detach_message">Ви дійсно бажаєте видалити %1$s з HTC Power To Give?</string><!--Are you sure you want to remove %1$s from HTC Power To Give?-->
+    <string name="projects_confirm_detach_confirm">Видалити</string><!--Remove-->
+    <string name="projects_confirm_reset_title">Скинути проект</string><!--Reset project-->
+    <string name="projects_confirm_reset_message">Ви дійсно бажаєте скинути %1$s\?</string><!--Are you sure you want to reset %1$s\?-->
+    <string name="projects_confirm_reset_confirm">Скидання</string><!--Reset-->
+    <string name="projects_confirm_remove_acctmgr_title">Вимкнути менеджер облікового запису</string><!--Disable account manager-->
+    <string name="projects_confirm_remove_acctmgr_message">Ви дійсно бажаєте зупинити використання %1$s\?</string><!--Are you sure you want to stop using %1$s\?-->
+    <string name="projects_confirm_remove_acctmgr_confirm">Вимкнути</string><!--Disable-->
+
+<!-- tasks tab strings -->
+    <string name="tasks_header_name">Назва завдання:</string><!--Task Name:-->
+    <string name="tasks_header_elapsed_time">Часу минуло:</string><!--Elapsed time:-->
+    <string name="tasks_header_project_paused">(призупинено)</string><!--(suspended)-->
+    <string name="tasks_header_deadline">Термін виконання:</string><!--Deadline:-->
+    <string name="tasks_result_new">новий</string><!--new-->
+    <string name="tasks_result_files_downloading">очікування завантаження</string><!--waiting for download-->
+    <string name="tasks_result_files_downloaded">завантаження завершено</string><!--download complete-->
+    <string name="tasks_result_compute_error">помилка обчислювання</string><!--computation error-->
+    <string name="tasks_result_files_uploading">завантаження</string><!--uploading-->
+    <string name="tasks_result_files_uploaded">завантаження завершене</string><!--upload complete-->
+    <string name="tasks_result_aborted">перервано</string><!--aborted-->
+    <string name="tasks_result_upload_failed">помилка завантаження</string><!--upload failed-->
+    <string name="tasks_result_overdue">overdue</string>
+    <string name="tasks_active_uninitialized">готово</string><!--ready-->
+    <string name="tasks_active_executing">працює</string><!--running-->
+    <string name="tasks_active_suspended">призупинено</string><!--suspended-->
+    <string name="tasks_active_abort_pending">призупиняється</string><!--suspending-->
+    <string name="tasks_active_quit_pending">призупиняється</string><!--suspending-->
+    <string name="tasks_custom_suspended_via_gui">призупинено</string><!--suspended-->
+    <string name="tasks_custom_project_suspended_via_gui">проект призупинено</string><!--project suspended-->
+    <string name="tasks_custom_ready_to_report">готовий відправити звіт</string><!--ready to report-->
+    <string name="tasks_cmd_pause_task">Призупинити завдання</string><!--Pause Task-->
+    <string name="tasks_cmd_resume_task">Відновити завдання</string><!--Resume Task-->
+    <string name="tasks_cmd_delete_task">Видалити завдання</string><!--Delete Task-->
+
+<!-- confirmation dialog -->
+    <string name="confirm_abort_task_title">Перервати завдання?</string><!--Abort task?-->
+    <string name="confirm_abort_task_message">Перервати завдання:</string><!--Abort task:-->
+    <string name="confirm_abort_task_confirm">Перервати</string><!--Abort-->
+    <string name="confirm_cancel">Скасувати</string><!--Cancel-->
+    <string name="confirm_image_desc">Діалог підтвердження</string><!--Confirmation dialog-->
+
+<!-- transfers tab strings -->
+    <string name="trans_loading">Читання передавання&#8230;</string><!--Reading transfers&#8230;-->
+    <string name="trans_upload">Завантажити</string><!--Upload-->
+    <string name="trans_download">Скачати</string><!--Download-->
+    <string name="trans_retryin">повторити через</string><!--retry in-->
+    <string name="trans_failed">помилка</string><!--failed-->
+    <string name="trans_suspended">призупинено</string><!--suspended-->
+    <string name="trans_active">активний</string><!--active-->
+    <string name="trans_pending">відкладення</string><!--pending-->
+    <string name="trans_projectbackoff">відстрочка проекту</string><!--project backoff-->
+    <string name="trans_header_name">Файл:</string><!--File:-->
+    <string name="trans_control_retry">Повторити передавання</string><!--Retry transfers-->
+    <string name="confirm_abort_trans_title">Перервати передавання?</string><!--Abort transfer?-->
+    <string name="confirm_abort_trans_message">Перервати файл:</string><!--Abort File:-->
+    <string name="confirm_abort_trans_confirm">Перервати</string><!--Abort-->
+
+<!-- notices tab strings -->
+    <string name="notices_loading">Читання приміток&#8230;</string><!--Reading notices&#8230;-->
+
+<!-- eventlog tab strings -->
+    <string name="eventlog_loading">Завантаження журналу повідомлень&#8230;</string><!--Loading log messages&#8230;-->
+<!-- Do not translate -->
+	<!--<string name="eventlog_client_header">Client Messages</string>-->
+<!-- Do not translate -->
+	<!--<string name="eventlog_gui_header">GUI Messages</string>-->
+    <string name="eventlog_copy_toast">Журнал скопійовано в буфер обміну.</string><!--Log copied to clipboard.-->
+<!-- Not translate HTC Power To Give, Android -->
+    <string name="eventlog_email_subject">Журнал подій для HTC Power To Give на Android:</string><!--Event Log for HTC Power To Give on Android:-->
+
+<!-- suspend reasons -->
+    <string name="suspend_unknown">Обчислення призупинено.</string><!--Computation suspended.-->
+    <string name="suspend_batteries">Під\'єднайте пристрій до зарядного пристрою для продовження обчислень.</string><!--Connect your device to a charger to continue computing.-->
+    <string name="suspend_screen_on">Вимкніть екран для продовження обчислень.</string><!--Turn screen off to continue computing.-->
+    <string name="suspend_useractive">Користувач активний.</string><!--User is active.-->
+    <string name="suspend_tod">Закінчився термін обчислювання.</string><!--Out of computation time-/frame.-->
+<!-- Not translate HTC Power To Give -->
+    <string name="suspend_bm">HTC Power To Give оцінює ваш пристрій&#8230;</string><!--HTC Power To Give is benchmarking your device&#8230;-->
+    <string name="suspend_disksize">Немає вільного місця.</string><!--Out of disk space.-->
+    <string name="suspend_cputhrottle">Регулювання ЦП за розкладом.</string><!--Scheduled CPU throttle.-->
+    <string name="suspend_noinput">Немає останньої активності користувача.</string><!--No recent user activity.-->
+    <string name="suspend_delay">Затримка ініціалізації.</string><!--Initialization delay.-->
+    <string name="suspend_exclusiveapp">Ексклюзивна програма працює.</string><!--An exclusive app is running.-->
+    <string name="suspend_cpu">Пристрій зайнятий іншими програмами.</string><!--Your device is busy with other apps.-->
+<!-- Not translate HTC Power To Give -->
+    <string name="suspend_network_quota">HTC Power To Give досяг обмеження мережі на передавання.</string><!--HTC Power To Give reached network transfer limit.-->
+    <string name="suspend_os">Зупинено Android.</string><!--Stopped by Android.-->
+    <string name="suspend_wifi">Не під\'єднано до Wi-Fi.</string><!--Not connected to WiFi.-->
+    <string name="suspend_battery_charging">Акумулятор необхідно зарядити перед відновленням обчислень.</string><!--Battery needs to charge before resuming computation.-->
+    <string name="suspend_battery_charging_long">Обчислення відновиться, якщо заряд батареї досягне %1$d%% (зараз %2$d%%)</string><!--Computing will resume when battery charge reaches %1$d%% (currently %2$d%%)-->
+    <string name="suspend_battery_overheating">Очікується охолодження акумулятора</string><!--Waiting for battery to cool down-->
+    <string name="suspend_user_req">Відновлення обчислення&#8230;</string><!--Resuming computation&#8230;-->
+    <string name="suspend_network_user_req">вручну.</string><!--manually.-->
+
+<!-- rpc reasons -->
+    <string name="rpcreason_userreq">Запитано користувачем</string><!--Requested by user-->
+    <string name="rpcreason_needwork">Щоб отримати роботу</string><!--To fetch work-->
+    <string name="rpcreason_resultsdue">Щоб повідомити про завершення завдання</string><!--To report completed tasks-->
+    <string name="rpcreason_trickleup">Щоб відправити повідомлення про проходження</string><!--To send trickle-/up message-->
+    <string name="rpcreason_acctmgrreq">Запитано менеджером облікового запису</string><!--Requested by account manager-->
+    <string name="rpcreason_init">Ініціалізація проекту</string><!--Project initialization-->
+    <string name="rpcreason_projectreq">Запитано проектом</string><!--Requested by project-->
+    <string name="rpcreason_unknown">Невідома причина</string><!--Unknown reason-->
+
+<!-- menu -->
+    <string name="menu_refresh">Оновити</string><!--Refresh-->
+    <string name="menu_emailto">Надіслати як Email</string><!--Send as Email-->
+    <string name="menu_copy">Копіювати в буфер обміну</string><!--Copy to Clipboard-->
+    <string name="menu_eventlog">Журнал подій</string><!--Event Log-->
+    <string name="menu_exit">Вихід</string><!--Exit-->
+    <string name="menu_run_mode_disable">Призупинити</string><!--Suspend-->
+    <string name="menu_run_mode_enable">Відновити</string><!--Resume-->
+    <string name="menu_about">Про програму</string><!--About-->
+    <string name="menu_help">Довідка</string><!--Help-->
+
+<!-- about dialog -->
+    <string name="about_button">Повернути</string><!--Return-->
+    <string name="about_title">Про програму</string><!--About-->
+<!-- Do not translate -->
+	<!--<string name="about_name">HTC Power To Give</string>-->
+    <string name="about_version">Версія</string><!--Version-->
+<!-- Not translate HTC Power To Give, BOINC -->
+    <string name="about_name_desc">HTC, емблема HTC та HTC Power To Give є товарними знаками корпорації HTC.\n\nHTC Power To Give розроблена з використанням BOINC (Berkeley Open Infrastructure for Network Computing), програмного забезпечення з відкритим вихідним кодом, розробленим в Університеті Каліфорнії, Берклі, США, за фінансової підтримки Національного наукового фонду.</string><!--HTC, the HTC logo, and HTC Power To Give are trademarks of HTC Corporation.\n\nHTC Power To Give was built using BOINC (Berkeley Open Infrastructure for Network Computing), open source software developed at University of California, Berkeley, USA with funding from the National Science Foundation.-->
+    <string name="about_copyright">Авторське право \u00A9 Корпорація HTC, 2014. Усі права захищено.</string><!--Copyright \u00A9 2014 HTC Corporation. All Rights Reserved.-->
+    
+<!-- welcome -->
+    <string name="welcome_title">Вітаємо!</string><!--Welcome-->
+<!-- Not translate HTC Power To Give, Web Url -->
+    <string name="welcome_message">Вітаємо у програмі HTC Power To Give. Ви тепер є частиною найбільшої в світі волонтерської мережі розподілених обчислювань.\n\nПриймаючи участь в HTC Power To Give, ви робите щось неймовірне.\n\nЦя програма дозволяє зробити внесок своєї вільної обчислювальної потужності у проекти по всьому світу, в тому числі наукові, екологічні та медичні дослідження, що можуть істотно вплинути на наше майбутнє.\n\nВсе, що вам потрібно зробити зараз - це вибрати проекти, які ви бажаєте підтримати, та зареєструватися в них. Як тільки ваш телефон підключиться до Wi-Fi та буде заряджатися, він почне отримувати невеликі шматочки великих науково-дослідних проектів, обробляти їх та відправляти назад.\n\nСпостерігаючи за новинами на каналах HTC, ви будете в курсі останніх новин, відкриєте для себе нові проекти, доступні через платформу HTC Power To Give, та побачите дивовижні події в галузі наукових досліджень, які без колективних зусиль були б неможливі.\n\nОтже, будь ласка, підключіться і станьте частиною майбутнього.\n\nДля отримання додаткової інформації, відвідайте веб-сайт <a href="http://www.htc.com/ptg">www.htc.com/ptg/</a>.</string><!--Welcome to the HTC Power To Give app. You are now part of the world\'s largest distributed volunteer computing network.\n\nBy participating in HTC Power To Give you are doing something amazing.\n\nThis app allows you to contribute your spare processing power to projects all around the world, including scientific, environmental and medical research, which could have a profound effect on all of our futures.\n\nAll you need to do now is choose the projects you want to support, register with them, and -/ once your phone is connected to WiFi and being charged -/ it will start receiving small pieces of big research projects, works them out and sends them back.\n\nBy following the latest news on HTC\'s channels, you can keep up to date on the latest news, discover new projects available through the HTC Power To Give platform, and see the amazing developments in research that without our collective efforts wouldn\'t be possible.\n\nSo please, plug in and be a part of the future.\n\nFor more information, please visit <a href="http://www.htc.com/ptg">www.htc.com/ptg/</a>.-->
+    <string name="welcome_begin">ПОЧАТИ</string><!--BEGIN-->
+    
+<!-- terms of use -->
+    <string name="terms_of_use_title">Умови використання</string><!--Terms of Use-->
+    <string name="terms_of_use_agree">ПОГОДЖУЮСЬ</string><!--AGREE-->
+    <string name="terms_of_use_disagree">НЕ ПОГОДЖУЮСЬ</string><!--DISAGREE-->
+    
+<!-- generic -->
+    <string name="generic_yes">ТАК</string><!--YES-->
+    <string name="generic_no">НІ</string><!--NO-->
+
+</resources>

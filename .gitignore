@@ -1,0 +1,18 @@
+.DS_Store
+**/.DS_Store
+
+# Files exceeding GitHub's 100 MiB limit (documented in LARGE_FILES.md)
+a52dtul-3.10.49-gccc14c2/platform.tar.gz
+m8eyeuhl-3.4.0-g74f67b6/platform.tar.gz
+endeavoru-jb-crc-3.1.10-e8d900a/endeavoru-jb-crc-3.1.10-e8d900a.tar.gz
+endeavoru-jb-crc-3.1.10-a4f2a44/endeavoru-jb-crc-3.1.10-a4f2a44.tar.gz
+a52dtul-3.10.49-gccc14c2/448_kernel_a52dtul-3.10.49-gccc14c2.tar.gz
+Nexus_One_EPE54B_ATT/system.img
+m8eyeuhl-3.4.0-g74f67b6/m8eyeuhl-3.4.0-g74f67b6.tar.gz
+endeavoru-ics-mr-2.6.39-090b42e/endeavoru-ics-mr-2.6.39-090b42e.tar.gz
+endeavor-ics-qmr-2.6.39-69960c7/endeavor-ics-qmr-2.6.39-69960c7.tar.gz
+a5dug-3.4.0-gfde97ee/a5dug-3.4.0-gfde97ee.tar.gz
+a5ul-3.4.0-gd5022b4/a5ul-3.4.0-gd5022b4.tar.gz
+m7ul-jb-crc-3.4.10-87f8d97/m7-jb-crc-3.4.10-87f8d97.tar.gz
+m7wlv-3.4.10-gf0eee57/m7wlv-3.4.10-gf0eee57.tar.gz
+m7ul-3.4.10-gcdec5f9/m7ul-3.4.10-gcdec5f9.tar.gz

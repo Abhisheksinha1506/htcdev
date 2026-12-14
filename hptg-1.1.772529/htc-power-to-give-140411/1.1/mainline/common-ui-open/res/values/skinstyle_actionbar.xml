@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Only Primary TextView -->
+    <style name="ActionBarPrimaryTextView">
+        <item name="android:textAppearance">@style/ab_primary_textview_style</item>
+        <item name="android:layout">@xml/ab_primary_only_one</item>
+    </style>
+    <!-- Primary TextView of Two textViews -->
+    <style name="ActionBarPrimaryTextView_TwoLine">
+        <item name="android:textAppearance">@style/ab_primary_textview_style</item>
+        <item name="android:layout">@xml/ab_primary_def_with_secondary</item>
+    </style>
+
+    <!-- Pull Down Only Primary TextView-->
+    <style name="ActionBarPrimaryTextView_Update">
+        <item name="android:textAppearance">@style/ab_primary_textview_pulldown_style</item>
+        <item name="android:layout">@xml/ab_primary_updating_only_one</item>
+    </style>
+    <!-- Pull Down -->
+    <style name="ActionBarPrimaryTextView_PullDown">
+        <item name="android:textAppearance">@style/ab_primary_textview_pulldown_style</item>
+        <item name="android:layout">@xml/ab_primary_pulldown</item>
+    </style>
+    <!-- Pull Down Two TextViews -->
+    <style name="ActionBarPrimaryTextView_PullDown_TwoLine">
+        <item name="android:textAppearance">@style/ab_primary_textview_pulldown_style</item>
+        <item name="android:layout">@xml/ab_primary_pulldown_with_secondary</item>
+    </style>
+    <!-- Only Primary TextView Auotomotive -->
+    <style name="ActionBarPrimaryTextView_Automotive">
+        <item name="android:textAppearance">@style/automotive_title_primary_m</item>
+        <item name="android:layout">@xml/ab_primary_only_one</item>
+    </style>
+    <!-- Primary TextView of Two textViews Auotomotive -->
+    <style name="ActionBarPrimaryTextView_Automotive_TwoLine">
+        <item name="android:textAppearance">@style/automotive_title_primary_s</item>
+        <item name="android:layout">@xml/ab_primary_automotive_with_secondary</item>
+    </style>
+    <!-- Primary TextView for Multiline -->
+    <style name="ActionBarPrimaryTextView_Multiline">
+        <item name="android:textAppearance">@style/darklist_primary_xs</item>
+        <item name="android:layout">@xml/ab_primary_only_one</item>
+        <item name="android:maxLines">2</item>
+    </style>
+    
+    
+    
+    <!-- Default Secondary TextView -->
+    <style name="ActionBarSecondaryTextView">
+        <item name="android:layout">@xml/ab_secondary_def</item>
+        <item name="android:textAppearance">@style/ab_secondary_textview_style</item>
+    </style>
+    <!-- Pull Down Secondary TextView-->
+    <style name="ActionBarSecondaryTextView_PullDown">
+        <item name="android:layout">@xml/ab_secondary_pulldown</item>
+        <item name="android:textAppearance">@style/ab_secondary_textview_pulldown_style</item>
+    </style>
+    <!-- Update Secondary TextView -->
+    <style name="ActionBarSecondaryTextView_Update">
+        <item name="android:layout">@xml/ab_secondary_update</item>
+        <item name="android:textAppearance">@style/ab_secondary_textview_update_style</item>
+    </style>
+    <!-- Transaprent Secondary TextView -->
+    <style name="ActionBarSecondaryTextView_Transparent">
+        <item name="android:layout">@xml/ab_secondary_def</item>
+        <item name="android:textAppearance">@style/ab_secondary_textview_transparent_style</item>
+    </style>
+    <!-- Transaprent Secondary TextView -->
+    <style name="ActionBarSecondaryTextView_Automotive">
+        <item name="android:layout">@xml/ab_secondary_automotive</item>
+        <item name="android:textAppearance">@style/automotive_title_secondary_m</item>
+    </style>
+
+
+    <!-- ActionBarImageView Default Mode: align the vertical center of the parent -->
+    <style name="ActionBarImageView_AlignWithParentVerticalCenter">
+        <item name="android:layout">@xml/ab_arrow_vertical_center</item>
+    </style>
+    <!-- ActionBarImageView Follow baseline Mode: follow the baseline of the textView -->
+    <style name="ActionBarImageView_FollowWithTextViewBaseline">
+        <item name="android:layout">@xml/ab_arrow_follow_baseline</item>
+    </style>
+    <!-- ActionBarImageView Follow baseline  Automotive Mode: follow the baseline of the textView -->
+    <style name="ActionBarImageView_FollowWithTextViewBaselineAutomotive">
+        <item name="android:layout">@xml/ab_arrow_follow_baseline_automotive</item>
+    </style>
+    <!-- ActionBarImageView Follow baseline Mode: Before the TextView -->
+    <style name="ActionBarImageView_BeforeTextViewBaseline">
+        <item name="android:layout">@xml/ab_before_textview_baseline</item>
+    </style>
+    <style name="Widget.HTCDeviceDefault.ActionButton.Overflow" parent="@android:Widget.DeviceDefault.ActionButton.Overflow">
+        <item name = "android:src">@drawable/icon_btn_menu_dark</item>
+    </style>
+</resources>

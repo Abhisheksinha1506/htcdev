@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<!-- Copyright (C) 2012 HTC Corp. All Rights Reserved. -->
+
+<!-- For HTC defined color values -->
+<resources>
+    <color name="dark_shadow">#1a1a1a</color>
+    <color name="light_shadow">@android:color/white</color>
+    <color name="ap_background_color">#ffdfdfdf</color>
+    <color name="dark_ap_background_color">#ff161616</color>
+    <!-- Common Multiply Color -->
+    <color name="multiply_color">#ff33b5e5</color>
+    <color name="multiply_opacity_color">#6833b5e5</color>
+    <!-- Common Color defined for Sense45 Guildline1.5 -->
+    <color name="light_expand_list_color">#ffdfdfdf</color>
+    <color name="dark_expand_list_color">#ff282828</color>
+    <color name="all_hyperlink_color">#ff0066cc</color>
+    <color name="overlay_color">#ff33b5e5</color>
+    <color name="light_primaryfont_color">#ff2c2e2f</color>
+	<color name="light_primaryfont_disable_color">#682c2e2f</color>
+    <color name="light_secondaryfont_color">#888888</color>
+    <color name="light_secondaryfont_disable_color">#68888888</color>
+    <color name="dark_primaryfont_color">#ffffffff</color>
+	<color name="dark_primaryfont_disable_color">#68ffffff</color>
+    <color name="dark_secondaryfont_color">#888888</color>
+    <color name="dark_secondaryfont_disable_color">#68888888</color>
+    <color name="list_item_bg_center_color">#eeeeee</color>
+    <color name="list_item_bg_top_color">#eeeeee</color>
+    <color name="list_item_bg_bottom_color">#eeeeee</color>
+    <color name="dark_list_item_bg_center_color">#010101</color>
+    <color name="dark_list_item_bg_top_color">#010101</color>
+    <color name="dark_list_item_bg_bottom_color">#010101</color>
+    <color name="highlight_color">#ed1c24</color>
+    <!-- Common Color defined for Sense40 GuideLine3.5-->
+    <color name="text_selection_opacity_color">#cc33b5e5</color>
+    <color name="text_selection_color">#33b5e5</color>
+    <!-- For Progress/SeekBar -->
+    <color name="progress_track_start_color">#dbdbdb</color>
+    <color name="progress_track_center_color">#b6b6b6</color>
+    <color name="progress_track_end_color">#474b4d</color>
+    <color name="progress_fill_start_color">#1596c6</color>
+    <color name="progress_fill_center_color">#33b5e5</color>
+    <color name="progress_fill_end_color">#2b9ac3</color>
+    <color name="light_separatorfont_color">#5d5d5d</color>
+    <color name="tabfont_color">#bababa</color>
+</resources>

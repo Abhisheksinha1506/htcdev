@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <style name="SkinColorStyle">
+        <!-- skinable attribute -->
+        <item name="multiply_color">@color/multiply_color</item>
+        <!-- skinable attribute -->
+        <item name="overlay_color">@color/overlay_color</item>
+    </style>
+
+</resources>

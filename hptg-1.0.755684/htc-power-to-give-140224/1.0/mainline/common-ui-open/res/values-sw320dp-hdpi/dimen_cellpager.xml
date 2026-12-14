@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- These resources are used by CellPager,CellLayout,CellItem (WVGA_L) -->
+    <dimen name="cellpager_gap">10px</dimen>
+    <dimen name="cellpager_overscroll_gap">70px</dimen> <!-- Portrait ActionBar height(Contact with Lee.PR) -->
+    <dimen name="cellitem_avatar">56px</dimen>
+</resources>

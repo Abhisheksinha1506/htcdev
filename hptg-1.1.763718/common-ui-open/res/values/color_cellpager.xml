@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+ 	<color name="cellpaer_item_stroke_top">#ff505050</color>
+	<color name="cellpaer_item_stroke_left_bottom_right">#ff222222</color>
+	<color name="cellpaer_item_drop_shadow">#7f000000</color>
+        <color name="cellitem_avatar_stroke">#ffbfbfbf</color>
+</resources>

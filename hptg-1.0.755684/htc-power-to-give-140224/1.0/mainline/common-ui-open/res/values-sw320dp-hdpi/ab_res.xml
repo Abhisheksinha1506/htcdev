@@ -1,0 +1,5 @@
+<resources>
+    <dimen name="ab_height">70px</dimen>
+    <dimen name="ab_automotive_height">70px</dimen>
+    <dimen name="ab_margin_for_footer">96px</dimen>
+</resources>

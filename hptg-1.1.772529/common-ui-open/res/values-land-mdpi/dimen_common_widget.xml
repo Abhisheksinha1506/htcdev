@@ -1,0 +1,29 @@
+<resources>
+	<dimen name="common_widget_4x4_width">440px</dimen>
+	<dimen name="common_widget_4x4_height">452px</dimen>
+	<dimen name="common_widget_4x4_marginLeft">20px</dimen>		
+	<dimen name="common_widget_4x4_marginTop">20px</dimen>
+	
+	<dimen name="common_widget_4x4_headerheight">50px</dimen>
+	
+	<dimen name="common_widget_4x4_footerheight">21px</dimen>
+	<dimen name="common_widget_4x4_footersmallheight">11px</dimen>	
+
+	<dimen name="common_widget_actionbarheight">65px</dimen>
+	<dimen name="common_widget_actionbarwidth">182px</dimen>
+	<dimen name="common_widget_4x4_actionbarmarginTop">429px</dimen>
+	<dimen name="common_widget_4x4_actionbarmarginLeft">150px</dimen>
+
+	<dimen name="common_widget_4x2_width">440px</dimen>
+	<dimen name="common_widget_4x2_height">204px</dimen>
+	<dimen name="common_widget_4x2_marginLeft">20px</dimen>		
+	<dimen name="common_widget_4x2_marginTop">20px</dimen>
+	<dimen name="common_widget_4x2_headerheight">50px</dimen>
+
+	<dimen name="common_widget_4x1_width">440px</dimen>
+	<dimen name="common_widget_4x1_height">90px</dimen>
+	<dimen name="common_widget_4x1_marginLeft">20px</dimen>		
+	<dimen name="common_widget_4x1_marginTop">10px</dimen>
+	<dimen name="common_widget_4x1_headerheight">60px</dimen>
+
+</resources>

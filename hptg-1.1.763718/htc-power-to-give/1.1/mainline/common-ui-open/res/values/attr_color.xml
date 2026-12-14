@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<resources>
+
+    <declare-styleable name="SkinColor">
+        <attr name="multiply_color" format="color"/>
+        <attr name="overlay_color" format="color"/>
+    </declare-styleable>
+
+    <attr name="textColorAutomotiveTitlePrimary" format="reference|color"/>
+    <attr name="textColorAutomotiveTitleSecondary" format="reference|color"/>
+    <attr name="textColorButtonPrimaryColorDark" format="reference|color"/>
+    <attr name="textColorSeparatorPrimaryDark" format="reference|color"/>
+    <attr name="textColorTogglePrimaryDark" format="reference|color"/>
+    <attr name="textColorButtonPrimary" format="reference|color"/>
+    <attr name="textColorLabelOff" format="reference|color"/>
+    <attr name="textColorLabelOn" format="reference|color"/>
+    <attr name="textColorSeparatorPrimary" format="reference|color"/>
+    <attr name="textColorTitlePrimary" format="reference|color"/>
+    <attr name="textColorTitleSecondary" format="reference|color"/>
+    <attr name="textColorTogglePrimary" format="reference|color"/>
+
+</resources>

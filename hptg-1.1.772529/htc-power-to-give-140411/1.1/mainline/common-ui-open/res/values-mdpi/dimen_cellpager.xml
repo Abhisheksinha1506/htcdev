@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+   <dimen name="cellpager_gap">5px</dimen>
+   <dimen name="pull_down_offset">27px</dimen>
+   <dimen name="cellpager_frame_width">2px</dimen>
+   <dimen name="cellpager_shawdow_height">4px</dimen>
+</resources>

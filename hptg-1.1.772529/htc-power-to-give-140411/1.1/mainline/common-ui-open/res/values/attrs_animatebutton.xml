@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <declare-styleable name="HtcAnimationButtonMode">
+        <attr name="backgroundMode">
+            <enum name="light" value="0" />
+            <enum name="dark" value="1" />
+            <enum name="automotiveDark" value="2" />
+            <enum name="automotiveLight" value="3" />
+            <!-- For HtcAutoCompleteTextView and HtcEditText-->
+            <enum name="lightFull" value="4" />
+            <!-- For HtcToggleButton in separators -->
+            <enum name="smallLight" value="5" />
+        </attr>
+
+        <attr name="extAnimationMode">
+            <!-- no entend animation -->
+            <flag name="none" value="0x0000" />
+            <!-- disable rim multiply -->
+            <flag name="noRimMultiply" value="0x0001" />
+        </attr>
+    </declare-styleable>
+
+    <declare-styleable name="HtcCompoundButtonMode">
+        <attr name="isContentMultiply" format="boolean"/>
+        <attr name="hasOnState" format="boolean"/>
+    </declare-styleable>
+
+    <!-- This style does not be used any more -->
+    <declare-styleable name="HtcStarButtonMode">
+        <attr name="isSmall" format="boolean"/>
+    </declare-styleable>
+
+    <!-- Just for HtcProgressButton  -->
+    <declare-styleable name="HtcProgressButtonMode">
+        <attr name="buttonSize">
+            <enum name="small" value="0" />
+            <enum name="middle" value="1" />
+        </attr>
+    </declare-styleable>
+</resources>

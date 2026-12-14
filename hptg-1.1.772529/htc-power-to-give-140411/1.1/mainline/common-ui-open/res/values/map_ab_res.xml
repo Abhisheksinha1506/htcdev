@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <fraction name="ab_item_width_percent">14.7%</fraction>
+    <fraction name="ab_automotive_item_width_percent">20%</fraction>
+    		
+	<item name="ab_primary_textview_marginTop" type="dimen">@dimen/leading</item>
+    <item name="ab_primary_textview_style" type="style">@style/title_primary_m</item>
+	
+	<item name="ab_primary_textview_pulldown_marginTop" type="dimen">@dimen/margin_s</item>
+    <item name="ab_primary_textview_pulldown_style" type="style">@style/info_primary_xl</item>
+
+	<item name="ab_secondary_textview_marginBottom" type="dimen">@dimen/margin_xs</item>
+    <item name="ab_secondary_textview_style" type="style">@style/title_secondary_m</item>
+	
+	<item name="ab_secondary_textview_pulldown_marginBottom" type="dimen">@dimen/margin_s</item>
+    <item name="ab_secondary_textview_pulldown_style" type="style">@style/info_primary_l</item>
+
+    <item name="ab_secondary_textview_update_marginBottom" type="dimen">@dimen/margin_xs</item>
+    <item name="ab_secondary_textview_update_style" type="style">@style/info_primary_xl</item>
+
+    <item name="ab_secondary_textview_transparent_style" type="style">@style/info_primary_s</item>
+</resources>

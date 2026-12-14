@@ -1,0 +1,375 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- This file is part of BOINC. http://boinc.berkeley.edu Copyright (C) 2012 University of California  BOINC is free software; you can redistribute it and/or modify it under the terms of the GNU Lesser General Public License as published by the Free Software Foundation, either version 3 of the License, or (at your option) any later version.  BOINC is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the GNU Lesser General Public License for more details.  You should have received a copy of the GNU Lesser General Public License along with BOINC.  If not, see <http://www.gnu.org/licenses/>. -->
+<resources>
+<!-- Do not translate -->
+	<!--<string name="app_name">HTC Power To Give</string>-->
+<!-- Do not translate -->
+	<!--<string name="app_name_in_launcher">Power To Give</string>-->
+
+<!-- generic. used by multiple Activities/tabs -->
+    <string name="generic_loading">Ladataan! Odota...</string><!--Loading! Please wait&#8230;-->
+
+<!-- attach project -->
+<!-- project list -->
+    <string name="attachproject_list_header">Valitse projekti</string><!--Choose a project-->
+    <string name="attachproject_list_manual_button">Lisää projekti URL-osoitteella</string><!--Add project by URL-->
+    <string name="attachproject_list_manual_dialog_title">Syötä projektin URL-osoite</string><!--Enter project URL-->
+    <string name="attachproject_list_manual_dialog_button">Lisää projekti</string><!--Add project-->
+    <string name="attachproject_list_manual_no_url">Syötä projektin URL-osoite</string><!--Please enter project URL-->
+    <string name="attachproject_list_acctmgr_button">Lisää tilivalvoja</string><!--Add account manager-->
+    <string name="attachproject_list_no_internet">Ei Internet-yhteyttä</string><!--No Internet connection-->
+
+<!-- project login -->
+    <string name="attachproject_login_loading">Otetaan yhteyttä projektipalvelimeen...</string><!--Contacting project server&#8230;-->
+    <string name="attachproject_login_image_description">Projektilogo.</string><!--Project logo.-->
+    <string name="attachproject_login_header_general_area">Yleinen alue:</string><!--General area:-->
+    <string name="attachproject_login_header_specific_area">Määritetty alue:</string><!--Specific area:-->
+    <string name="attachproject_login_header_description">Kuvaus</string><!--Description-->
+    <string name="attachproject_login_header_categories">Luokat</string><!--Categories-->
+    <string name="attachproject_login_header_home">Alkunäyttö:</string><!--Home:-->
+    <string name="attachproject_login_header_url">Verkkosivusto:</string><!--Website:-->
+    <string name="attachproject_login_header_platform">Android:</string><!--Android:-->
+    <string name="attachproject_login_platform_supported">Tämä projekti tukee laitetyyppiä</string><!--Device type is supported by this project-->
+    <string name="attachproject_login_platform_not_supported">Tämä projekti ei tue laitetta</string><!--Device is not supported by this project-->
+    <string name="attachproject_login_category_terms_of_use">Käyttöehdot kohteelle</string><!--Terms of use for-->
+    <string name="attachproject_login_accept_terms_of_use">Luomalla tilin tällä projektilla hyväksyt edellä olevat ehdot.</string><!--By creating an account with this project, you accept the terms of use as shown above.-->
+    <string name="attachproject_login_category_login">Kirjaudu sisään olemassa olevalla tilillä</string><!--Sign in with existing account-->
+    <string name="attachproject_login_header_id_email">Sähköposti</string><!--Email-->
+    <string name="attachproject_login_header_id_name">Nimi</string><!--Name-->
+    <string name="attachproject_login_header_id_username">Käyttäjänimi</string><!--Username-->
+    <string name="attachproject_login_header_pwd">Salasana</string><!--Password-->
+<!-- ex. New to Einstein project?-->
+    <string name="attachproject_login_category_creation">Uusi kohteessa</string><!--New to -->
+    <string name="attachproject_login_header_creation_enabled">Rekisteröi tili osallistuaksesi:</string><!--Register an account to participate:-->
+    <string name="attachproject_login_header_creation_client_disabled">Käy projektin verkkosivustolla tilin luomista varten:</string><!--Visit project website to create an account:-->
+    <string name="attachproject_login_header_creation_disabled">Projekti ei tällä hetkellä salli uusien tilien tekemistä!</string><!--Project does currently not allow creation of new accounts!-->
+    <string name="attachproject_login_button_registration">Rekisteröi</string><!--Register-->
+    <string name="attachproject_login_button_login">Kirjaudu sisään</string><!--Sign in-->
+    <string name="attachproject_login_button_forgotpw">Salasana unohtunut</string><!--Forgot Password-->
+    <string name="attachproject_login_error_toast">Yhteydenotto projektiin epäonnistui!</string><!--Contacting project failed!-->
+    <string name="attachproject_login_attached">Liitetty</string><!--Attached-->
+<!-- project registration -->
+<!-- ex. Account registration for Einstein project?-->
+    <string name="attachproject_registration_header">Tilirekisteröinti kohteelle</string><!--Account registration for -->
+    <string name="attachproject_registration_header_url">Projekti</string><!--Project-->
+    <string name="attachproject_registration_header_email">Sähköposti</string><!--Email-->
+    <string name="attachproject_registration_header_username">Nimi</string><!--Name-->
+    <string name="attachproject_registration_header_teamname">Ryhmä</string><!--Team-->
+    <string name="attachproject_registration_header_pwd">Salasana</string><!--Password-->
+<!-- Retype password -->
+    <string name="attachproject_registration_header_pwd_confirm">Kirjoita uudelleen</string><!--Retype-->
+<!-- Create account -->
+    <string name="attachproject_registration_button">Luo</string><!--Create-->
+<!-- account manager -->
+    <string name="attachproject_acctmgr_header">Lisää tilivalvoja</string><!--Add account manager-->
+    <string name="attachproject_acctmgr_header_url">URL</string><!--URL-->
+    <string name="attachproject_acctmgr_header_name">Käyttäjä</string><!--User-->
+    <string name="attachproject_acctmgr_header_pwd">Salasana</string><!--Password-->
+    <string name="attachproject_acctmgr_header_pwd_confirm">Kirjoita uudelleen</string><!--Retype-->
+    <string name="attachproject_acctmgr_button">Lisää</string><!--Add-->
+<!-- error strings -->
+    <string name="attachproject_error_wrong_name">Käyttäjää ei löytynyt</string><!--User not found-->
+    <string name="attachproject_error_short_pwd">Salasana liian lyhyt</string><!--Password too short-->
+    <string name="attachproject_error_no_internet">Yhteysvirhe</string><!--Connection failure-->
+    <string name="attachproject_error_pwd_no_match">Salasanat eivät vastaa toisiaan</string><!--Passwords do not match-->
+    <string name="attachproject_error_no_url">Syötä URL-osoite</string><!--Please enter URL-->
+    <string name="attachproject_error_no_email">Syötä sähköpostiosoite</string><!--Please enter Email address-->
+    <string name="attachproject_error_no_pwd">Syötä salasana</string><!--Please enter a password-->
+    <string name="attachproject_error_no_name">Syötä käyttäjänimi</string><!--Please enter user name-->
+    <string name="attachproject_error_unknown">epäonnistui</string><!--failed-->
+    <string name="attachproject_error_bad_username">Käyttäjänimi hylättiin</string><!--User name refused-->
+    <string name="attachproject_error_email_in_use">Sähköposti on jo käytössä</string><!--Email is already in use-->
+    <string name="attachproject_error_project_down">Projekti on offline-tilassa</string><!--Project is offline-->
+    <string name="attachproject_error_email_bad_syntax">Sähköposti hylättiin</string><!--Email refused-->
+    <string name="attachproject_error_bad_pwd">Salasana hylättiin</string><!--Password refused-->
+    <string name="attachproject_error_creation_disabled">Tilin luonti on poistettu käytöstä tässä projektissa</string><!--Account creation is disabled on this project-->
+    <string name="attachproject_error_invalid_url">URL-osoite ei kelpaa</string><!--Invalid URL-->
+<!-- working activity -->
+    <string name="attachproject_working_back_button">Takaisin</string><!--Back-->
+    <string name="attachproject_working_finish_button">Suorita loppuun</string><!--Finish-->
+    <string name="attachproject_working_check_desc">Onnistui</string><!--Successful-->
+    <string name="attachproject_working_failed_desc">Epäonnistui</string><!--Failed-->
+    <string name="attachproject_working_ongoing">&#8230;</string>
+    <string name="attachproject_working_finished">.</string>
+    <string name="attachproject_working_description">:</string>
+    <string name="attachproject_working_connect">Yhdistä</string><!--Connect-->
+    <string name="attachproject_working_verify">Vahvista tili</string><!--Verify account-->
+    <string name="attachproject_working_register">Rekisteröi tili</string><!--Register account-->
+    <string name="attachproject_working_login">Kirjaudu sisään</string><!--Log in-->
+    <string name="attachproject_working_acctmgr">Lisää tilivalvoja</string><!--Add account manager-->
+    <string name="attachproject_working_acctmgr_sync">Synkronoi</string><!--Synchronize-->
+
+<!-- tab names -->
+    <string name="tab_status">Tila</string><!--Status-->
+    <string name="tab_projects">Projektit</string><!--Projects-->
+    <string name="tab_tasks">Tehtävät</string><!--Tasks-->
+    <string name="tab_transfers">Siirrot</string><!--Transfers-->
+    <string name="tab_preferences">Asetukset</string><!--Preferences-->
+    <string name="tab_notices">Huomautukset</string><!--Notices-->
+    <string name="tab_desc">Navigointi</string><!--Navigation-->
+
+<!-- status strings -->
+    <string name="status_running">Lasketaan</string><!--Computing-->
+    <string name="status_running_long">Kiitos osallistumisesta.</string><!--Thank you for participating.-->
+    <string name="status_paused">Keskeytetty</string><!--Suspended-->
+    <string name="status_idle">Ei mitään tehtävää</string><!--Nothing to do-->
+    <string name="status_idle_long">Odotetaan tehtäviä...</string><!--Waiting for tasks&#8230;-->
+    <string name="status_computing_disabled">Keskeytetty</string><!--Suspended-->
+    <string name="status_computing_disabled_long">Jatka verkon käyttöä ja laskentaa painamalla toista.</string><!--Press play to resume network and computation.-->
+    <string name="status_launching">Käynnistetään...</string><!--Starting&#8230;-->
+    <string name="status_noproject">Valitse projekti johon osallistua.</string><!--Choose a project to participate in.-->
+    <string name="status_closing">Suljetaan...</string><!--Closing&#8230;-->
+    <string name="status_benchmarking">Mitataan suorituskykyä...</string><!--Benchmarking&#8230;-->
+    <string name="status_image_description">projektikuva</string><!--project image-->
+    <string name="status_task_paused">Tehtävä keskeytetty.</string><!--Tasks suspended.-->
+    <string name="status_task_idle">Ei mitään tehtävää.</string><!--Nothing to do.-->
+    <string name="status_task_computing_disabled">Tehtävä keskeytetty.</string><!--Tasks suspended.-->
+    
+<!-- preferences tab strings -->
+    <string name="prefs_loading">Luetaan asetuksia...</string><!--Reading preferences&#8230;-->
+    <string name="prefs_submit_button">Tallenna</string><!--Save-->
+    <string name="prefs_dialog_title">Syötä uusi arvo</string><!--Enter new value-->
+    <string name="prefs_dialog_title_selection">Valitse</string><!--Select-->
+    <string name="prefs_category_general">Yleinen</string><!--General-->
+    <string name="prefs_category_network">Verkko</string><!--Network-->
+    <string name="prefs_category_power">Virta</string><!--Power-->
+    <string name="prefs_category_cpu">Suoritin</string><!--CPU-->
+    <string name="prefs_category_storage">Tallennustila</string><!--Storage-->
+    <string name="prefs_category_memory">Muisti</string><!--Memory-->
+    <string name="prefs_category_debug">Testaa</string><!--Debug-->
+    <string name="prefs_show_advanced_header">Näytä edistyneet asetukset ja ohjaimet...</string><!--Show advanced preferences and controls&#8230;-->
+    <string name="prefs_suspend_when_screen_on">Keskeytä laskenta, kun näyttö on päällä</string><!--Pause computation when screen is on-->
+	<string name="prefs_stationary_device_mode_header">Paikallaan oleva laitetila</string><!--Stationary device mode-->
+	<string name="prefs_stationary_device_mode_description">Mahdollistaa laskennan riippumatta virta-asetuksista. Ota käyttöön vain, jos laitteessa ei ole akkua.</string><!--Allows computation regardless of Power preferences. Only enable if device does not have a battery.-->
+    <string name="prefs_power_source_header">Virtalähteet laskennalle</string><!--Power sources for computation-->
+<!-- Not translate HTC Power To Give -->
+    <string name="prefs_power_source_description">Valitsee virtalähteet, joita HTC Power To Give voi käyttää laskennassa.</string><!--Selects power sources HTC Power To Give is allowed to use for computation.-->
+    <string name="prefs_power_source_ac">Pistorasia</string><!--Wall socket-->
+    <string name="prefs_power_source_usb">USB-liitin</string><!--USB connection-->
+    <string name="prefs_power_source_wireless">Langaton laturi</string><!--Wireless charger-->
+    <string name="prefs_power_source_battery">Akku</string><!--Battery-->
+    <string name="battery_charge_min_pct_header">Akun minimivaraus</string><!--Min. battery level-->
+<!-- Not translate HTC Power To Give -->
+    <string name="battery_charge_min_pct_description">HTC Power To Give keskeyttää laskennan määritetyn akun varaustason alapuolella.</string><!--HTC Power To Give suspends computation below defined battery charge level.-->
+    <string name="battery_temperature_max_header">Akun enimmäislämpötila</string><!--Max. battery temperature-->
+<!-- Not translate HTC Power To Give -->
+    <string name="battery_temperature_max_description">HTC Power To Give keskeyttää laskennan määritetyn akun lämpötilan yläpuolella. Tämän arvon muuttamista ei suositella.</string><!--HTC Power To Give suspends computation above defined battery temperature. It is not recommended to change this value.-->
+    <string name="prefs_disk_max_pct_header">Käytetyn tallennustilan enimmäismäärä</string><!--Max. used storage space-->
+<!-- Not translate HTC Power To Give -->
+    <string name="prefs_disk_max_pct_description">Kuinka monta prosenttia laitteen tallennustilasta HTC Power To Give saa käyttää?</string><!--How many percent of your device\'s storage space is HTC Power To Give allowed to use?-->
+    <string name="prefs_disk_min_free_gb_header">Tallennustilan minimimäärä</string><!--Min. spare storage-->
+    <string name="prefs_disk_min_free_gb_description">Kuinka paljon laitteen tallennustilasta pysyy vapaana?</string><!--How much of your device\'s storage space shall stay free?-->
+    <string name="prefs_disk_access_interval_header">Käyttöväli</string><!--Access interval-->
+    <string name="prefs_disk_access_interval_description">Ehdottaa väliä levyn käyttöjen välillä</string><!--Suggests an interval between disk accesses-->
+    <string name="prefs_network_daily_xfer_limit_mb_header">Päivittäinen siirtoraja</string><!--Daily transfer limit-->
+<!-- Not translate HTC Power To Give -->
+    <string name="prefs_network_daily_xfer_limit_mb_description">Rajoittaa päivittäistä dataliikennettä, jonka HTC Power To Give aiheuttaa.</string><!--Limits the daily data traffic caused by HTC Power To Give.-->
+    <string name="prefs_network_wifi_only_header">Siirrä tehtävät vain WiFi-yhteydellä</string><!--Transfer tasks on WiFi only-->
+    <string name="prefs_autostart_header">Automaattinen käynnistys</string><!--Autostart-->
+    <string name="prefs_show_notification_header">Näytä ilmoitus keskeytettynä</string><!--Show notification when suspended-->
+    <string name="prefs_cpu_number_cpus_header">Käytetyt suoritinytimet</string><!--Used CPU cores-->
+<!-- Not translate HTC Power To Give -->
+    <string name="prefs_cpu_number_cpus_description">Rajoittaa HTC Power To Give -laskentaan käytettyjen suoritinytimien määrää.</string><!--Limits the number of CPU cores HTC Power To Give uses for computation.-->
+    <string name="prefs_cpu_other_load_suspension_header">Pysäytä, kun suoritinkäyttö on yli</string><!--Pause at CPU usage above-->
+<!-- Not translate HTC Power To Give -->
+    <string name="prefs_cpu_other_load_suspension_description">Määrittää, milloin HTC Power To Give pysäyttää laskennan muiden sovellusten suoritinkäytön takia.</string><!--Determines when HTC Power To Give pauses computation due to other app\'s CPU usage.-->
+    <string name="prefs_cpu_time_max_header">Suoritinrajoitus</string><!--CPU limit-->
+<!-- Not translate HTC Power To Give -->
+    <string name="prefs_cpu_time_max_description">Rajoittaa HTC Power To Give -laskentaan käytetyn suoritinajan määrää.</string><!--Limits the CPU time HTC Power To Give uses for computation.-->
+    <string name="prefs_memory_max_idle_header">RAM-rajoitus</string><!--RAM limit-->
+    <string name="prefs_memory_max_idle_description">Rajoittaa RAM-muistin määrää, jonka tehtävät saavat varata.</string><!--Limits the amount of RAM tasks are allowed to occupy.-->
+<!-- Do not translate -->
+	<!--<string name="prefs_client_log_flags_header">HTC Power To Give Client log flags</string>-->
+<!-- Do not translate -->
+	<!--<string name="prefs_gui_log_level_header">GUI log level</string>-->
+<!-- Do not translate -->
+	<!--<string name="prefs_gui_log_level_description">Specifies verbosity of GUI log messages.</string>-->
+<!-- Do not translate -->
+	<!--<string name="prefs_unit_mb">MB</string>-->
+<!-- Do not translate -->
+	<!--<string name="prefs_unit_gb">GB</string>-->
+<!-- Do not translate -->
+	<!--<string name="prefs_unit_pct">%</string>-->
+<!-- Do not translate -->
+	<!--<string name="prefs_unit_celcius">&#0176;C</string>-->
+<!-- seconds -->
+    <string name="prefs_unit_seconds">s</string><!--s-->
+    <string name="prefs_romaing_option_alert">Lisämaksuja saatetaan veloittaa datasopimuksen mukaan.</string><!--Additional charges may apply per data plan.-->
+<!-- preferences confirm dialog -->
+    <string name="prefs_confirm_uncheck_wifi_only_title">Datamaksuvaroitus</string><!--Data fee warning-->
+    <string name="prefs_confirm_uncheck_wifi_only_message">Tämän palvelun käyttö mobiiliverkon yhteydellä voi aiheuttaa lisämaksuja langattoman yhteyden tarjoajalta, jos sinulla ei ole rajatonta dataliittymää. Haluatko jatkaa?</string><!--Using this service over your mobile network connection may result in additional fees from your wireless provider if you do not have an unlimited data plan. Do you want to continue?-->
+
+<!-- projects tab strings -->
+    <string name="projects_loading">Luetaan projekteja...</string><!--Reading projects&#8230;-->
+    <string name="projects_add">Lisää projekti</string><!--Add project-->
+    <string name="projects_icon">Projektikuvake</string><!--Project icon-->
+    <string name="projects_credits_header">Luotto:</string><!--Credit:-->
+    <string name="projects_credits_host_header">(tällä laitteella)</string><!--(on this device)-->
+    <string name="projects_credits_user_header">(yhteensä)</string><!--(total)-->
+<!-- project status strings -->
+    <string name="projects_status_suspendedviagui">Käyttäjän keskeyttämä</string><!--Suspended by user-->
+    <string name="projects_status_dontrequestmorework">Ei hae uusia tehtäviä</string><!--Won\'t get new tasks-->
+    <string name="projects_status_ended">Projekti loppunut - poista painamalla OK</string><!--Project ended -/ OK to remove-->
+    <string name="projects_status_detachwhendone">Poistetaan kun tehtävät on suoritettu</string><!--Will remove when tasks done-->
+    <string name="projects_status_schedrpcpending">Aikataulupyyntö odottaa</string><!--Scheduler request pending-->
+    <string name="projects_status_schedrpcinprogress">Aikataulupyyntö käynnissä</string><!--Scheduler request in progress-->
+    <string name="projects_status_trickleuppending">Ponnahdusviesti odottaa</string><!--Trickle up message pending-->
+    <string name="projects_status_backoff">Tiedonsiirto ajastettu:</string><!--Communication scheduled in:-->
+<!-- project controls -->
+    <string name="projects_control_dialog_title">Projektikomennot:</string><!--Project commands:-->
+    <string name="projects_control_visit_website">Siirry sivustoon</string><!--Visit website-->
+    <string name="projects_control_update">Päivitä</string><!--Update-->
+    <string name="projects_control_remove">Poista</string><!--Remove-->
+    <string name="projects_control_suspend">Keskeytä</string><!--Suspend-->
+    <string name="projects_control_resume">Jatka</string><!--Resume-->
+    <string name="projects_control_nonewtasks">Ei uusia tehtäviä</string><!--No new tasks-->
+    <string name="projects_control_allownewtasks">Salli uudet tehtävät</string><!--Allow new tasks-->
+    <string name="projects_control_reset">Nollaa</string><!--Reset-->
+    <string name="projects_control_dialog_title_acctmgr">Salli hallintakomennot:</string><!--Account manager commands:-->
+    <string name="projects_control_sync_acctmgr">Synkronoi</string><!--Synchronize-->
+    <string name="projects_control_remove_acctmgr">Poista käytöstä</string><!--Disable-->
+<!-- project confirm dialog -->
+    <string name="projects_confirm_detach_title">Poistetaanko projekti?</string><!--Remove project?-->
+<!-- Not translate HTC Power To Give -->
+    <string name="projects_confirm_detach_message">Haluatko varmasti poistaa %1$s:n HTC Power to Give -sovelluksesta?</string><!--Are you sure you want to remove %1$s from HTC Power To Give?-->
+    <string name="projects_confirm_detach_confirm">Poista</string><!--Remove-->
+    <string name="projects_confirm_reset_title">Nollaa projekti</string><!--Reset project-->
+    <string name="projects_confirm_reset_message">Haluatko varmasti nollata kohteen %1$s\?</string><!--Are you sure you want to reset %1$s\?-->
+    <string name="projects_confirm_reset_confirm">Nollaa</string><!--Reset-->
+    <string name="projects_confirm_remove_acctmgr_title">Poista tilihallinta käytöstä</string><!--Disable account manager-->
+    <string name="projects_confirm_remove_acctmgr_message">Haluatko varmasti lakata käyttämästä kohdetta %1$s\?</string><!--Are you sure you want to stop using %1$s\?-->
+    <string name="projects_confirm_remove_acctmgr_confirm">Poista käytöstä</string><!--Disable-->
+
+<!-- tasks tab strings -->
+    <string name="tasks_header_name">Tehtävän nimi:</string><!--Task Name:-->
+    <string name="tasks_header_elapsed_time">Kulunut aika:</string><!--Elapsed time:-->
+    <string name="tasks_header_project_paused">(keskeytetty)</string><!--(suspended)-->
+    <string name="tasks_header_deadline">Määräaika:</string><!--Deadline:-->
+    <string name="tasks_result_new">uusi</string><!--new-->
+    <string name="tasks_result_files_downloading">odotetaan latausta</string><!--waiting for download-->
+    <string name="tasks_result_files_downloaded">lataus valmis</string><!--download complete-->
+    <string name="tasks_result_compute_error">laskentavirhe</string><!--computation error-->
+    <string name="tasks_result_files_uploading">lähetetään</string><!--uploading-->
+    <string name="tasks_result_files_uploaded">lähettäminen valmis</string><!--upload complete-->
+    <string name="tasks_result_aborted">lopetettu</string><!--aborted-->
+    <string name="tasks_result_upload_failed">lähetys epäonnistui</string><!--upload failed-->
+    <string name="tasks_result_overdue">overdue</string>
+    <string name="tasks_active_uninitialized">valmis</string><!--ready-->
+    <string name="tasks_active_executing">käynnissä</string><!--running-->
+    <string name="tasks_active_suspended">keskeytetty</string><!--suspended-->
+    <string name="tasks_active_abort_pending">keskeytetään</string><!--suspending-->
+    <string name="tasks_active_quit_pending">keskeytetään</string><!--suspending-->
+    <string name="tasks_custom_suspended_via_gui">keskeytetty</string><!--suspended-->
+    <string name="tasks_custom_project_suspended_via_gui">projekti keskeytetty</string><!--project suspended-->
+    <string name="tasks_custom_ready_to_report">valmis raportoimaan</string><!--ready to report-->
+    <string name="tasks_cmd_pause_task">Pysäytä tehtävä</string><!--Pause Task-->
+    <string name="tasks_cmd_resume_task">Jatka tehtävää</string><!--Resume Task-->
+    <string name="tasks_cmd_delete_task">Poista tehtävä</string><!--Delete Task-->
+
+<!-- confirmation dialog -->
+    <string name="confirm_abort_task_title">Lopeta tehtävä?</string><!--Abort task?-->
+    <string name="confirm_abort_task_message">Lopeta tehtävä:</string><!--Abort task:-->
+    <string name="confirm_abort_task_confirm">Lopeta</string><!--Abort-->
+    <string name="confirm_cancel">Peruuta</string><!--Cancel-->
+    <string name="confirm_image_desc">Vahvistusikkuna</string><!--Confirmation dialog-->
+
+<!-- transfers tab strings -->
+    <string name="trans_loading">Luetaan siirtoja...</string><!--Reading transfers&#8230;-->
+    <string name="trans_upload">Lähetä</string><!--Upload-->
+    <string name="trans_download">Lataa</string><!--Download-->
+    <string name="trans_retryin">yritä uudelleen ajassa</string><!--retry in-->
+    <string name="trans_failed">epäonnistui</string><!--failed-->
+    <string name="trans_suspended">keskeytetty</string><!--suspended-->
+    <string name="trans_active">aktiivinen</string><!--active-->
+    <string name="trans_pending">odottaa</string><!--pending-->
+    <string name="trans_projectbackoff">projektin peruminen</string><!--project backoff-->
+    <string name="trans_header_name">Tiedosto:</string><!--File:-->
+    <string name="trans_control_retry">Yritä siirtoja uudelleen</string><!--Retry transfers-->
+    <string name="confirm_abort_trans_title">Lopeta siirto?</string><!--Abort transfer?-->
+    <string name="confirm_abort_trans_message">Lopeta tiedosto:</string><!--Abort File:-->
+    <string name="confirm_abort_trans_confirm">Lopeta</string><!--Abort-->
+
+<!-- notices tab strings -->
+    <string name="notices_loading">Luetaan huomautuksia...</string><!--Reading notices&#8230;-->
+
+<!-- eventlog tab strings -->
+    <string name="eventlog_loading">Luetaan lokiviestejä...</string><!--Loading log messages&#8230;-->
+<!-- Do not translate -->
+	<!--<string name="eventlog_client_header">Client Messages</string>-->
+<!-- Do not translate -->
+	<!--<string name="eventlog_gui_header">GUI Messages</string>-->
+    <string name="eventlog_copy_toast">Loki kopioitu leikepöydälle.</string><!--Log copied to clipboard.-->
+<!-- Not translate HTC Power To Give, Android -->
+    <string name="eventlog_email_subject">HTC Power To Give -tapahtumaloki Androidilla:</string><!--Event Log for HTC Power To Give on Android:-->
+
+<!-- suspend reasons -->
+    <string name="suspend_unknown">Laskenta keskeytetty.</string><!--Computation suspended.-->
+    <string name="suspend_batteries">Yhdistä laite laturiin laskennan jatkamista varten.</string><!--Connect your device to a charger to continue computing.-->
+    <string name="suspend_screen_on">Kytke näyttö pois päältä laskennan jatkamista varten.</string><!--Turn screen off to continue computing.-->
+    <string name="suspend_useractive">Käyttäjä on aktiivinen.</string><!--User is active.-->
+    <string name="suspend_tod">Laskenta-aika loppu.</string><!--Out of computation time-/frame.-->
+<!-- Not translate HTC Power To Give -->
+    <string name="suspend_bm">HTC Power To Give mittaa laitteesi suorituskykyä…</string><!--HTC Power To Give is benchmarking your device&#8230;-->
+    <string name="suspend_disksize">Levytila loppui.</string><!--Out of disk space.-->
+    <string name="suspend_cputhrottle">Ajastettu suoritinrajoitus.</string><!--Scheduled CPU throttle.-->
+    <string name="suspend_noinput">Ei viimeaikaisia käyttäjän toimia.</string><!--No recent user activity.-->
+    <string name="suspend_delay">Alustusviive.</string><!--Initialization delay.-->
+    <string name="suspend_exclusiveapp">Eksklusiivinen sovellus on käynnissä.</string><!--An exclusive app is running.-->
+    <string name="suspend_cpu">Toiset sovellukset ovat varanneet laitteesi.</string><!--Your device is busy with other apps.-->
+<!-- Not translate HTC Power To Give -->
+    <string name="suspend_network_quota">HTC Power To Give saavutti verkon siirtorajan.</string><!--HTC Power To Give reached network transfer limit.-->
+    <string name="suspend_os">Android pysäytti.</string><!--Stopped by Android.-->
+    <string name="suspend_wifi">Ei WiFi-yhteyttä.</string><!--Not connected to WiFi.-->
+    <string name="suspend_battery_charging">Akku on ladattava ennen laskennan jatkamista.</string><!--Battery needs to charge before resuming computation.-->
+    <string name="suspend_battery_charging_long">Laskenta jatkuu, kun akun lataus on %1$d%% (tällä hetkellä %2$d%%)</string><!--Computing will resume when battery charge reaches %1$d%% (currently %2$d%%)-->
+    <string name="suspend_battery_overheating">Odotetaan akun jäähtymistä</string><!--Waiting for battery to cool down-->
+    <string name="suspend_user_req">Jatketaan laskentaa...</string><!--Resuming computation&#8230;-->
+    <string name="suspend_network_user_req">manuaalisesti.</string><!--manually.-->
+
+<!-- rpc reasons -->
+    <string name="rpcreason_userreq">Pyyntö käyttäjältä</string><!--Requested by user-->
+    <string name="rpcreason_needwork">Hae töitä</string><!--To fetch work-->
+    <string name="rpcreason_resultsdue">Suoritettujen tehtävien raportointi</string><!--To report completed tasks-->
+    <string name="rpcreason_trickleup">Ponnahdusviestien lähettäminen</string><!--To send trickle-/up message-->
+    <string name="rpcreason_acctmgrreq">Pyyntö tilivalvojalta</string><!--Requested by account manager-->
+    <string name="rpcreason_init">Projektin alustaminen</string><!--Project initialization-->
+    <string name="rpcreason_projectreq">Pyyntö projektilta</string><!--Requested by project-->
+    <string name="rpcreason_unknown">Tuntematon syy</string><!--Unknown reason-->
+
+<!-- menu -->
+    <string name="menu_refresh">Päivitä</string><!--Refresh-->
+    <string name="menu_emailto">Lähetä sähköpostina</string><!--Send as Email-->
+    <string name="menu_copy">Kopioi leikepöydälle</string><!--Copy to Clipboard-->
+    <string name="menu_eventlog">Tapahtumaloki</string><!--Event Log-->
+    <string name="menu_exit">Poistu</string><!--Exit-->
+    <string name="menu_run_mode_disable">Keskeytä</string><!--Suspend-->
+    <string name="menu_run_mode_enable">Jatka</string><!--Resume-->
+    <string name="menu_about">Tietoja</string><!--About-->
+    <string name="menu_help">Ohje</string><!--Help-->
+
+<!-- about dialog -->
+    <string name="about_button">Palaa</string><!--Return-->
+    <string name="about_title">Tietoja</string><!--About-->
+<!-- Do not translate -->
+	<!--<string name="about_name">HTC Power To Give</string>-->
+    <string name="about_version">Versio</string><!--Version-->
+<!-- Not translate HTC Power To Give, BOINC -->
+    <string name="about_name_desc">HTC, HTC-logo ja HTC Power To Give ovat tavaramerkkejä, jotka omistaa HTC Corporation.\n\nHTC Power To Give on rakennettu BOINC (Berkeley Open Infrastructure for Network Computing) -järjestelmällä, joka on avoimen lähdekoodin ohjelmisto. Sen on kehittänyt University of California, Berkeley, USA rahoituksella, jonka on antanut National Science Foundation.</string><!--HTC, the HTC logo, and HTC Power To Give are trademarks of HTC Corporation.\n\nHTC Power To Give was built using BOINC (Berkeley Open Infrastructure for Network Computing), open source software developed at University of California, Berkeley, USA with funding from the National Science Foundation.-->
+    <string name="about_copyright">Copyright \u00A9 2014 HTC Corporation. Kaikki oikeudet pidätetään.</string><!--Copyright \u00A9 2014 HTC Corporation. All Rights Reserved.-->
+    
+<!-- welcome -->
+    <string name="welcome_title">Tervetuloa</string><!--Welcome-->
+<!-- Not translate HTC Power To Give, Web Url -->
+    <string name="welcome_message">Tervetuloa HTC Power To Give -sovellukseen. Olet nyt osa maailman suurinta vapaaehtoista jaettua laskentaverkkoa. \n\nOsallistumalla HTC Power To Give -sovellukseen teet jotakin upeaa. \n\nTämä sovellus jakaa ylimääräisen laskentatehon projekteille ympäri maailmaa, mukaan lukien tieteellisiä, ympäristöllisiä ja lääketieteellisiä tutkimuksia, jotka voivat vaikuttaa merkittävästi meidän kaikkien tulevaisuuteen. \n\nSinun tarvitsee vain valita, mitä projekteja haluat tukea ja rekisteröityä niihin. Kun puhelimesi on ladattu täyteen ja käyttää WiFi-yhteyttä, se vastaanottaa pieniä osia suurista tutkimusprojekteista, työskentelee niiden parissa ja lähettää ne takaisin. \n\nSeuraamalla HTC:n kanavien uusimpia uutisia, voit pysyä ajan tasalla uusimmista uutisista, löytää uusia HTC Power To Give -alustan projekteja ja nähdä tutkimuksen upean edistymisen, joka on mahdollista yhteisen osallistumisemme ansiosta. \n\nJoten kytke laitteesi ja osallistu tulevaisuuteen.\n\nVoit katsoa lisätietoja osoitteesta <a href="http://www.htc.com/ptg">www.htc.com/ptg/</a>.</string><!--Welcome to the HTC Power To Give app. You are now part of the world\'s largest distributed volunteer computing network.\n\nBy participating in HTC Power To Give you are doing something amazing.\n\nThis app allows you to contribute your spare processing power to projects all around the world, including scientific, environmental and medical research, which could have a profound effect on all of our futures.\n\nAll you need to do now is choose the projects you want to support, register with them, and -/ once your phone is connected to WiFi and being charged -/ it will start receiving small pieces of big research projects, works them out and sends them back.\n\nBy following the latest news on HTC\'s channels, you can keep up to date on the latest news, discover new projects available through the HTC Power To Give platform, and see the amazing developments in research that without our collective efforts wouldn\'t be possible.\n\nSo please, plug in and be a part of the future.\n\nFor more information, please visit <a href="http://www.htc.com/ptg">www.htc.com/ptg/</a>.-->
+    <string name="welcome_begin">ALOITA</string><!--BEGIN-->
+    
+<!-- terms of use -->
+    <string name="terms_of_use_title">Käyttöehdot</string><!--Terms of Use-->
+    <string name="terms_of_use_agree">HYVÄKSY</string><!--AGREE-->
+    <string name="terms_of_use_disagree">HYLKÄÄ</string><!--DISAGREE-->
+    
+<!-- generic -->
+    <string name="generic_yes">KYLLÄ</string><!--YES-->
+    <string name="generic_no">EI</string><!--NO-->
+
+</resources>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<resources>
+<!-- Sense 4.0 begin-->
+<dimen name="htc_list_item_stamp_right_margin">@dimen/margin_m</dimen>
+<dimen name="htc_list_item_text_right_margin">@dimen/margin_m</dimen>
+<dimen name="htc_list_item_text_left_margin">@dimen/margin_m</dimen>
+<!-- Sense 4.0 end -->
+</resources>

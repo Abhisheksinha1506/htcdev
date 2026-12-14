@@ -1,0 +1,375 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- This file is part of BOINC. http://boinc.berkeley.edu Copyright (C) 2012 University of California  BOINC is free software; you can redistribute it and/or modify it under the terms of the GNU Lesser General Public License as published by the Free Software Foundation, either version 3 of the License, or (at your option) any later version.  BOINC is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the GNU Lesser General Public License for more details.  You should have received a copy of the GNU Lesser General Public License along with BOINC.  If not, see <http://www.gnu.org/licenses/>. -->
+<resources>
+<!-- Do not translate -->
+	<!--<string name="app_name">HTC Power To Give</string>-->
+<!-- Do not translate -->
+	<!--<string name="app_name_in_launcher">Power To Give</string>-->
+
+<!-- generic. used by multiple Activities/tabs -->
+    <string name="generic_loading">တင္ေနသည္။ ေက်းဇူးျပဳ၍ ေစာင့္ပါ&#8230;</string><!--Loading! Please wait&#8230;-->
+
+<!-- attach project -->
+<!-- project list -->
+    <string name="attachproject_list_header">ပေရာဂ်က္တစ္ခု ေရြးခ်ယ္ပါ</string><!--Choose a project-->
+    <string name="attachproject_list_manual_button">ပေရာဂ်က္ကို URL မွ ထပ္ထည့္ပါ</string><!--Add project by URL-->
+    <string name="attachproject_list_manual_dialog_title">ပေရာဂ်က္ကို URL ကို ထည့္ပါ</string><!--Enter project URL-->
+    <string name="attachproject_list_manual_dialog_button">ပေရာဂ်က္ ထပ္ထည့္ပါ</string><!--Add project-->
+    <string name="attachproject_list_manual_no_url">ေက်းဇူးျပဳ၍ ပေရာဂ်က္ကို URL ကို ထည့္ပါ</string><!--Please enter project URL-->
+    <string name="attachproject_list_acctmgr_button">အေကာင့္မန္ေနဂ်ာ ထပ္ထည့္ပါ</string><!--Add account manager-->
+    <string name="attachproject_list_no_internet">အင္တာနက္ခ်ိတ္ဆက္မႈ မရွိ</string><!--No Internet connection-->
+
+<!-- project login -->
+    <string name="attachproject_login_loading">ပေရာဂ်က္ဆာဗာသို႔ ဆက္သြယ္ေန&#8230;</string><!--Contacting project server&#8230;-->
+    <string name="attachproject_login_image_description">ပေရာဂ်က္ လိုဂို။</string><!--Project logo.-->
+    <string name="attachproject_login_header_general_area">အေထြေထြ ဧရိယာ-</string><!--General area:-->
+    <string name="attachproject_login_header_specific_area">သီးျခား ဧရိယာ-</string><!--Specific area:-->
+    <string name="attachproject_login_header_description">ေဖာ္ျပခ်က္</string><!--Description-->
+    <string name="attachproject_login_header_categories">အမ်ဳိးအစားမ်ား</string><!--Categories-->
+    <string name="attachproject_login_header_home">ပင္မမ်က္ႏွာျပင္-</string><!--Home:-->
+    <string name="attachproject_login_header_url">ဝက္ဘ္ဆိုက္-</string><!--Website:-->
+    <string name="attachproject_login_header_platform">Android-</string><!--Android:-->
+    <string name="attachproject_login_platform_supported">ဤပေရာဂ်က္မွ ကိရိယာအမ်ဳိးအစားကို ေထာက္ပံ့သည္</string><!--Device type is supported by this project-->
+    <string name="attachproject_login_platform_not_supported">ဤပေရာဂ်က္မွ ကိရိယာကို မေထာက္ပံ့ပါ</string><!--Device is not supported by this project-->
+    <string name="attachproject_login_category_terms_of_use">သုံးစြဲရန္ စည္းကမ္းမ်ား</string><!--Terms of use for-->
+    <string name="attachproject_login_accept_terms_of_use">ဤပေရာဂ်က္မွ အေကာင့္တစ္ခုကို ဖန္တီးျခင္းျဖင့္ သင္သည္ အထက္ေဖာ္ျပပါ သုံးစြဲရန္စည္းကမ္းမ်ားကို လက္ခံသည္။</string><!--By creating an account with this project, you accept the terms of use as shown above.-->
+    <string name="attachproject_login_category_login">လက္ရွိအေကာင့္ျဖင့္ ဆုိင္းအင္ဝင္ေရာက္ပါ</string><!--Sign in with existing account-->
+    <string name="attachproject_login_header_id_email">အီးေမးလ္</string><!--Email-->
+    <string name="attachproject_login_header_id_name">အမည္</string><!--Name-->
+    <string name="attachproject_login_header_id_username">အသံုးျပဳသူ အမည္</string><!--Username-->
+    <string name="attachproject_login_header_pwd">လွ်ဳိ႕ဝွက္နံပါတ္</string><!--Password-->
+<!-- ex. New to Einstein project?-->
+    <string name="attachproject_login_category_creation">အသစ္</string><!--New to -->
+    <string name="attachproject_login_header_creation_enabled">ပါဝင္ရန္ အေကာင့္တစ္ခုကို မွတ္ပုံတင္ပါ-</string><!--Register an account to participate:-->
+    <string name="attachproject_login_header_creation_client_disabled">အေကာင့္တစ္ခုကို ဖန္တီးရန္ ပေရာဂ်က္ဝက္ဘ္ဆုိက္သို႔ သြားၾကည့္ပါ-</string><!--Visit project website to create an account:-->
+    <string name="attachproject_login_header_creation_disabled">အေကာင့္အသစ္တစ္ခုဖန္တီးရန္ ပေရာဂ်က္သည္ ယခုမခြင့္ျပဳပါ။</string><!--Project does currently not allow creation of new accounts!-->
+    <string name="attachproject_login_button_registration">မွတ္ပုံတင္ပါ</string><!--Register-->
+    <string name="attachproject_login_button_login">ဆိုင္းအင္</string><!--Sign in-->
+    <string name="attachproject_login_button_forgotpw">လွ်ဳိ႕ဝွက္နံပါတ္ ေမ့ေနသည္</string><!--Forgot Password-->
+    <string name="attachproject_login_error_toast">ပေရာဂ်က္သုိ႔ ဆက္သြယ္ျခင္း မေအာင္ျမင္။</string><!--Contacting project failed!-->
+    <string name="attachproject_login_attached">ပူးတြဲထားသည္</string><!--Attached-->
+<!-- project registration -->
+<!-- ex. Account registration for Einstein project?-->
+    <string name="attachproject_registration_header">အတြက္ အေကာင့္မွတ္ပုံတင္ျခင္း</string><!--Account registration for -->
+    <string name="attachproject_registration_header_url">ပေရာဂ်က္</string><!--Project-->
+    <string name="attachproject_registration_header_email">အီးေမးလ္</string><!--Email-->
+    <string name="attachproject_registration_header_username">အမည္</string><!--Name-->
+    <string name="attachproject_registration_header_teamname">အဖြဲဲ႕</string><!--Team-->
+    <string name="attachproject_registration_header_pwd">လွ်ဳိ႕ဝွက္နံပါတ္</string><!--Password-->
+<!-- Retype password -->
+    <string name="attachproject_registration_header_pwd_confirm">ျပန္႐ိုက္ထည့္ပါ</string><!--Retype-->
+<!-- Create account -->
+    <string name="attachproject_registration_button">ဖန္တီးပါ</string><!--Create-->
+<!-- account manager -->
+    <string name="attachproject_acctmgr_header">အေကာင့္မန္ေနဂ်ာ ထပ္ထည့္ပါ</string><!--Add account manager-->
+    <string name="attachproject_acctmgr_header_url">URL</string><!--URL-->
+    <string name="attachproject_acctmgr_header_name">အသံုးျပဳသူ</string><!--User-->
+    <string name="attachproject_acctmgr_header_pwd">လွ်ဳိ႕ဝွက္နံပါတ္</string><!--Password-->
+    <string name="attachproject_acctmgr_header_pwd_confirm">ျပန္႐ိုက္ထည့္ပါ</string><!--Retype-->
+    <string name="attachproject_acctmgr_button">ထည့္ပါ</string><!--Add-->
+<!-- error strings -->
+    <string name="attachproject_error_wrong_name">သုံးသူမေတြ႕ပါ</string><!--User not found-->
+    <string name="attachproject_error_short_pwd">လွ်ဳိ႕ဝွက္နံပါတ္ တိုလြန္းသည္</string><!--Password too short-->
+    <string name="attachproject_error_no_internet">ခ်ိတ္ဆက္မႈ မေအာင္ျမင္</string><!--Connection failure-->
+    <string name="attachproject_error_pwd_no_match">လွ်ဳိ႕ဝွက္နံပါတ္ မကိုက္ညီပါ</string><!--Passwords do not match-->
+    <string name="attachproject_error_no_url">ေက်းဇူးျပဳ၍ URL ကို ထည့္ပါ</string><!--Please enter URL-->
+    <string name="attachproject_error_no_email">ေက်းဇူးျပဳ၍ အီးေမးလ္လိပ္စာ ထည့္ပါ</string><!--Please enter Email address-->
+    <string name="attachproject_error_no_pwd">ေက်းဇူးျပဳ၍ လွ်ဳိ႕ဝွက္နံပါတ္တစ္ခု ထည့္ပါ</string><!--Please enter a password-->
+    <string name="attachproject_error_no_name">ေက်းဇူးျပဳ၍ သုံးသူအမည္ ထည့္ပါ</string><!--Please enter user name-->
+    <string name="attachproject_error_unknown">မေအာင္ျမင္ပါ</string><!--failed-->
+    <string name="attachproject_error_bad_username">သုံးသူအမည္ ျငင္းဆန္ခဲ့သည္</string><!--User name refused-->
+    <string name="attachproject_error_email_in_use">အီးေမးလ္သည္ သုံးထားၿပီးျဖစ္သည္</string><!--Email is already in use-->
+    <string name="attachproject_error_project_down">ပေရာဂ်က္သည္ ေအာ့ဖ္လိုင္းျဖစ္ေနသည္</string><!--Project is offline-->
+    <string name="attachproject_error_email_bad_syntax">အီးေမးလ္ ျငင္းဆန္ခဲ့သည္</string><!--Email refused-->
+    <string name="attachproject_error_bad_pwd">လွ်ဳိ႕ဝွက္နံပါတ္ ျငင္းဆန္ခဲ့သည္</string><!--Password refused-->
+    <string name="attachproject_error_creation_disabled">ဤပေရာဂ်က္တြင္ အေကာင့္ဖန္တီးျခင္း ပိတ္ထားသည္</string><!--Account creation is disabled on this project-->
+    <string name="attachproject_error_invalid_url">မမွန္ေသာ URL</string><!--Invalid URL-->
+<!-- working activity -->
+    <string name="attachproject_working_back_button"></string><!--Back-->
+    <string name="attachproject_working_finish_button">ၿပီးၿပီ</string><!--Finish-->
+    <string name="attachproject_working_check_desc">ေအာင္ျမင္သည္</string><!--Successful-->
+    <string name="attachproject_working_failed_desc">မေအာင္ျမင္ပါ</string><!--Failed-->
+    <string name="attachproject_working_ongoing">&#8230;</string>
+    <string name="attachproject_working_finished">.</string>
+    <string name="attachproject_working_description">:</string>
+    <string name="attachproject_working_connect">ခ်ိတ္ဆက္ပါ</string><!--Connect-->
+    <string name="attachproject_working_verify">အေကာင့္ မွန္မမွန္စစ္ေဆးပါ</string><!--Verify account-->
+    <string name="attachproject_working_register">အေကာင့္ စာရင္းသြင္းပါ</string><!--Register account-->
+    <string name="attachproject_working_login">ေလာ့အင္</string><!--Log in-->
+    <string name="attachproject_working_acctmgr">အေကာင့္မန္ေနဂ်ာ ထပ္ထည့္ပါ</string><!--Add account manager-->
+    <string name="attachproject_working_acctmgr_sync">စည္းညႇိပါ</string><!--Synchronize-->
+
+<!-- tab names -->
+    <string name="tab_status">အေျခအေန</string><!--Status-->
+    <string name="tab_projects">ပေရာဂ်က္မ်ား</string><!--Projects-->
+    <string name="tab_tasks">လုပ္ငန္းမ်ား</string><!--Tasks-->
+    <string name="tab_transfers">လႊဲေျပာင္းမႈမ်ား</string><!--Transfers-->
+    <string name="tab_preferences">ႏွစ္သက္မႈမ်ား</string><!--Preferences-->
+    <string name="tab_notices">မွတ္ခ်က္</string><!--Notices-->
+    <string name="tab_desc">လွည့္လည္ၾကည့္႐ႈျခင္း</string><!--Navigation-->
+
+<!-- status strings -->
+    <string name="status_running">တြက္ခ်က္ျခင္း</string><!--Computing-->
+    <string name="status_running_long">ပါဝင္မႈအတြက္ ေက်းဇူးတင္ပါတယ္။</string><!--Thank you for participating.-->
+    <string name="status_paused">ဆိုင္းငံ့</string><!--Suspended-->
+    <string name="status_idle">လုပ္စရာမရွိ</string><!--Nothing to do-->
+    <string name="status_idle_long">အလုပ္အတြက္ ေစာင့္ေန&#8230;</string><!--Waiting for tasks&#8230;-->
+    <string name="status_computing_disabled">ဆိုင္းငံ့</string><!--Suspended-->
+    <string name="status_computing_disabled_long">ကြန္ယက္ႏွင့္ တြက္ခ်က္ျခင္းကို ဆက္လက္လုပ္ရန္ ဖြင့္ပါ ကို ႏွိပ္ပါ။</string><!--Press play to resume network and computation.-->
+    <string name="status_launching">စတင္ေန&#8230;</string><!--Starting&#8230;-->
+    <string name="status_noproject">ပါဝင္ရန္ ပေရာဂ်က္တစ္ခု ေရြးခ်ယ္ပါ။</string><!--Choose a project to participate in.-->
+    <string name="status_closing">ပိတ္ေန&#8230;</string><!--Closing&#8230;-->
+    <string name="status_benchmarking">ႏိႈင္းယွဥ္ေန&#8230;</string><!--Benchmarking&#8230;-->
+    <string name="status_image_description">ပေရာဂ်က္ပုံရိပ္</string><!--project image-->
+    <string name="status_task_paused">အလုပ္မ်ား ဆုိင္းငံ့ထားသည္။</string><!--Tasks suspended.-->
+    <string name="status_task_idle">လုပ္စရာမရွိ။</string><!--Nothing to do.-->
+    <string name="status_task_computing_disabled">အလုပ္မ်ား ဆုိင္းငံ့ထားသည္။</string><!--Tasks suspended.-->
+    
+<!-- preferences tab strings -->
+    <string name="prefs_loading">ႏွစ္သက္သည္မ်ားကို ဖတ္ေန&#8230;</string><!--Reading preferences&#8230;-->
+    <string name="prefs_submit_button">သိမ္းဆည္း</string><!--Save-->
+    <string name="prefs_dialog_title">တန္ဘိုးအသစ္ ထည့္ပါ</string><!--Enter new value-->
+    <string name="prefs_dialog_title_selection">ေရြးခ်ယ္</string><!--Select-->
+    <string name="prefs_category_general">အေထြေထြ</string><!--General-->
+    <string name="prefs_category_network">ကြန္ယက္</string><!--Network-->
+    <string name="prefs_category_power">စြမ္းအား</string><!--Power-->
+    <string name="prefs_category_cpu">CPU</string><!--CPU-->
+    <string name="prefs_category_storage">သိုေလွာင္ေနရာ</string><!--Storage-->
+    <string name="prefs_category_memory">မွတ္ဉာဏ္</string><!--Memory-->
+    <string name="prefs_category_debug">အမွားဖယ္ရွားပါ</string><!--Debug-->
+    <string name="prefs_show_advanced_header">အဆင့္ျမင့္ ႏွစ္သက္မႈမ်ားႏွင့္ ထိန္းခ်ဳပ္မႈမ်ားကို ျပပါ&#8230;</string><!--Show advanced preferences and controls&#8230;-->
+    <string name="prefs_suspend_when_screen_on">မ်က္ႏွာျပင္သည္ ဖြင့္ထားပါက တြက္ခ်က္ျခင္းကို ေခတၱရပ္ပါ</string><!--Pause computation when screen is on-->
+	<string name="prefs_stationary_device_mode_header">စာေရးကိရိယာ မုဒ္</string><!--Stationary device mode-->
+	<string name="prefs_stationary_device_mode_description">ပါဝါႏွစ္သက္မႈမ်ားကို လ်စ္လ်ဴ႐ႈ၍ တြက္ခ်က္ျခင္းကို ခြင့္ျပဳပါ။ ကိရိယာတြင္ ဘက္ထရီမရွိပါက ဖြင့္႐ုံသာ။</string><!--Allows computation regardless of Power preferences. Only enable if device does not have a battery.-->
+    <string name="prefs_power_source_header">တြက္ခ်က္ျခင္းအတြက္ ပါဝါရင္းျမစ္</string><!--Power sources for computation-->
+<!-- Not translate HTC Power To Give -->
+    <string name="prefs_power_source_description">တြက္ခ်က္ျခင္းအတြက္ သုံးရန္ HTC Power To Give ပါဝါရင္းျမစ္ေရြးခ်ယ္ျခင္းကို ခြင့္ျပဳသည္။</string><!--Selects power sources HTC Power To Give is allowed to use for computation.-->
+    <string name="prefs_power_source_ac">နံရံပလပ္</string><!--Wall socket-->
+    <string name="prefs_power_source_usb">USB ခ်ိတ္ဆက္ျခင္း</string><!--USB connection-->
+    <string name="prefs_power_source_wireless">ႀကိဳးမဲ့ အားသြင္းကိရိယာ</string><!--Wireless charger-->
+    <string name="prefs_power_source_battery">ဘက္ထရီ</string><!--Battery-->
+    <string name="battery_charge_min_pct_header">အနိမ့္ဆုံး ဘက္ထရီအဆင့္</string><!--Min. battery level-->
+<!-- Not translate HTC Power To Give -->
+    <string name="battery_charge_min_pct_description">သတ္မွတ္ထားေသာ ဘက္ထရီအားအဆင့္ေအာက္တြင္ HTC Power To Give သည္ တြက္ခ်က္ျခင္းကို ရပ္ဆုိင္းသည္။</string><!--HTC Power To Give suspends computation below defined battery charge level.-->
+    <string name="battery_temperature_max_header">အနိမ့္ဆုံး ဘက္ထရီအပူခ်ိန္</string><!--Max. battery temperature-->
+<!-- Not translate HTC Power To Give -->
+    <string name="battery_temperature_max_description">သတ္မွတ္ထားေသာ ဘက္ထရီအားအပူခ်ိန္အထက္တြင္ HTC Power To Give သည္ တြက္ခ်က္ျခင္းကို ရပ္ဆုိင္းသည္။ ဤတန္ဘုိးကို ေျပာင္းရန္ အၾကံမျပဳပါ။</string><!--HTC Power To Give suspends computation above defined battery temperature. It is not recommended to change this value.-->
+    <string name="prefs_disk_max_pct_header">အမ်ားဆုံး သုံးႏုိင္ေသာ သိုေလွာင္ေနရာလြတ္</string><!--Max. used storage space-->
+<!-- Not translate HTC Power To Give -->
+    <string name="prefs_disk_max_pct_description">သင့္ကိရိယာ၏ သိုေလွာင္ေနရာလြတ္ မည္သည့္ရာခိုင္ႏႈန္းကို HTC Power To Give သို႔သုံးရန္ ခြင့္ျပဳမည္နည္း။</string><!--How many percent of your device\'s storage space is HTC Power To Give allowed to use?-->
+    <string name="prefs_disk_min_free_gb_header">အနည္းဆုံး အပိုသိုေလွာင္ေနရာ</string><!--Min. spare storage-->
+    <string name="prefs_disk_min_free_gb_description">သင့္ကိရိယာ၏ သိုေလွာင္ေနရာမည္မွ်ကို အလြတ္ဆက္ထားမည္နည္း။</string><!--How much of your device\'s storage space shall stay free?-->
+    <string name="prefs_disk_access_interval_header">အသုံးျပဳေသာ ကာလအပိုင္းအျခား</string><!--Access interval-->
+    <string name="prefs_disk_access_interval_description">ဒစ္က္စ္ သုံးစြဲမႈမ်ားအတြင္း ကာလအပိုင္အျခားကို အၾကံျပဳပါ</string><!--Suggests an interval between disk accesses-->
+    <string name="prefs_network_daily_xfer_limit_mb_header">ေန႔စဥ္လႊဲေျပာင္းမႈ ကန္႔သတ္ခ်က္</string><!--Daily transfer limit-->
+<!-- Not translate HTC Power To Give -->
+    <string name="prefs_network_daily_xfer_limit_mb_description">HTC Power To Give ေၾကာင့္ျဖစ္ေသာ ေန႔စဥ္ ေဒတာလမ္းေၾကာင္းကန္႔သတ္ပါ။</string><!--Limits the daily data traffic caused by HTC Power To Give.-->
+    <string name="prefs_network_wifi_only_header">Wi-Fi ေပၚမွသာ အလုပ္မ်ား လႊဲေျပာင္းပါ</string><!--Transfer tasks on WiFi only-->
+    <string name="prefs_autostart_header">အလုိအေလ်ာက္စတင္ပါ</string><!--Autostart-->
+    <string name="prefs_show_notification_header">ရပ္ဆိုင္းေသာအခါ သတိေပးခ်က္ျပပါ</string><!--Show notification when suspended-->
+    <string name="prefs_cpu_number_cpus_header">CPU cores သုံးထားသည္</string><!--Used CPU cores-->
+<!-- Not translate HTC Power To Give -->
+    <string name="prefs_cpu_number_cpus_description">တြက္ခ်က္ျခင္းမ်ားျပဳလုပ္ရန္ CPU ကိုး HTC Power To Give အေရအတြက္ကို ကန္႔သတ္ပါ။</string><!--Limits the number of CPU cores HTC Power To Give uses for computation.-->
+    <string name="prefs_cpu_other_load_suspension_header">CPU သုံးစြဲမႈ အထက္ေရာက္ပါက ေခတၱရပ္ပါ</string><!--Pause at CPU usage above-->
+<!-- Not translate HTC Power To Give -->
+    <string name="prefs_cpu_other_load_suspension_description">အျခားအက္ပ္၏ CPU သုံးစြဲမႈေၾကာင့္ HTC Power To Give ေခတၱရပ္ေသာအခါ ဆုံးျဖတ္ပါ။</string><!--Determines when HTC Power To Give pauses computation due to other app\'s CPU usage.-->
+    <string name="prefs_cpu_time_max_header">CPU ကန္႔သတ္ခ်က္</string><!--CPU limit-->
+<!-- Not translate HTC Power To Give -->
+    <string name="prefs_cpu_time_max_description">တြက္ခ်က္ျခင္းမ်ားျပဳလုပ္ရန္ CPU အခ်ိန္ HTC Power To Give အေရအတြက္ကို ကန္႔သတ္ပါ။</string><!--Limits the CPU time HTC Power To Give uses for computation.-->
+    <string name="prefs_memory_max_idle_header">RAM ကန္႔သတ္ခ်က္</string><!--RAM limit-->
+    <string name="prefs_memory_max_idle_description">ေနရာယူရန္ RAM အလုပ္ပမာဏကန္႔သတ္ခ်က္မ်ားကို ခြင့္ျပပါ။</string><!--Limits the amount of RAM tasks are allowed to occupy.-->
+<!-- Do not translate -->
+	<!--<string name="prefs_client_log_flags_header">HTC Power To Give Client log flags</string>-->
+<!-- Do not translate -->
+	<!--<string name="prefs_gui_log_level_header">GUI log level</string>-->
+<!-- Do not translate -->
+	<!--<string name="prefs_gui_log_level_description">Specifies verbosity of GUI log messages.</string>-->
+<!-- Do not translate -->
+	<!--<string name="prefs_unit_mb">MB</string>-->
+<!-- Do not translate -->
+	<!--<string name="prefs_unit_gb">GB</string>-->
+<!-- Do not translate -->
+	<!--<string name="prefs_unit_pct">%</string>-->
+<!-- Do not translate -->
+	<!--<string name="prefs_unit_celcius">&#0176;C</string>-->
+<!-- seconds -->
+    <string name="prefs_unit_seconds">စကၠန္႔</string><!--s-->
+    <string name="prefs_romaing_option_alert">ေဒတာအစီစဥ္တစ္ခုစီအတြက္ အပိုကုန္က်မႈရွိမည္။</string><!--Additional charges may apply per data plan.-->
+<!-- preferences confirm dialog -->
+    <string name="prefs_confirm_uncheck_wifi_only_title">ေဒတာကုန္က်စရိတ္ သတိေပးခ်က္</string><!--Data fee warning-->
+    <string name="prefs_confirm_uncheck_wifi_only_message">သင့္တြင္ အကန္႔သတ္မဲ့ ေဒတာအစီအစဥ္မရွိပါက ဤဝန္ေဆာင္မႈကို သင့္မိုဘိုင္းကြန္ယက္တြင္ သုံးျခင္းသည္ သင့္ႀကိဳးမဲ့ေထာက္ပံ့သူကို အပိုေၾကးေပးေဆာင္ရႏုိင္သည္။ သင္ ဆက္လုပ္လိုသလား။</string><!--Using this service over your mobile network connection may result in additional fees from your wireless provider if you do not have an unlimited data plan. Do you want to continue?-->
+
+<!-- projects tab strings -->
+    <string name="projects_loading">ပေရာဂ်က္မ်ာ ဖတ္ေန&#8230;</string><!--Reading projects&#8230;-->
+    <string name="projects_add">ပေရာဂ်က္ ထပ္ထည့္ပါ</string><!--Add project-->
+    <string name="projects_icon">ပေရာဂ်က္အုိင္ကြန္</string><!--Project icon-->
+    <string name="projects_credits_header">ခရက္ဒစ္-</string><!--Credit:-->
+    <string name="projects_credits_host_header">(ဤကိရိယာတြင္)</string><!--(on this device)-->
+    <string name="projects_credits_user_header">(စုစုေပါင္း)</string><!--(total)-->
+<!-- project status strings -->
+    <string name="projects_status_suspendedviagui">သုံးသူမွ ရပ္ဆုိင္းသည္</string><!--Suspended by user-->
+    <string name="projects_status_dontrequestmorework">အလုပ္အသစ္ကို မယူပါႏွင့္</string><!--Won\'t get new tasks-->
+    <string name="projects_status_ended">ပေရာဂ်က္ အဆုံးသတ္ၿပီ - ဖယ္ရွားရန္ အိုေက</string><!--Project ended -/ OK to remove-->
+    <string name="projects_status_detachwhendone">အလုပ္မ်ားၿပီးစီးပါက ဖယ္ရွားလိမ့္မည္</string><!--Will remove when tasks done-->
+    <string name="projects_status_schedrpcpending">အစီအစဥ္ဆြဲသူသည္ ဆုိင္းငံ့ရန္ ေတာင္းဆိုသည္</string><!--Scheduler request pending-->
+    <string name="projects_status_schedrpcinprogress">အစီအစဥ္ဆြဲသူသည္ ေတာင္းဆိုေနသည္</string><!--Scheduler request in progress-->
+    <string name="projects_status_trickleuppending">ျပဳမူခ်က္ မက္ေဆ့ခ်္ဆုိင္းငံ့သည္</string><!--Trickle up message pending-->
+    <string name="projects_status_backoff">ခ်ိတ္ဆက္မႈ အစီအစဥ္-</string><!--Communication scheduled in:-->
+<!-- project controls -->
+    <string name="projects_control_dialog_title">ပေရာဂ်က္ ညႊန္ၾကားခ်က္မ်ား-</string><!--Project commands:-->
+    <string name="projects_control_visit_website">ဝက္ဘ္ဆုိက္သို႔ သြားၾကည့္ပါ</string><!--Visit website-->
+    <string name="projects_control_update">အသစ္ေျပာင္း</string><!--Update-->
+    <string name="projects_control_remove">ဖယ္ရွား</string><!--Remove-->
+    <string name="projects_control_suspend">ဆိုင္းငံ့</string><!--Suspend-->
+    <string name="projects_control_resume">ျပန္စ</string><!--Resume-->
+    <string name="projects_control_nonewtasks">အလုပ္သစ္မရွိ</string><!--No new tasks-->
+    <string name="projects_control_allownewtasks">အလုပ္သစ္မ်ား ခြင့္ျပဳပါ</string><!--Allow new tasks-->
+    <string name="projects_control_reset">ျပန္သတ္မွတ္ပါ</string><!--Reset-->
+    <string name="projects_control_dialog_title_acctmgr">အေကာင့္မန္ေနဂ်ာ ညႊန္ၾကားခ်က္မ်ား-</string><!--Account manager commands:-->
+    <string name="projects_control_sync_acctmgr">စည္းညႇိပါ</string><!--Synchronize-->
+    <string name="projects_control_remove_acctmgr">ပိတ္</string><!--Disable-->
+<!-- project confirm dialog -->
+    <string name="projects_confirm_detach_title">ပေရာဂ်က္ဖယ္ရွာမလား။</string><!--Remove project?-->
+<!-- Not translate HTC Power To Give -->
+    <string name="projects_confirm_detach_message">HTC Power To Give မွ %1$s ကို ဖယ္ရွားလိုသည္မွာ ေသခ်ာလား။</string><!--Are you sure you want to remove %1$s from HTC Power To Give?-->
+    <string name="projects_confirm_detach_confirm">ဖယ္ရွား</string><!--Remove-->
+    <string name="projects_confirm_reset_title">ပေရာဂ်က္ျပန္သတ္မွတ္ပါ</string><!--Reset project-->
+    <string name="projects_confirm_reset_message">%1$s ကို သင္ျပန္သတ္မွတ္လိုသည္မွာ ေသခ်ာလား\။</string><!--Are you sure you want to reset %1$s\?-->
+    <string name="projects_confirm_reset_confirm">ျပန္သတ္မွတ္ပါ</string><!--Reset-->
+    <string name="projects_confirm_remove_acctmgr_title">အေကာင့္မန္ေနဂ်ာပိတ္</string><!--Disable account manager-->
+    <string name="projects_confirm_remove_acctmgr_message">%1$s ကို သုံးေနျခင္းမွ သင္ရပ္လိုသည္မွာ ေသခ်ာလား\။</string><!--Are you sure you want to stop using %1$s\?-->
+    <string name="projects_confirm_remove_acctmgr_confirm">ပိတ္</string><!--Disable-->
+
+<!-- tasks tab strings -->
+    <string name="tasks_header_name">အလုပ္အမည္-</string><!--Task Name:-->
+    <string name="tasks_header_elapsed_time">လစ္ဟင္းသည့္အခ်ိန္-</string><!--Elapsed time:-->
+    <string name="tasks_header_project_paused">(ဆိုင္းငံ့)</string><!--(suspended)-->
+    <string name="tasks_header_deadline">ၿပီးဆုံးသည့္အခ်ိန္-</string><!--Deadline:-->
+    <string name="tasks_result_new">အသစ္</string><!--new-->
+    <string name="tasks_result_files_downloading">ေဒါင္းလုတ္အတြက္ ေစာင့္ေနသည္</string><!--waiting for download-->
+    <string name="tasks_result_files_downloaded">ေဒါင္းလုတ္ ၿပီးစီး</string><!--download complete-->
+    <string name="tasks_result_compute_error">တြက္ခ်က္မႈ အမွား</string><!--computation error-->
+    <string name="tasks_result_files_uploading">တင္ျခင္း</string><!--uploading-->
+    <string name="tasks_result_files_uploaded">လႊတ္တင္မႈၿပီးၿပီ</string><!--upload complete-->
+    <string name="tasks_result_aborted">ဆက္မလုပ္ဘဲ ထြက္သြားသည္</string><!--aborted-->
+    <string name="tasks_result_upload_failed">လႊတ္တင္မႈ မေအာင္ျမင္</string><!--upload failed-->
+    <string name="tasks_result_overdue">overdue</string>
+    <string name="tasks_active_uninitialized">အဆင္သင့္</string><!--ready-->
+    <string name="tasks_active_executing">လုပ္ေဆာင္ေန</string><!--running-->
+    <string name="tasks_active_suspended">ဆိုင္းငံ့</string><!--suspended-->
+    <string name="tasks_active_abort_pending">ဆိုင္းငံ့ထားသည္</string><!--suspending-->
+    <string name="tasks_active_quit_pending">ဆိုင္းငံ့ထားသည္</string><!--suspending-->
+    <string name="tasks_custom_suspended_via_gui">ဆိုင္းငံ့</string><!--suspended-->
+    <string name="tasks_custom_project_suspended_via_gui">ပေ၇ာဂ်က္ ဆုိင္းငံ့ထားသည္</string><!--project suspended-->
+    <string name="tasks_custom_ready_to_report">အစီရင္ခံရန္ အဆင္သင့္</string><!--ready to report-->
+    <string name="tasks_cmd_pause_task">အလုပ္ေခတၱရပ္ပါ</string><!--Pause Task-->
+    <string name="tasks_cmd_resume_task">အလုပ္ျပန္ဆက္လုပ္ပါ</string><!--Resume Task-->
+    <string name="tasks_cmd_delete_task">အလုပ္ဖ်က္ပါ</string><!--Delete Task-->
+
+<!-- confirmation dialog -->
+    <string name="confirm_abort_task_title">အလုပ္မွ ဆက္မလုပ္ဘဲ ထြက္သြားမလား။</string><!--Abort task?-->
+    <string name="confirm_abort_task_message">ဆက္မလုပ္ဘဲ ထြက္သြားေသာ အလုပ္-</string><!--Abort task:-->
+    <string name="confirm_abort_task_confirm">ဆက္မလုပ္ဘဲ ထြက္သြား</string><!--Abort-->
+    <string name="confirm_cancel">ဖ်က္သိမ္း</string><!--Cancel-->
+    <string name="confirm_image_desc">အတည္ျပဳျခင္း ဒိုင္ယာေလာ့္ခ္</string><!--Confirmation dialog-->
+
+<!-- transfers tab strings -->
+    <string name="trans_loading">လႊဲေျပာင္းမႈမ်ား ဖတ္ေနသည္&#8230;</string><!--Reading transfers&#8230;-->
+    <string name="trans_upload">အသစ္တင္</string><!--Upload-->
+    <string name="trans_download">ေဒါင္းလုပ္</string><!--Download-->
+    <string name="trans_retryin">တြင္ ျပန္ႀကိဳးစားပါ</string><!--retry in-->
+    <string name="trans_failed">မေအာင္ျမင္ပါ</string><!--failed-->
+    <string name="trans_suspended">ဆိုင္းငံ့</string><!--suspended-->
+    <string name="trans_active">လႈပ္ရွားမႈရွိ</string><!--active-->
+    <string name="trans_pending">ဆိုင္းငံ့ေန</string><!--pending-->
+    <string name="trans_projectbackoff">ပေရာဂ်က္ ျဖစ္ႏိုင္ေျခ</string><!--project backoff-->
+    <string name="trans_header_name">ဖိုင္-</string><!--File:-->
+    <string name="trans_control_retry">လႊဲေျပာင္းမႈမ်ား ျပန္ႀကိဳးစားပါ</string><!--Retry transfers-->
+    <string name="confirm_abort_trans_title">လႊဲေျပာင္းျခင္း ဆက္မလုပ္ဘဲ ထြက္သြားမလား။</string><!--Abort transfer?-->
+    <string name="confirm_abort_trans_message">ဆက္မလုပ္ဘဲ ထြက္သြားေသာဖိုင္-</string><!--Abort File:-->
+    <string name="confirm_abort_trans_confirm">ဆက္မလုပ္ဘဲ ထြက္သြား</string><!--Abort-->
+
+<!-- notices tab strings -->
+    <string name="notices_loading">သတိေပးခ်က္မ်ာ ဖတ္ေန&#8230;</string><!--Reading notices&#8230;-->
+
+<!-- eventlog tab strings -->
+    <string name="eventlog_loading">မက္ေဆ့ခ်္မွတ္တမ္း တင္ေန&#8230;</string><!--Loading log messages&#8230;-->
+<!-- Do not translate -->
+	<!--<string name="eventlog_client_header">Client Messages</string>-->
+<!-- Do not translate -->
+	<!--<string name="eventlog_gui_header">GUI Messages</string>-->
+    <string name="eventlog_copy_toast">မွတ္တမ္းကို ကလစ္ဘုတ္သို႔ ကူးယူသည္။</string><!--Log copied to clipboard.-->
+<!-- Not translate HTC Power To Give, Android -->
+    <string name="eventlog_email_subject">Android တြင္ HTC Power To Give လုပ္ေဆာင္မႈမွတ္တမ္း-</string><!--Event Log for HTC Power To Give on Android:-->
+
+<!-- suspend reasons -->
+    <string name="suspend_unknown">တြက္ခ်က္ျခင္း ဆုိင္းငံ့ထားသည္။</string><!--Computation suspended.-->
+    <string name="suspend_batteries">တြက္ခ်က္ျခင္းဆက္လုပ္ရန္ သင့္ကိရိယာကို အားသြင္းကိရိယာႏွင့္ ခ်ိတ္ဆက္ပါ။</string><!--Connect your device to a charger to continue computing.-->
+    <string name="suspend_screen_on">တြက္ခ်က္ျခင္းဆက္လုပ္ရန္ မ်က္ႏွာျပင္ပိတ္ပါ။</string><!--Turn screen off to continue computing.-->
+    <string name="suspend_useractive">သုံးသူသည္ လုပ္ေဆာင္ေနသည္။</string><!--User is active.-->
+    <string name="suspend_tod">တြက္ခ်က္ျခင္း အခ်ိန္ဖရိန္ကုန္ၿပီ။</string><!--Out of computation time-/frame.-->
+<!-- Not translate HTC Power To Give -->
+    <string name="suspend_bm">HTC Power To Give သည္ သင့္ကိရိယာကို အရည္အေသြးတုိင္းတာေန&#8230;</string><!--HTC Power To Give is benchmarking your device&#8230;-->
+    <string name="suspend_disksize">ဒစ္က္စ္ေနရာလြတ္မရွိေတာ့ပါ။</string><!--Out of disk space.-->
+    <string name="suspend_cputhrottle">CPU ေႏွးေကြးမႈကို အစီစဥ္ဆြဲခဲ့သည္။</string><!--Scheduled CPU throttle.-->
+    <string name="suspend_noinput">သုံးသူလုပ္ေဆာင္မႈ လတ္တေလာမရွိပါ။</string><!--No recent user activity.-->
+    <string name="suspend_delay">အစျပဳျခင္း ေနာက္က်သည္။</string><!--Initialization delay.-->
+    <string name="suspend_exclusiveapp">မပါဝင္ေသာအက္ပ္သည္ လုပ္ေဆာင္ေနသည္။</string><!--An exclusive app is running.-->
+    <string name="suspend_cpu">သင့္ကိရိယာသည္ အျခားအက္ပ္ျဖင့္ မအားပါ။</string><!--Your device is busy with other apps.-->
+<!-- Not translate HTC Power To Give -->
+    <string name="suspend_network_quota">HTC Power To Give သည္ ကြန္ယက္လႊဲေျပာင္းမႈ ကန္႔သတ္ခ်က္သို႔ေရာက္ၿပီ။</string><!--HTC Power To Give reached network transfer limit.-->
+    <string name="suspend_os">Android မွ ရပ္ခဲ့သည္။</string><!--Stopped by Android.-->
+    <string name="suspend_wifi">Wi-Fi သို႔ မဆက္သြယ္ခဲ့ပါ။</string><!--Not connected to WiFi.-->
+    <string name="suspend_battery_charging">တြက္ခ်က္ျခင္းမ်ား ဆက္လက္လုပ္ေဆာင္ရန္ ဘက္ထရီအားသြင္းရန္ လုိအပ္သည္။</string><!--Battery needs to charge before resuming computation.-->
+    <string name="suspend_battery_charging_long">ဘက္ထရီအား%1$d%% သို႔ ျပန္ျပည့္ပါက တြက္ခ်က္ျခင္းမ်ားကို ဆက္လက္လုပ္ေဆာင္လိမ့္မည္ (ယခု %2$d%%)</string><!--Computing will resume when battery charge reaches %1$d%% (currently %2$d%%)-->
+    <string name="suspend_battery_overheating">ဘက္ထရီေအးသြားရန္ ေစာင့္ေနသည္</string><!--Waiting for battery to cool down-->
+    <string name="suspend_user_req">တြက္ခ်က္ျခင္းမ်ားကို ဆက္လက္လုပ္ေဆာင္ေန&#8230;</string><!--Resuming computation&#8230;-->
+    <string name="suspend_network_user_req">လူကိုယ္တုိင္။</string><!--manually.-->
+
+<!-- rpc reasons -->
+    <string name="rpcreason_userreq">သုံးသူမွ ေတာင္းဆုိခဲ့သည္</string><!--Requested by user-->
+    <string name="rpcreason_needwork">အလုပ္ဆြဲယူရန္</string><!--To fetch work-->
+    <string name="rpcreason_resultsdue">ၿပီးစီးေသာ အလုပ္မ်ားကို အစီရင္ခံရန္</string><!--To report completed tasks-->
+    <string name="rpcreason_trickleup">ျပဳမူခ်က္ မက္ေဆ့ခ်္ပို႔ရန္</string><!--To send trickle-/up message-->
+    <string name="rpcreason_acctmgrreq">အေကာင့္မန္ေနဂ်ာမွ ေတာင္းဆုိခဲ့သည္</string><!--Requested by account manager-->
+    <string name="rpcreason_init">ပေရာဂ်က္စတင္ျခင္း</string><!--Project initialization-->
+    <string name="rpcreason_projectreq">ပေရာဂ်က္မွ ေတာင္းဆိုခဲ့သည္</string><!--Requested by project-->
+    <string name="rpcreason_unknown">မသိေသာ အေၾကာင္းျပခ်က္</string><!--Unknown reason-->
+
+<!-- menu -->
+    <string name="menu_refresh">ျပန္လည္ဆန္းသစ္</string><!--Refresh-->
+    <string name="menu_emailto">အီးေမးလ္ျဖင့္ ပိုပါ</string><!--Send as Email-->
+    <string name="menu_copy">ကလစ္ဘုတ္သုိ႔ ကူးယူ</string><!--Copy to Clipboard-->
+    <string name="menu_eventlog">လုပ္ေဆာင္မႈမွတ္တမ္း</string><!--Event Log-->
+    <string name="menu_exit">ထြက္</string><!--Exit-->
+    <string name="menu_run_mode_disable">ဆိုင္းငံ့</string><!--Suspend-->
+    <string name="menu_run_mode_enable">ျပန္စ</string><!--Resume-->
+    <string name="menu_about">အေၾကာင္း</string><!--About-->
+    <string name="menu_help">အကူအညီ</string><!--Help-->
+
+<!-- about dialog -->
+    <string name="about_button">ျပန္ပါ</string><!--Return-->
+    <string name="about_title">အေၾကာင္း</string><!--About-->
+<!-- Do not translate -->
+	<!--<string name="about_name">HTC Power To Give</string>-->
+    <string name="about_version">ဗားရွင္း</string><!--Version-->
+<!-- Not translate HTC Power To Give, BOINC -->
+    <string name="about_name_desc">HTC ၊ HTC လိုဂို ႏွင့္ HTC Power To Give သည္ HTC Corporation ၏ ကုန္ပစၥည္းအမွတ္တံဆိပ္မ်ားျဖစ္သည္။\n\nHTC Power To Give သည္ National Science Foundation မွ ရန္ပုံေငြျဖင့္ University of California, Berkeley, USA မွ ေရးသားထားေသာ အိုးပင္းဆို႔စ္ ေဆာ့ဖ္ဝဲျဖစ္သည့္ BOINC (Berkeley Open Infrastructure for Network Computing) ကို သုံး၍ တည္ေဆာက္ထားသည္။</string><!--HTC, the HTC logo, and HTC Power To Give are trademarks of HTC Corporation.\n\nHTC Power To Give was built using BOINC (Berkeley Open Infrastructure for Network Computing), open source software developed at University of California, Berkeley, USA with funding from the National Science Foundation.-->
+    <string name="about_copyright">မူပိုင္ခြင့္ \u00A9 ၂၀၁၃ HTC Corporation။ အခြင့္အေရးမ်ားအားလံုးကို ထိန္းသိမ္းထားသည္။</string><!--Copyright \u00A9 2014 HTC Corporation. All Rights Reserved.-->
+    
+<!-- welcome -->
+    <string name="welcome_title">ႀကိဳဆိုပါတယ္</string><!--Welcome-->
+<!-- Not translate HTC Power To Give, Web Url -->
+    <string name="welcome_message">HTC Power To Give အက္ပ္မွ ႀကိဳဆုိပါတယ္။ သင္သည္ ကမၻာ့အႀကီးဆုံး တြက္ခ်က္ေရးကြန္ယက္ ျဖန္႔ခ်ိေရး၏ ေစတနာ့ဝန္ထမ္း အစိတ္အပိုင္းျဖစ္ေနၿပီ။\n\nHTC Power To Give တြင္ ပါဝင္ျခင္းျဖင့္ သင္သည္ အံ့အားသင့္ဖြယ္ကိစၥမ်ားကို လုပ္ေဆာင္ေနျခင္းျဖစ္သည္။\n\nဤအက္ပ္သည္ ကမၻာတစ္ဝွမ္းတြင္ရွိေသာ သိပၸံဆုိင္ရာ၊ ပတ္ဝန္းက်င္ဆုိင္ရာႏွင့္ ေဆးပညာဆုိင္ရာ အပါအဝင္ ပေရာဂ်က္မ်ားသုိ႔ သင့္အပိုလုပ္ေဆာင္ျခင္းစြမ္အားမ်ားကို ျဖန္႔ေဝျခင္းျဖစ္ၿပီး ၎တုိ႔သည္ ကၽြႏ္ုပ္တို႔၏ အနာဂတ္အတြက္ အလြန္နက္႐ိႈင္းေသာ အဓိပၸါယ္ရွိသည္။\n\n သင္ေဆာင္ရြက္လိုေသာ ပေရာဂ်က္ကို ေရြး၍ မွတ္ပုံတင္ပါ - သင့္ဖုန္းသည္ Wi-Fi သုိ႔ တစ္ႀကိမ္ခ်ိတ္ဆက္သြယ္သည္ႏွင့္ ေငြေၾကးကုန္က်ႏိုင္သည္- ၎သည္ ၾကီးမားေသာ သုေတသနပေရာဂ်က္၏ ေသးငယ္ေသာ အစိတ္အပိုင္းကို စတင္ျခင္းျဖစ္ၿပီး အလုပ္လုပ္ကာ ျပီးပါက ၎တုိ႔ကို ျပန္ပို႔ပါ။\n\nHTC ၏ ခ်န္နယ္မ်ားေနာက္သုိ႔လုိက္ျခင္းျဖင့္ သင္သည္ ေနာက္ဆုံးေပၚသတင္းမ်ား၊ ရႏိုင္ေသာ ပေရာဂ်က္အသစ္မ်ားကို HTC Power To Give ပလက္ေဖာင္းမွတဆင့္ အံ့အားသင့္ဖြယ္ ပေရာဂ်က္မ်ားကို သင္အားထုတ္စုစည္းစရာမလိုဘဲ ရရွိႏိုင္သည္။\n\nထို႔ေၾကာင့္ ေက်းဇူးျပဳၿပီး ပလပ္ထုိး၍ အနာဂတ္ကို ျပင္ဆင္ပါ။\n\nအေသးစိတ္အခ်က္အလက္မ်ားအတြက္ <a href="http://www.htc.com/ptg">www.htc.com/ptg/ သို႔ သြားေရာက္ပါ</a>.</string><!--Welcome to the HTC Power To Give app. You are now part of the world\'s largest distributed volunteer computing network.\n\nBy participating in HTC Power To Give you are doing something amazing.\n\nThis app allows you to contribute your spare processing power to projects all around the world, including scientific, environmental and medical research, which could have a profound effect on all of our futures.\n\nAll you need to do now is choose the projects you want to support, register with them, and -/ once your phone is connected to WiFi and being charged -/ it will start receiving small pieces of big research projects, works them out and sends them back.\n\nBy following the latest news on HTC\'s channels, you can keep up to date on the latest news, discover new projects available through the HTC Power To Give platform, and see the amazing developments in research that without our collective efforts wouldn\'t be possible.\n\nSo please, plug in and be a part of the future.\n\nFor more information, please visit <a href="http://www.htc.com/ptg">www.htc.com/ptg/</a>.-->
+    <string name="welcome_begin">စတင္ပါ</string><!--BEGIN-->
+    
+<!-- terms of use -->
+    <string name="terms_of_use_title">သုံးစြဲရန္ စည္းကမ္းမ်ား</string><!--Terms of Use-->
+    <string name="terms_of_use_agree">သေဘာတူသည္</string><!--AGREE-->
+    <string name="terms_of_use_disagree">သေဘာမတူပါ</string><!--DISAGREE-->
+    
+<!-- generic -->
+    <string name="generic_yes">ဟုတ္ကဲ့</string><!--YES-->
+    <string name="generic_no">ဟင့္အင္း</string><!--NO-->
+
+</resources>

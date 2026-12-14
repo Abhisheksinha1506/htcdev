@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:android="http://schemas.android.com/apk/res/android" >
+    <style name="HTCProgressBarStyle" parent="@android:style/Widget.ProgressBar.Horizontal">
+        <item name="seek_bar_display_mode">mode_white</item>
+        <!-- skinable attribute -->
+        <item name="android:progressDrawable">@drawable/htcprogress</item>
+        <!-- skinable attribute -->
+        <item name="android:entries">@array/skinProgressBarArray</item>
+        <item name="android:minHeight">@dimen/htc_progressbar_min_height</item>
+    </style>
+    
+    <!-- Indeterminate Medium Progress extend android:Widget.ProgressBar-->
+    <style name="HTCProgressBarStyle.Indeterminate" parent="android:style/Widget.ProgressBar">
+        <item name="android:minWidth">6dip</item>
+        <item name="android:minHeight">6dip</item>
+        <!-- skinable attribute -->
+        <item name="android:indeterminateDrawable">@drawable/htcprogress_medium</item>
+        <item name="android:indeterminateDuration">1500</item>
+    </style>
+    
+    <!-- Indeterminate Small Progress extend android:Widget.ProgressBar-->
+    <style name="HTCProgressBarStyle.Indeterminate.Small">
+        <!-- skinable attribute -->
+        <item name="android:indeterminateDrawable">@drawable/htcprogress_small</item>
+    </style>
+    
+    <style name="HTCProgressBarStyle.Dark">
+        <item name="seek_bar_display_mode">mode_black</item>
+        <!-- skinable attribute -->
+        <item name="android:progressDrawable">@drawable/htcprogress_b</item>
+    </style>
+
+    <!-- Horizontal full style ProgressBar -->
+    <style name="HTCProgressBarStyle.Full" parent="android:style/Widget.ProgressBar.Horizontal">
+        <!-- skinable attribute -->
+        <item name="android:progressDrawable">@drawable/htcprogress_horizontal_full</item>
+        <item name="android:minHeight">6dip</item>
+    </style>
+
+    <array name="skinProgressBarArray">
+        <item>@drawable/htcprogress</item>
+        <item>@drawable/htcprogress_b</item>
+    </array>
+    
+    <style name="HTCSeekBarStyle" parent="@android:style/Widget.Holo.SeekBar">
+        <item name="seek_bar_display_mode">mode_white</item>
+        <!-- skinable attribute -->
+        <item name="android:thumb">@drawable/common_progress_button</item>
+        <!-- skinable attribute -->
+        <item name="android:progressDrawable">@drawable/htcseekbar</item>
+        <!-- skinable attribute -->
+        <item name="android:entries">@array/skinSeekBarArray</item>
+        <item name="android:minHeight">@dimen/htc_seekbar_min_height</item>
+        <item name="android:thumbOffset">1dip</item> 
+    </style>
+    
+    <style name="HTCSeekBarStyle.Dark">
+        <item name="seek_bar_display_mode">mode_black</item>
+        <!-- skinable attribute -->
+        <item name="android:thumb">@drawable/common_progress_button</item>
+        <!-- skinable attribute -->
+        <item name="android:progressDrawable">@drawable/htcseekbar_b</item>
+    </style>
+    
+    <array name="skinSeekBarArray">
+        <item>@drawable/htcseekbar</item>
+        <item>@drawable/htcseekbar_b</item>
+    </array>
+
+    <style name="HTCPopupContainerStyle">
+        <!-- skinable attribute -->
+        <item name="android:background">@drawable/common_dialogbox_full_dark</item>
+        <!-- skinable attribute -->
+        <item name="android:drawable">@drawable/popupwindow_drawable</item>
+        <!-- skinable attribute -->
+        <item name="android:thumb">@drawable/common_progress_button</item>
+        <item name="android:minHeight">@dimen/htc_seekbar_min_height</item>
+        <item name="android:padding">@dimen/htcpopupwindow_shift</item>
+        <item name="android:layout_margin">@dimen/htcpopupwindow_margin</item>
+    </style>
+</resources>

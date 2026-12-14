@@ -1,0 +1,732 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<resources>
+    <style name="fontRegular" parent="@android:style/TextAppearance">
+        <item name="android:fontFamily">sans-serif</item>
+    </style>
+    <style name="fontCondensed" parent="@android:style/TextAppearance">
+        <item name="android:fontFamily">sans-serif-condensed</item>
+    </style>
+    <style name="title_primary" parent="@style/fontCondensed">
+        <item name="android:textColor">@color/title_primary</item>
+    </style>
+    <style name="title_primary_xs" parent="@style/title_primary">
+        <item name="android:textSize">@dimen/title_primary_xs</item>
+    </style>
+    <style name="title_primary_s" parent="@style/title_primary">
+        <item name="android:textSize">@dimen/fixed_title_primary_s</item>
+    </style>
+    <style name="title_primary_m" parent="@style/title_primary">
+        <item name="android:textSize">@dimen/fixed_title_primary_m</item>
+    </style>
+    <style name="title_primary_l" parent="@style/title_primary">
+        <item name="android:textSize">@dimen/fixed_title_primary_l</item>
+    </style>
+    <style name="title_primary_xl" parent="@style/title_primary">
+        <item name="android:textSize">@dimen/title_primary_xl</item>
+    </style>
+    <style name="title_secondary" parent="@style/fontRegular">
+        <item name="android:textColor">@color/title_secondary</item>
+    </style>
+    <style name="title_secondary_xs" parent="@style/title_secondary">
+        <item name="android:textSize">@dimen/title_secondary_xs</item>
+    </style>
+    <style name="title_secondary_s" parent="@style/title_secondary">
+        <item name="android:textSize">@dimen/fixed_title_secondary_s</item>
+    </style>
+    <style name="title_secondary_m" parent="@style/title_secondary">
+        <item name="android:textSize">@dimen/fixed_title_secondary_m</item>
+    </style>
+    <style name="title_secondary_l" parent="@style/title_secondary">
+        <item name="android:textSize">@dimen/title_secondary_l</item>
+    </style>
+    <style name="title_secondary_xl" parent="@style/title_secondary">
+        <item name="android:textSize">@dimen/title_secondary_xl</item>
+    </style>
+    <style name="button_primary" parent="@style/fontCondensed">
+        <item name="android:textColor">@color/button_primary</item>
+    </style>
+    <style name="button_primary_xs" parent="@style/button_primary">
+        <item name="android:textSize">@dimen/button_primary_xs</item>
+    </style>
+    <style name="button_primary_s" parent="@style/button_primary">
+        <item name="android:textSize">@dimen/button_primary_s</item>
+    </style>
+    <style name="button_primary_m" parent="@style/button_primary">
+        <item name="android:textSize">@dimen/button_primary_m</item>
+    </style>
+    <style name="button_primary_l" parent="@style/button_primary">
+        <item name="android:textSize">@dimen/button_primary_l</item>
+    </style>
+    <style name="button_primary_xl" parent="@style/button_primary">
+        <item name="android:textSize">@dimen/button_primary_xl</item>
+    </style>
+    <style name="b_button_primary" parent="@style/fontCondensed">
+        <item name="android:textColor">@color/b_button_primary</item>
+    </style>
+    <style name="b_button_primary_xs" parent="@style/b_button_primary">
+        <item name="android:textSize">@dimen/fixed_b_button_primary_xs</item>
+    </style>
+    <style name="b_button_primary_s" parent="@style/b_button_primary">
+        <item name="android:textSize">@dimen/b_button_primary_s</item>
+    </style>
+    <style name="b_button_primary_m" parent="@style/b_button_primary">
+        <item name="android:textSize">@dimen/fixed_b_button_primary_m</item>
+    </style>
+    <style name="b_button_primary_l" parent="@style/b_button_primary">
+        <item name="android:textSize">@dimen/b_button_primary_l</item>
+    </style>
+    <style name="b_button_primary_xl" parent="@style/b_button_primary">
+        <item name="android:textSize">@dimen/b_button_primary_xl</item>
+    </style>
+    <style name="list_primary" parent="@style/fontCondensed">
+        <item name="android:textColor">@color/list_primary</item>
+    </style>
+    <style name="list_primary_xxs" parent="@style/list_primary">
+        <item name="android:textSize">@dimen/list_primary_xxs</item>
+    </style>
+    <style name="list_primary_xxs_bold" parent="@style/list_primary_xxs">
+        <item name="android:textStyle">bold</item>
+    </style>
+    <style name="list_primary_xs" parent="@style/list_primary">
+        <item name="android:textSize">@dimen/list_primary_xs</item>
+    </style>
+    <style name="list_primary_xs_bold" parent="@style/list_primary_xs">
+        <item name="android:textStyle">bold</item>
+    </style>
+    <style name="list_primary_s" parent="@style/list_primary">
+        <item name="android:textSize">@dimen/list_primary_s</item>
+    </style>
+    <style name="list_primary_s_bold" parent="@style/list_primary_s">
+        <item name="android:textStyle">bold</item>
+    </style>
+    <style name="list_primary_m" parent="@style/list_primary">
+        <item name="android:textSize">@dimen/list_primary_m</item>
+    </style>
+    <style name="list_primary_m_bold" parent="@style/list_primary_m">
+        <item name="android:textStyle">bold</item>
+    </style>
+    <style name="list_primary_l" parent="@style/list_primary">
+        <item name="android:textSize">@dimen/list_primary_l</item>
+    </style>
+    <style name="list_primary_l_bold" parent="@style/list_primary_l">
+        <item name="android:textStyle">bold</item>
+    </style>
+    <style name="list_primary_xl" parent="@style/list_primary">
+        <item name="android:textSize">@dimen/list_primary_xl</item>
+    </style>
+    <style name="list_primary_xl_bold" parent="@style/list_primary_xl">
+        <item name="android:textStyle">bold</item>
+    </style>
+    <style name="darklist_primary" parent="@style/fontCondensed">
+        <item name="android:textColor">@color/darklist_primary</item>
+    </style>
+    <style name="darklist_primary_xxs" parent="@style/darklist_primary">
+        <item name="android:textSize">@dimen/darklist_primary_xxs</item>
+    </style>
+    <style name="darklist_primary_xxs_bold" parent="@style/darklist_primary_xxs">
+        <item name="android:textStyle">bold</item>
+    </style>
+    <style name="darklist_primary_xs" parent="@style/darklist_primary">
+        <item name="android:textSize">@dimen/fixed_darklist_primary_xs</item>
+    </style>
+    <style name="darklist_primary_xs_bold" parent="@style/darklist_primary_xs">
+        <item name="android:textStyle">bold</item>
+    </style>
+    <style name="darklist_primary_s" parent="@style/darklist_primary">
+        <item name="android:textSize">@dimen/darklist_primary_s</item>
+    </style>
+    <style name="darklist_primary_s_bold" parent="@style/darklist_primary_s">
+        <item name="android:textStyle">bold</item>
+    </style>
+    <style name="darklist_primary_m" parent="@style/darklist_primary">
+        <item name="android:textSize">@dimen/darklist_primary_m</item>
+    </style>
+    <style name="darklist_primary_m_bold" parent="@style/darklist_primary_m">
+        <item name="android:textStyle">bold</item>
+    </style>
+    <style name="darklist_primary_l" parent="@style/darklist_primary">
+        <item name="android:textSize">@dimen/darklist_primary_l</item>
+    </style>
+    <style name="darklist_primary_l_bold" parent="@style/darklist_primary_l">
+        <item name="android:textStyle">bold</item>
+    </style>
+    <style name="darklist_primary_xl" parent="@style/darklist_primary">
+        <item name="android:textSize">@dimen/darklist_primary_xl</item>
+    </style>
+    <style name="darklist_primary_xl_bold" parent="@style/darklist_primary_xl">
+        <item name="android:textStyle">bold</item>
+    </style>
+    <style name="list_view_secondary" parent="@style/fontRegular">
+        <item name="android:textColor">@color/list_secondary</item>
+    </style>
+    <style name="list_secondary_xxs" parent="@style/list_view_secondary">
+        <item name="android:textSize">@dimen/list_secondary_xxs</item>
+    </style>
+    <style name="list_secondary_xs" parent="@style/list_view_secondary">
+        <item name="android:textSize">@dimen/list_secondary_xs</item>
+    </style>
+    <style name="list_secondary_s" parent="@style/list_view_secondary">
+        <item name="android:textSize">@dimen/list_secondary_s</item>
+    </style>
+    <style name="list_secondary_m" parent="@style/list_view_secondary">
+        <item name="android:textSize">@dimen/list_secondary_m</item>
+    </style>
+    <style name="list_secondary_l" parent="@style/list_view_secondary">
+        <item name="android:textSize">@dimen/list_secondary_l</item>
+    </style>
+    <style name="list_secondary_xl" parent="@style/list_view_secondary">
+        <item name="android:textSize">@dimen/list_secondary_xl</item>
+    </style>
+    <style name="darklist_view_secondary" parent="@style/fontRegular">
+        <item name="android:textColor">@color/darklist_secondary</item>
+    </style>
+    <style name="darklist_secondary_xxs" parent="@style/darklist_view_secondary">
+        <item name="android:textSize">@dimen/darklist_secondary_xxs</item>
+    </style>
+    <style name="darklist_secondary_xs" parent="@style/darklist_view_secondary">
+        <item name="android:textSize">@dimen/darklist_secondary_xs</item>
+    </style>
+    <style name="darklist_secondary_s" parent="@style/darklist_view_secondary">
+        <item name="android:textSize">@dimen/darklist_secondary_s</item>
+    </style>
+    <style name="darklist_secondary_m" parent="@style/darklist_view_secondary">
+        <item name="android:textSize">@dimen/darklist_secondary_m</item>
+    </style>
+    <style name="darklist_secondary_l" parent="@style/darklist_view_secondary">
+        <item name="android:textSize">@dimen/darklist_secondary_l</item>
+    </style>
+    <style name="darklist_secondary_xl" parent="@style/darklist_view_secondary">
+        <item name="android:textSize">@dimen/darklist_secondary_xl</item>
+    </style>
+    <style name="list_secondary" parent="@style/fontCondensed">
+        <item name="android:textSize">@dimen/fixed_list_secondary</item>
+        <item name="android:textColor">@color/list_secondary</item>
+    </style>
+    <style name="darklist_secondary" parent="@style/list_secondary">
+        <item name="android:textColor">@color/darklist_secondary</item>
+    </style>
+    <style name="list_body_primary" parent="@style/fontRegular">
+        <item name="android:textColor">@color/list_body</item>
+    </style>
+    <style name="list_body_primary_xs" parent="@style/list_body_primary">
+        <item name="android:textSize">@dimen/list_body_primary_xs</item>
+    </style>
+    <style name="list_body_primary_s" parent="@style/list_body_primary">
+        <item name="android:textSize">@dimen/list_body_primary_s</item>
+    </style>
+    <style name="list_body_primary_m" parent="@style/list_body_primary">
+        <item name="android:textSize">@dimen/list_body_primary_m</item>
+    </style>
+    <style name="list_body_primary_l" parent="@style/list_body_primary">
+        <item name="android:textSize">@dimen/list_body_primary_l</item>
+    </style>
+    <style name="list_body_primary_xl" parent="@style/list_body_primary">
+        <item name="android:textSize">@dimen/list_body_primary_xl</item>
+    </style>
+    <style name="list_body_secondary" parent="@style/fontCondensed">
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/list_secondary</item>
+    </style>
+    <style name="list_body_secondary_xs" parent="@style/list_body_secondary">
+        <item name="android:textSize">@dimen/list_body_secondary_xs</item>
+    </style>
+    <style name="list_body_secondary_s" parent="@style/list_body_secondary">
+        <item name="android:textSize">@dimen/list_body_secondary_s</item>
+    </style>
+    <style name="list_body_secondary_m" parent="@style/list_body_secondary">
+        <item name="android:textSize">@dimen/list_body_secondary_m</item>
+    </style>
+    <style name="list_body_secondary_l" parent="@style/list_body_secondary">
+        <item name="android:textSize">@dimen/list_body_secondary_l</item>
+    </style>
+    <style name="list_body_secondary_xl" parent="@style/list_body_secondary">
+        <item name="android:textSize">@dimen/list_body_secondary_xl</item>
+    </style>
+    <style name="input_default" parent="@style/fontCondensed">
+        <item name="android:textColorHint">@color/light_primaryfont_disable_color</item>
+        <item name="android:textColor">@color/list_primary</item>
+    </style>
+    <style name="input_default_xs" parent="@style/input_default">
+        <item name="android:textSize">@dimen/input_default_xs</item>
+    </style>
+    <style name="input_default_s" parent="@style/input_default">
+        <item name="android:textSize">@dimen/input_default_s</item>
+    </style>
+    <style name="input_default_m" parent="@style/input_default">
+        <item name="android:textColorHint">@color/light_primaryfont_disable_color</item>
+        <item name="android:textSize">@dimen/input_default_m</item>
+    </style>
+    <style name="input_default_l" parent="@style/input_default">
+        <item name="android:textSize">@dimen/input_default_l</item>
+    </style>
+    <style name="input_default_xl" parent="@style/input_default">
+        <item name="android:textSize">@dimen/input_default_xl</item>
+    </style>
+    <style name="list_body" parent="@style/fontRegular">
+        <item name="android:textColor">@color/list_secondary</item>
+    </style>
+    <style name="list_body_xs" parent="@style/list_body">
+        <item name="android:textSize">@dimen/list_body_xs</item>
+    </style>
+    <style name="list_body_s" parent="@style/list_body">
+        <item name="android:textSize">@dimen/list_body_s</item>
+    </style>
+    <style name="list_body_m" parent="@style/list_body">
+        <item name="android:textSize">@dimen/list_body_m</item>
+    </style>
+    <style name="list_body_l" parent="@style/list_body">
+        <item name="android:textSize">@dimen/list_body_l</item>
+    </style>
+    <style name="list_body_xl" parent="@style/list_body">
+        <item name="android:textSize">@dimen/list_body_xl</item>
+    </style>
+    <style name="info_primary" parent="@style/fontCondensed">
+        <item name="android:textColor">@color/info_primary</item>
+    </style>
+    <style name="info_primary_xs" parent="@style/info_primary">
+        <item name="android:fontFamily">sans-serif</item>
+        <item name="android:textSize">@dimen/fixed_info_primary_xs</item>
+        <item name="android:textColor">@color/title_primary</item>
+    </style>
+    <style name="info_primary_s" parent="@style/info_primary">
+        <item name="android:fontFamily">sans-serif</item>
+        <item name="android:textSize">@dimen/fixed_info_primary_s</item>
+        <item name="android:textColor">@color/title_primary</item>
+    </style>
+    <style name="info_primary_m" parent="@style/info_primary">
+        <item name="android:fontFamily">sans-serif</item>
+        <item name="android:textSize">@dimen/info_primary_m</item>
+    </style>
+    <style name="info_primary_l" parent="@style/info_primary">
+        <item name="android:textSize">@dimen/fixed_info_primary_l</item>
+        <item name="android:textColor">@color/dark_secondaryfont_color</item>
+    </style>
+    <style name="info_primary_xl" parent="@style/info_primary">
+        <item name="android:textStyle">bold</item>
+        <item name="android:textSize">@dimen/fixed_info_primary_xl</item>
+        <item name="android:textColor">@color/dark_secondaryfont_color</item>
+    </style>
+    <style name="separator_primary" parent="@style/fontCondensed">
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/separator_primary</item>
+    </style>
+    <style name="separator_primary_xs" parent="@style/separator_primary">
+        <item name="android:textSize">@dimen/separator_primary_xs</item>
+    </style>
+    <style name="separator_primary_s" parent="@style/separator_primary">
+        <item name="android:textSize">@dimen/separator_primary_s</item>
+    </style>
+    <style name="separator_primary_m" parent="@style/separator_primary">
+        <item name="android:textSize">@dimen/fixed_separator_primary_m</item>
+    </style>
+    <style name="separator_primary_l" parent="@style/separator_primary">
+        <item name="android:textSize">@dimen/separator_primary_l</item>
+    </style>
+    <style name="separator_primary_xl" parent="@style/separator_primary">
+        <item name="android:textSize">@dimen/separator_primary_xl</item>
+    </style>
+    <style name="b_separator_primary" parent="@style/fontCondensed">
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/b_separator_primary</item>
+    </style>
+    <style name="b_separator_primary_xs" parent="@style/b_separator_primary">
+        <item name="android:textSize">@dimen/b_separator_primary_xs</item>
+    </style>
+    <style name="b_separator_primary_s" parent="@style/b_separator_primary">
+        <item name="android:textSize">@dimen/b_separator_primary_s</item>
+    </style>
+    <style name="b_separator_primary_m" parent="@style/b_separator_primary">
+        <item name="android:textSize">@dimen/fixed_b_separator_primary_m</item>
+    </style>
+    <style name="b_separator_primary_l" parent="@style/b_separator_primary">
+        <item name="android:textSize">@dimen/b_separator_primary_l</item>
+    </style>
+    <style name="b_separator_primary_xl" parent="@style/b_separator_primary">
+        <item name="android:textSize">@dimen/b_separator_primary_xl</item>
+    </style>
+    <style name="separator_secondary" parent="@style/fontCondensed">
+        <item name="android:textColor">@color/separator_secondary</item>
+    </style>
+    <style name="separator_secondary_xs" parent="@style/separator_secondary">
+        <item name="android:textSize">@dimen/fixed_separator_secondary_xs</item>
+    </style>
+    <style name="separator_secondary_s" parent="@style/separator_secondary">
+        <item name="android:textSize">@dimen/separator_secondary_s</item>
+    </style>
+    <style name="separator_secondary_m" parent="@style/separator_secondary">
+        <item name="android:textSize">@dimen/separator_secondary_m</item>
+    </style>
+    <style name="separator_secondary_l" parent="@style/separator_secondary">
+        <item name="android:textSize">@dimen/separator_secondary_l</item>
+    </style>
+    <style name="separator_secondary_xl" parent="@style/separator_secondary">
+        <item name="android:textSize">@dimen/fixed_separator_secondary_xl</item>
+    </style>
+    <style name="b_separator_secondary" parent="@style/fontCondensed">
+        <item name="android:textColor">@color/b_separator_secondary</item>
+    </style>
+    <style name="b_separator_secondary_xs" parent="@style/b_separator_secondary">
+        <item name="android:textSize">@dimen/fixed_b_separator_secondary_xs</item>
+    </style>
+    <style name="b_separator_secondary_s" parent="@style/b_separator_secondary">
+        <item name="android:textSize">@dimen/b_separator_secondary_s</item>
+    </style>
+    <style name="b_separator_secondary_m" parent="@style/b_separator_secondary">
+        <item name="android:textSize">@dimen/b_separator_secondary_m</item>
+    </style>
+    <style name="b_separator_secondary_l" parent="@style/b_separator_secondary">
+        <item name="android:textSize">@dimen/b_separator_secondary_l</item>
+    </style>
+    <style name="b_separator_secondary_xl" parent="@style/b_separator_secondary">
+        <item name="android:textSize">@dimen/fixed_b_separator_secondary_xl</item>
+    </style>
+    <style name="notification_info" parent="@style/fontCondensed">
+        <item name="android:textColor">@color/notification_info</item>
+    </style>
+    <style name="notification_info_xs" parent="@style/notification_info">
+        <item name="android:textStyle">bold</item>
+        <item name="android:textSize">@dimen/fixed_notification_info_xs</item>
+    </style>
+    <style name="notification_info_s" parent="@style/notification_info">
+        <item name="android:textStyle">bold</item>
+        <item name="android:textSize">@dimen/fixed_notification_info_s</item>
+    </style>
+    <style name="notification_info_m" parent="@style/notification_info">
+        <item name="android:textSize">@dimen/fixed_notification_info_m</item>
+        <item name="android:textColor">@color/overlay_color</item>
+    </style>
+    <style name="notification_info_l" parent="@style/notification_info">
+        <item name="android:textSize">@dimen/fixed_notification_info_l</item>
+    </style>
+    <style name="notification_info_xl" parent="@style/notification_info">
+        <item name="android:textSize">@dimen/fixed_notification_info_xl</item>
+    </style>
+    <style name="label_off_m" parent="@style/fontCondensed">
+        <item name="android:textSize">@dimen/fixed_label_off_m</item>
+        <item name="android:textColor">@color/label_off</item>
+    </style>
+    <style name="label_on_m" parent="@style/fontCondensed">
+        <item name="android:textSize">@dimen/fixed_label_on_m</item>
+        <item name="android:textColor">@color/label_on</item>
+    </style>
+    <style name="source_label_m" parent="@style/fontCondensed">
+        <item name="android:textSize">@dimen/fixed_source_label_m</item>
+        <item name="android:textColor">@color/light_primaryfont_color</item>
+    </style>
+    <style name="dark_source_label_m" parent="@style/fontCondensed">
+        <item name="android:textSize">@dimen/fixed_dark_source_label_m</item>
+        <item name="android:textColor">@color/dark_primaryfont_color</item>
+    </style>
+    <style name="toggle_primary_m" parent="@style/fontCondensed">
+        <item name="android:textSize">@dimen/fixed_toggle_primary_m</item>
+        <item name="android:textColor">@color/toggle_primary</item>
+    </style>
+    <style name="b_toggle_primary_m" parent="@style/toggle_primary_m">
+        <item name="android:textColor">@color/b_toggle_primary</item>
+    </style>
+    <style name="random_access" parent="@style/fontCondensed">
+        <item name="android:textColor">@color/random_access</item>
+    </style>
+    <style name="random_access_s" parent="@style/random_access">
+        <item name="android:textSize">@dimen/fixed_random_access_s</item>
+    </style>
+    <style name="random_access_m" parent="@style/random_access">
+        <item name="android:textSize">@dimen/fixed_random_access_m</item>
+    </style>
+    <style name="random_access_l" parent="@style/random_access">
+        <item name="android:textSize">@dimen/fixed_random_access_l</item>
+    </style>
+    <style name="time_info_m" parent="@style/fontCondensed">
+        <item name="android:textSize">@dimen/fixed_time_info_m</item>
+        <item name="android:textColor">@color/time_info</item>
+    </style>
+    <style name="time_pick_primary_xs" parent="@style/fontCondensed">
+        <item name="android:textSize">@dimen/fixed_time_pick_primary_xs</item>
+        <item name="android:textColor">@color/light_primaryfont_color</item>
+    </style>
+    <style name="time_pick_primary_s" parent="@style/fontCondensed">
+        <item name="android:textSize">@dimen/fixed_time_pick_primary_s</item>
+        <item name="android:textColor">@color/light_primaryfont_color</item>
+    </style>
+    <style name="time_pick_primary_m" parent="@style/fontCondensed">
+        <item name="android:textSize">@dimen/fixed_time_pick_primary_m</item>
+        <item name="android:textColor">@color/light_primaryfont_color</item>
+    </style>
+    <style name="shortcut_label" parent="@style/fontCondensed">
+        <item name="android:textColor">@color/shortcut_label</item>
+    </style>
+    <style name="shortcut_label_m" parent="@style/shortcut_label">
+        <item name="android:textSize">@dimen/fixed_shortcut_label_m</item>
+    </style>
+    <style name="shortcut_label_l" parent="@style/shortcut_label">
+        <item name="android:textSize">@dimen/fixed_shortcut_label_l</item>
+    </style>
+    <style name="automotive_title_primary" parent="@style/fontCondensed">
+        <item name="android:textColor">@color/automotive_title_primary</item>
+    </style>
+    <style name="automotive_title_primary_s" parent="@style/automotive_title_primary">
+        <item name="android:textSize">@dimen/automotive_title_primary_s</item>
+    </style>
+    <style name="automotive_title_primary_m" parent="@style/automotive_title_primary">
+        <item name="android:textSize">@dimen/automotive_title_primary_m</item>
+    </style>
+    <style name="automotive_title_secondary_m" parent="@style/fontRegular">
+        <item name="android:textSize">@dimen/automotive_title_secondary_m</item>
+        <item name="android:textColor">@color/automotive_title_secondary</item>
+    </style>
+    <style name="automotive_darklist_primary" parent="@style/fontRegular">
+        <item name="android:textColor">@color/automotive_darklist_primary</item>
+    </style>
+    <style name="automotive_darklist_primary_xs" parent="@style/automotive_darklist_primary">
+        <item name="android:fontFamily">sans-serif-condensed</item>
+        <item name="android:textSize">@dimen/automotive_darklist_primary_xs</item>
+    </style>
+    <style name="automotive_darklist_primary_s" parent="@style/automotive_darklist_primary">
+        <item name="android:textStyle">bold</item>
+        <item name="android:fontFamily">sans-serif-condensed</item>
+        <item name="android:textSize">@dimen/automotive_darklist_primary_s</item>
+    </style>
+    <style name="automotive_darklist_primary_m" parent="@style/automotive_darklist_primary">
+        <item name="android:fontFamily">sans-serif-condensed</item>
+        <item name="android:textSize">@dimen/automotive_darklist_primary_m</item>
+    </style>
+    <style name="automotive_darklist_secondary" parent="@style/fontRegular">
+        <item name="android:textColor">@color/automotive_darklist_secondary</item>
+    </style>
+    <style name="automotive_darklist_secondary_xs" parent="@style/automotive_darklist_secondary">
+        <item name="android:textSize">@dimen/automotive_darklist_secondary_xs</item>
+    </style>
+    <style name="automotive_darklist_secondary_s" parent="@style/automotive_darklist_secondary">
+        <item name="android:textSize">@dimen/automotive_darklist_secondary_s</item>
+    </style>
+    <style name="automotive_darklist_secondary_m" parent="@style/automotive_darklist_secondary">
+        <item name="android:textSize">@dimen/automotive_darklist_secondary_m</item>
+    </style>
+    <style name="automotive_darklist_secondary_l" parent="@style/automotive_darklist_secondary">
+        <item name="android:textStyle">bold</item>
+        <item name="android:fontFamily">sans-serif-condensed</item>
+        <item name="android:textSize">@dimen/automotive_darklist_secondary_l</item>
+    </style>
+    <style name="automotive_input_default_m" parent="@style/fontCondensed">
+        <item name="android:textColorHint">@color/light_primaryfont_disable_color</item>
+        <item name="android:textSize">@dimen/automotive_input_default_m</item>
+        <item name="android:textColor">@color/input_default</item>
+    </style>
+    <style name="automotive_b_separator_primary_m" parent="@style/fontCondensed">
+        <item name="android:textStyle">bold</item>
+        <item name="android:textSize">@dimen/automotive_b_separator_primary_m</item>
+        <item name="android:textColor">@color/automotive_b_separator_primary</item>
+    </style>
+    <style name="automotive_b_separator_primary_s" parent="@style/fontCondensed">
+        <item name="android:textSize">@dimen/automotive_b_separator_primary_s</item>
+        <item name="android:textColor">@color/b_separator_primary</item>
+    </style>
+    <style name="automotive_list_body_primary_m" parent="@style/fontRegular">
+        <item name="android:textSize">@dimen/automotive_list_body_primary_m</item>
+        <item name="android:textColor">@color/automotive_list_body_primary</item>
+    </style>
+    <style name="automotive_random_access_s" parent="@style/fontCondensed">
+        <item name="android:textSize">@dimen/automotive_random_access_s</item>
+        <item name="android:textColor">@color/dark_primaryfont_color</item>
+    </style>
+    <style name="automotive_random_access_m" parent="@style/fontCondensed">
+        <item name="android:textSize">@dimen/automotive_random_access_m</item>
+        <item name="android:textColor">@color/dark_primaryfont_color</item>
+    </style>
+    <style name="sensetv_title_primary_m" parent="@style/fontCondensed">
+        <item name="android:textColor">@color/title_primary</item>
+    </style>
+    <style name="sensetv_title_secondary_m" parent="@style/fontCondensed">
+        <item name="android:textColor">@color/sensetv_title_secondary</item>
+    </style>
+    <style name="sensetv_title_secondary_l" parent="@style/fontCondensed">
+        <item name="android:textColor">@color/title_secondary</item>
+    </style>
+    <style name="sensetv_darklist_body_primary_m" parent="@style/fontRegular">
+        <item name="android:textColor">@color/darklist_primary</item>
+    </style>
+    <style name="sensetv_tab_primary_m" parent="@style/fontCondensed">
+        <item name="android:textColor">@color/title_primary</item>
+    </style>
+    <style name="sensetv_tab_secondary_m" parent="@style/fontCondensed">
+        <item name="android:textColor">@color/darklist_secondary</item>
+    </style>
+    <style name="sensetv_stat_info_m" parent="@style/fontCondensed">
+        <item name="android:textColor">@color/darklist_primary</item>
+    </style>
+    <style name="fixed_b_button_primary_xs" parent="@style/b_button_primary_xs" />
+    <style name="fixed_b_button_primary_s" parent="@style/b_button_primary_s">
+        <item name="android:textSize">@dimen/fixed_b_button_primary_s</item>
+    </style>
+    <style name="fixed_b_button_primary_m" parent="@style/b_button_primary_m" />
+    <style name="fixed_b_separator_primary_l" parent="@style/b_separator_primary_l">
+        <item name="android:textSize">@dimen/fixed_b_separator_primary_l</item>
+    </style>
+    <style name="fixed_b_separator_primary_m" parent="@style/b_separator_primary_m" />
+    <style name="fixed_b_separator_primary_xs" parent="@style/b_separator_primary_xs">
+        <item name="android:textSize">@dimen/fixed_b_separator_primary_xs</item>
+    </style>
+    <style name="fixed_b_separator_secondary_xs" parent="@style/b_separator_secondary_xs" />
+    <style name="fixed_b_separator_secondary_xl" parent="@style/b_separator_secondary_xl" />
+    <style name="fixed_button_primary_s" parent="@style/button_primary_s">
+        <item name="android:textSize">@dimen/fixed_button_primary_s</item>
+    </style>
+    <style name="fixed_button_primary_xl" parent="@style/button_primary_xl">
+        <item name="android:textSize">@dimen/fixed_button_primary_xl</item>
+    </style>
+    <style name="fixed_darklist_primary_m" parent="@style/darklist_primary_m">
+        <item name="android:textSize">@dimen/fixed_darklist_primary_m</item>
+    </style>
+    <style name="fixed_darklist_primary_m_bold" parent="@style/darklist_primary_m_bold">
+        <item name="android:textSize">@dimen/fixed_darklist_primary_m_bold</item>
+    </style>
+    <style name="fixed_darklist_primary_xs" parent="@style/darklist_primary_xs" />
+    <style name="fixed_darklist_primary_xxs" parent="@style/darklist_primary_xxs">
+        <item name="android:textSize">@dimen/fixed_darklist_primary_xxs</item>
+    </style>
+    <style name="fixed_darklist_secondary" parent="@style/darklist_secondary" />
+    <style name="fixed_darklist_secondary_m" parent="@style/darklist_secondary_m">
+        <item name="android:textSize">@dimen/fixed_darklist_secondary_m</item>
+    </style>
+    <style name="fixed_darklist_secondary_s" parent="@style/darklist_secondary_s">
+        <item name="android:textSize">@dimen/fixed_darklist_secondary_s</item>
+    </style>
+    <style name="fixed_darklist_secondary_xs" parent="@style/darklist_secondary_xs">
+        <item name="android:textSize">@dimen/fixed_darklist_secondary_xs</item>
+    </style>
+    <style name="fixed_darklist_secondary_xxs" parent="@style/darklist_secondary_xxs">
+        <item name="android:textSize">@dimen/fixed_darklist_secondary_xxs</item>
+    </style>
+    <style name="fixed_list_body_primary_m" parent="@style/list_body_primary_m">
+        <item name="android:textSize">@dimen/fixed_list_body_primary_m</item>
+    </style>
+    <style name="fixed_list_body_primary_xs" parent="@style/list_body_primary_xs">
+        <item name="android:textSize">@dimen/fixed_list_body_primary_xs</item>
+    </style>
+    <style name="fixed_list_body_secondary_l" parent="@style/list_body_secondary_l">
+        <item name="android:textSize">@dimen/fixed_list_body_secondary_l</item>
+    </style>
+    <style name="fixed_list_primary_m" parent="@style/list_primary_m">
+        <item name="android:textSize">@dimen/fixed_list_primary_m</item>
+    </style>
+    <style name="fixed_list_primary_m_bold" parent="@style/list_primary_m_bold">
+        <item name="android:textSize">@dimen/fixed_list_primary_m_bold</item>
+    </style>
+    <style name="fixed_list_primary_s" parent="@style/list_primary_s">
+        <item name="android:textSize">@dimen/fixed_list_primary_s</item>
+    </style>
+    <style name="fixed_list_secondary" parent="@style/list_secondary" />
+    <style name="fixed_list_secondary_m" parent="@style/list_secondary_m">
+        <item name="android:textSize">@dimen/fixed_list_secondary_m</item>
+    </style>
+    <style name="fixed_separator_primary_xs" parent="@style/separator_primary_xs">
+        <item name="android:textSize">@dimen/fixed_separator_primary_xs</item>
+    </style>
+    <style name="fixed_separator_primary_m" parent="@style/separator_primary_m" />
+    <style name="fixed_separator_primary_l" parent="@style/separator_primary_l">
+        <item name="android:textSize">@dimen/fixed_separator_primary_l</item>
+    </style>
+    <style name="fixed_separator_secondary_xs" parent="@style/separator_secondary_xs" />
+    <style name="fixed_separator_secondary_m" parent="@style/separator_secondary_m">
+        <item name="android:textSize">@dimen/fixed_separator_secondary_m</item>
+    </style>
+    <style name="fixed_separator_secondary_xl" parent="@style/separator_secondary_xl" />
+    <style name="fixed_title_primary_s" parent="@style/title_primary_s" />
+    <style name="fixed_title_primary_m" parent="@style/title_primary_m" />
+    <style name="fixed_title_primary_l" parent="@style/title_primary_l" />
+    <style name="fixed_title_primary_xl" parent="@style/title_primary_xl">
+        <item name="android:textSize">@dimen/fixed_title_primary_xl</item>
+    </style>
+    <style name="fixed_title_secondary_xs" parent="@style/title_secondary_xs">
+        <item name="android:textSize">@dimen/fixed_title_secondary_xs</item>
+    </style>
+    <style name="fixed_title_secondary_s" parent="@style/title_secondary_s" />
+    <style name="fixed_title_secondary_m" parent="@style/title_secondary_m" />
+    <style name="fixed_info_primary_xs" parent="@style/info_primary_xs" />
+    <style name="fixed_info_primary_s" parent="@style/info_primary_s" />
+    <style name="fixed_info_primary_l" parent="@style/info_primary_l" />
+    <style name="fixed_info_primary_xl" parent="@style/info_primary_xl" />
+    <style name="fixed_notification_info_xs" parent="@style/notification_info_xs" />
+    <style name="fixed_notification_info_s" parent="@style/notification_info_s" />
+    <style name="fixed_notification_info_m" parent="@style/notification_info_m" />
+    <style name="fixed_label_off_m" parent="@style/label_off_m" />
+    <style name="fixed_label_on_m" parent="@style/label_on_m" />
+    <style name="fixed_source_label_m" parent="@style/source_label_m" />
+    <style name="fixed_dark_source_label_m" parent="@style/dark_source_label_m" />
+    <style name="fixed_toggle_primary_m" parent="@style/toggle_primary_m" />
+    <style name="fixed_b_toggle_primary_m" parent="@style/b_toggle_primary_m" />
+    <style name="fixed_random_access_m" parent="@style/random_access_m" />
+    <style name="fixed_random_access_l" parent="@style/random_access_l" />
+    <style name="fixed_time_info_m" parent="@style/time_info_m" />
+    <style name="fixed_time_pick_primary_xs" parent="@style/time_pick_primary_xs" />
+    <style name="fixed_time_pick_primary_s" parent="@style/time_pick_primary_s" />
+    <style name="fixed_time_pick_primary_m" parent="@style/time_pick_primary_m" />
+    <style name="fixed_shortcut_label_m" parent="@style/shortcut_label_m" />
+    <style name="fixed_shortcut_label_l" parent="@style/shortcut_label_l" />
+    <style name="fixed_separator_primary_xl" parent="@style/separator_primary_xl">
+        <item name="android:textSize">@dimen/fixed_separator_primary_xl</item>
+    </style>
+    <style name="fixed_b_separator_primary_xl" parent="@style/b_separator_primary_xl">
+        <item name="android:textSize">@dimen/fixed_b_separator_primary_xl</item>
+    </style>
+    <style name="fixed_b_button_primary_l" parent="@style/b_button_primary_l" />
+    <style name="fixed_b_button_primary_xl" parent="@style/b_button_primary_xl" />
+    <style name="fixed_b_separator_primary_s" parent="@style/b_separator_primary_s" />
+    <style name="fixed_b_separator_secondary_l" parent="@style/b_separator_secondary_l" />
+    <style name="fixed_b_separator_secondary_m" parent="@style/b_separator_secondary_m" />
+    <style name="fixed_b_separator_secondary_s" parent="@style/b_separator_secondary_s" />
+    <style name="fixed_button_primary_l" parent="@style/button_primary_l" />
+    <style name="fixed_button_primary_m" parent="@style/button_primary_m" />
+    <style name="fixed_button_primary_xs" parent="@style/button_primary_xs" />
+    <style name="fixed_darklist_primary_l" parent="@style/darklist_primary_l" />
+    <style name="fixed_darklist_primary_l_bold" parent="@style/darklist_primary_l_bold" />
+    <style name="fixed_darklist_primary_s" parent="@style/darklist_primary_s" />
+    <style name="fixed_darklist_primary_s_bold" parent="@style/darklist_primary_s_bold" />
+    <style name="fixed_darklist_primary_xl" parent="@style/darklist_primary_xl" />
+    <style name="fixed_darklist_primary_xl_bold" parent="@style/darklist_primary_xl_bold" />
+    <style name="fixed_darklist_primary_xs_bold" parent="@style/darklist_primary_xs_bold" />
+    <style name="fixed_darklist_primary_xxs_bold" parent="@style/darklist_primary_xxs_bold" />
+    <style name="fixed_darklist_secondary_l" parent="@style/darklist_secondary_l" />
+    <style name="fixed_darklist_secondary_xl" parent="@style/darklist_secondary_xl" />
+    <style name="fixed_info_primary_m" parent="@style/info_primary_m" />
+    <style name="fixed_input_default_l" parent="@style/input_default_l" />
+    <style name="fixed_input_default_m" parent="@style/input_default_m" />
+    <style name="fixed_input_default_s" parent="@style/input_default_s" />
+    <style name="fixed_input_default_xl" parent="@style/input_default_xl" />
+    <style name="fixed_input_default_xs" parent="@style/input_default_xs" />
+    <style name="fixed_list_body_l" parent="@style/list_body_l" />
+    <style name="fixed_list_body_m" parent="@style/list_body_m" />
+    <style name="fixed_list_body_primary_l" parent="@style/list_body_primary_l" />
+    <style name="fixed_list_body_primary_s" parent="@style/list_body_primary_s" />
+    <style name="fixed_list_body_primary_xl" parent="@style/list_body_primary_xl" />
+    <style name="fixed_list_body_s" parent="@style/list_body_s" />
+    <style name="fixed_list_body_secondary_m" parent="@style/list_body_secondary_m" />
+    <style name="fixed_list_body_secondary_s" parent="@style/list_body_secondary_s" />
+    <style name="fixed_list_body_secondary_xl" parent="@style/list_body_secondary_xl" />
+    <style name="fixed_list_body_secondary_xs" parent="@style/list_body_secondary_xs" />
+    <style name="fixed_list_body_xl" parent="@style/list_body_xl" />
+    <style name="fixed_list_body_xs" parent="@style/list_body_xs" />
+    <style name="fixed_list_primary_l" parent="@style/list_primary_l" />
+    <style name="fixed_list_primary_l_bold" parent="@style/list_primary_l_bold" />
+    <style name="fixed_list_primary_s_bold" parent="@style/list_primary_s_bold" />
+    <style name="fixed_list_primary_xl" parent="@style/list_primary_xl" />
+    <style name="fixed_list_primary_xl_bold" parent="@style/list_primary_xl_bold" />
+    <style name="fixed_list_primary_xs" parent="@style/list_primary_xs" />
+    <style name="fixed_list_primary_xs_bold" parent="@style/list_primary_xs_bold" />
+    <style name="fixed_list_primary_xxs" parent="@style/list_primary_xxs" />
+    <style name="fixed_list_primary_xxs_bold" parent="@style/list_primary_xxs_bold" />
+    <style name="fixed_list_secondary_l" parent="@style/list_secondary_l" />
+    <style name="fixed_list_secondary_s" parent="@style/list_secondary_s" />
+    <style name="fixed_list_secondary_xl" parent="@style/list_secondary_xl" />
+    <style name="fixed_list_secondary_xs" parent="@style/list_secondary_xs" />
+    <style name="fixed_list_secondary_xxs" parent="@style/list_secondary_xxs" />
+    <style name="fixed_notification_info_l" parent="@style/notification_info_l" />
+    <style name="fixed_notification_info_xl" parent="@style/notification_info_xl" />
+    <style name="fixed_random_access_s" parent="@style/random_access_s" />
+    <style name="fixed_separator_primary_s" parent="@style/separator_primary_s" />
+    <style name="fixed_separator_secondary_l" parent="@style/separator_secondary_l" />
+    <style name="fixed_separator_secondary_s" parent="@style/separator_secondary_s" />
+    <style name="fixed_title_primary_xs" parent="@style/title_primary_xs" />
+    <style name="fixed_title_secondary_l" parent="@style/title_secondary_l" />
+    <style name="fixed_title_secondary_xl" parent="@style/title_secondary_xl" />
+</resources>

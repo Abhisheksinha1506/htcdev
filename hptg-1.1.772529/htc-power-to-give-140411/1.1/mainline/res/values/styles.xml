@@ -1,0 +1,27 @@
+<resources xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <style name="PowerToGiveTheme" parent="@style/HtcDeviceDefault">
+        <item name="android:windowBackground">@color/window_background</item>
+        <item name="actionBarStyle">@style/StyledActionBar</item>
+        <item name="actionBarTabStyle">@style/StyledActionBarTabView</item>
+        <item name="android:actionBarSize">@dimen/ab_height</item>
+        <item name="android:actionBarStyle">@style/StyledActionBar</item>
+        <item name="android:actionBarTabStyle">@style/StyledActionBarTabView</item>
+        <item name="android:actionOverflowButtonStyle">@style/HtcOverFlow</item>
+        <item name="android:itemBackground">@drawable/common_b_bg_div</item>
+        <item name="android:itemTextAppearance">@style/darklist_primary_s</item>
+    </style>
+    
+    <style name="FullscreenTheme" parent="android:Theme.Holo">
+        <item name="android:actionBarStyle">@style/FullscreenActionBarStyle</item>
+        <item name="android:windowActionBarOverlay">true</item>
+        <item name="android:windowBackground">@null</item>
+        <item name="buttonBarStyle">?android:attr/buttonBarStyle</item>
+        <item name="buttonBarButtonStyle">?android:attr/buttonBarButtonStyle</item>
+    </style>
+
+    <style name="FullscreenActionBarStyle" parent="android:Widget.Holo.ActionBar">
+        <item name="android:background">@color/black_overlay</item>
+    </style>
+
+</resources>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<resources xmlns:android="http://schemas.android.com/apk/res/android">
+    <style name="HtcSpinnerStyle">
+        <!-- skinable attribute -->
+        <item name="android:drawable">@drawable/htcspinner</item>
+	<!-- skinable attribute -->
+        <item name="overlay_color">@color/overlay_color</item>
+    </style>
+    <style name="HtcSpinnerStyle.Dark">
+        <!-- skinable attribute -->
+        <item name="android:drawable">@drawable/htcspinner</item>
+    </style>
+</resources>

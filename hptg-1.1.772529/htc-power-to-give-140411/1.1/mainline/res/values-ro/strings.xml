@@ -1,0 +1,375 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- This file is part of BOINC. http://boinc.berkeley.edu Copyright (C) 2012 University of California  BOINC is free software; you can redistribute it and/or modify it under the terms of the GNU Lesser General Public License as published by the Free Software Foundation, either version 3 of the License, or (at your option) any later version.  BOINC is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the GNU Lesser General Public License for more details.  You should have received a copy of the GNU Lesser General Public License along with BOINC.  If not, see <http://www.gnu.org/licenses/>. -->
+<resources>
+<!-- Do not translate -->
+	<!--<string name="app_name">HTC Power To Give</string>-->
+<!-- Do not translate -->
+	<!--<string name="app_name_in_launcher">Power To Give</string>-->
+
+<!-- generic. used by multiple Activities/tabs -->
+    <string name="generic_loading">Se încarcă! Aşteptaţi&#8230;</string><!--Loading! Please wait&#8230;-->
+
+<!-- attach project -->
+<!-- project list -->
+    <string name="attachproject_list_header">Alegeţi un proiect</string><!--Choose a project-->
+    <string name="attachproject_list_manual_button">Adăugare proiect prin URL</string><!--Add project by URL-->
+    <string name="attachproject_list_manual_dialog_title">Introduceţi URL proiect</string><!--Enter project URL-->
+    <string name="attachproject_list_manual_dialog_button">Adăugare proiect</string><!--Add project-->
+    <string name="attachproject_list_manual_no_url">Introduceţi URL proiect</string><!--Please enter project URL-->
+    <string name="attachproject_list_acctmgr_button">Adăugare manager cont</string><!--Add account manager-->
+    <string name="attachproject_list_no_internet">Nicio conexiune la Internet</string><!--No Internet connection-->
+
+<!-- project login -->
+    <string name="attachproject_login_loading">Se contactează serverul proiectului&#8230;</string><!--Contacting project server&#8230;-->
+    <string name="attachproject_login_image_description">Siglă proiect.</string><!--Project logo.-->
+    <string name="attachproject_login_header_general_area">Domeniu general:</string><!--General area:-->
+    <string name="attachproject_login_header_specific_area">Domeniu specific:</string><!--Specific area:-->
+    <string name="attachproject_login_header_description">Descriere</string><!--Description-->
+    <string name="attachproject_login_header_categories">Categorii</string><!--Categories-->
+    <string name="attachproject_login_header_home">Pagină de pornire:</string><!--Home:-->
+    <string name="attachproject_login_header_url">Site Web:</string><!--Website:-->
+    <string name="attachproject_login_header_platform">Android:</string><!--Android:-->
+    <string name="attachproject_login_platform_supported">Tipul dispozitivului este acceptat de acest proiect</string><!--Device type is supported by this project-->
+    <string name="attachproject_login_platform_not_supported">Dispozitivul nu este acceptat de acest proiect</string><!--Device is not supported by this project-->
+    <string name="attachproject_login_category_terms_of_use">Termeni de utilizare pentru</string><!--Terms of use for-->
+    <string name="attachproject_login_accept_terms_of_use">Prin crearea unui cont cu acest proiect, acceptaţi termenii de utilizare de mai sus.</string><!--By creating an account with this project, you accept the terms of use as shown above.-->
+    <string name="attachproject_login_category_login">Conectare cu cont existent</string><!--Sign in with existing account-->
+    <string name="attachproject_login_header_id_email">E-mail</string><!--Email-->
+    <string name="attachproject_login_header_id_name">Nume</string><!--Name-->
+    <string name="attachproject_login_header_id_username">Nume utilizator</string><!--Username-->
+    <string name="attachproject_login_header_pwd">Parolă</string><!--Password-->
+<!-- ex. New to Einstein project?-->
+    <string name="attachproject_login_category_creation">Nou la</string><!--New to -->
+    <string name="attachproject_login_header_creation_enabled">Înregistraţi un cont pentru a participa:</string><!--Register an account to participate:-->
+    <string name="attachproject_login_header_creation_client_disabled">Vizitaţi site-ul web al proiectului pentru a crea un cont:</string><!--Visit project website to create an account:-->
+    <string name="attachproject_login_header_creation_disabled">Proiectul nu permite în prezent crearea de conturi noi!</string><!--Project does currently not allow creation of new accounts!-->
+    <string name="attachproject_login_button_registration">Înregistrare</string><!--Register-->
+    <string name="attachproject_login_button_login">Conectare</string><!--Sign in-->
+    <string name="attachproject_login_button_forgotpw">Parolă uitată</string><!--Forgot Password-->
+    <string name="attachproject_login_error_toast">Contactare proiect nereuşită!</string><!--Contacting project failed!-->
+    <string name="attachproject_login_attached">Ataşat</string><!--Attached-->
+<!-- project registration -->
+<!-- ex. Account registration for Einstein project?-->
+    <string name="attachproject_registration_header">Înregistrare cont pentru</string><!--Account registration for -->
+    <string name="attachproject_registration_header_url">Proiect</string><!--Project-->
+    <string name="attachproject_registration_header_email">E-mail</string><!--Email-->
+    <string name="attachproject_registration_header_username">Nume</string><!--Name-->
+    <string name="attachproject_registration_header_teamname">Echipă</string><!--Team-->
+    <string name="attachproject_registration_header_pwd">Parolă</string><!--Password-->
+<!-- Retype password -->
+    <string name="attachproject_registration_header_pwd_confirm">Reintroduceţi</string><!--Retype-->
+<!-- Create account -->
+    <string name="attachproject_registration_button">Creare</string><!--Create-->
+<!-- account manager -->
+    <string name="attachproject_acctmgr_header">Adăugare manager cont</string><!--Add account manager-->
+    <string name="attachproject_acctmgr_header_url">URL</string><!--URL-->
+    <string name="attachproject_acctmgr_header_name">Utilizator</string><!--User-->
+    <string name="attachproject_acctmgr_header_pwd">Parolă</string><!--Password-->
+    <string name="attachproject_acctmgr_header_pwd_confirm">Reintroduceţi</string><!--Retype-->
+    <string name="attachproject_acctmgr_button">Adăugare</string><!--Add-->
+<!-- error strings -->
+    <string name="attachproject_error_wrong_name">Utilizator negăsit</string><!--User not found-->
+    <string name="attachproject_error_short_pwd">Parola este prea scurtă</string><!--Password too short-->
+    <string name="attachproject_error_no_internet">Eroare conexiune</string><!--Connection failure-->
+    <string name="attachproject_error_pwd_no_match">Parolele nu corespund</string><!--Passwords do not match-->
+    <string name="attachproject_error_no_url">Introduceţi URL</string><!--Please enter URL-->
+    <string name="attachproject_error_no_email">Introduceţi adresa de e-mail</string><!--Please enter Email address-->
+    <string name="attachproject_error_no_pwd">Introduceţi o parolă</string><!--Please enter a password-->
+    <string name="attachproject_error_no_name">Introduceţi numele de utilizator</string><!--Please enter user name-->
+    <string name="attachproject_error_unknown">eşec</string><!--failed-->
+    <string name="attachproject_error_bad_username">Nume de utilizator refuzat</string><!--User name refused-->
+    <string name="attachproject_error_email_in_use">E-mail-ul este deja folosit</string><!--Email is already in use-->
+    <string name="attachproject_error_project_down">Proiectul este offline</string><!--Project is offline-->
+    <string name="attachproject_error_email_bad_syntax">E-mail refuzat</string><!--Email refused-->
+    <string name="attachproject_error_bad_pwd">Parolă refuzată</string><!--Password refused-->
+    <string name="attachproject_error_creation_disabled">Crearea de conturi este dezactivată pentru acest proiect</string><!--Account creation is disabled on this project-->
+    <string name="attachproject_error_invalid_url">URL incorect</string><!--Invalid URL-->
+<!-- working activity -->
+    <string name="attachproject_working_back_button">Înapoi</string><!--Back-->
+    <string name="attachproject_working_finish_button">Terminare</string><!--Finish-->
+    <string name="attachproject_working_check_desc">Reuşită</string><!--Successful-->
+    <string name="attachproject_working_failed_desc">Nereuşită</string><!--Failed-->
+    <string name="attachproject_working_ongoing">&#8230;</string>
+    <string name="attachproject_working_finished">.</string>
+    <string name="attachproject_working_description">:</string>
+    <string name="attachproject_working_connect">Conectare</string><!--Connect-->
+    <string name="attachproject_working_verify">Verificare cont</string><!--Verify account-->
+    <string name="attachproject_working_register">Înregistrare cont</string><!--Register account-->
+    <string name="attachproject_working_login">Conectare</string><!--Log in-->
+    <string name="attachproject_working_acctmgr">Adăugare manager cont</string><!--Add account manager-->
+    <string name="attachproject_working_acctmgr_sync">Sincronizare</string><!--Synchronize-->
+
+<!-- tab names -->
+    <string name="tab_status">Stare</string><!--Status-->
+    <string name="tab_projects">Proiecte</string><!--Projects-->
+    <string name="tab_tasks">Activităţi</string><!--Tasks-->
+    <string name="tab_transfers">Transferuri</string><!--Transfers-->
+    <string name="tab_preferences">Preferinţe</string><!--Preferences-->
+    <string name="tab_notices">Note</string><!--Notices-->
+    <string name="tab_desc">Navigare</string><!--Navigation-->
+
+<!-- status strings -->
+    <string name="status_running">Se procesează</string><!--Computing-->
+    <string name="status_running_long">Vă mulţumim pentru participare.</string><!--Thank you for participating.-->
+    <string name="status_paused">Suspendat</string><!--Suspended-->
+    <string name="status_idle">Nimic de făcut</string><!--Nothing to do-->
+    <string name="status_idle_long">Se aşteaptă activităţi&#8230;</string><!--Waiting for tasks&#8230;-->
+    <string name="status_computing_disabled">Suspendat</string><!--Suspended-->
+    <string name="status_computing_disabled_long">Apăsaţi redare pentru a relua reţeaua şi procesarea.</string><!--Press play to resume network and computation.-->
+    <string name="status_launching">Se porneşte&#8230;</string><!--Starting&#8230;-->
+    <string name="status_noproject">Alegeţi un proiect la care să participaţi.</string><!--Choose a project to participate in.-->
+    <string name="status_closing">Se închide&#8230;</string><!--Closing&#8230;-->
+    <string name="status_benchmarking">Se testează&#8230;</string><!--Benchmarking&#8230;-->
+    <string name="status_image_description">imagine proiect</string><!--project image-->
+    <string name="status_task_paused">Activităţi suspendate.</string><!--Tasks suspended.-->
+    <string name="status_task_idle">Nimic de făcut.</string><!--Nothing to do.-->
+    <string name="status_task_computing_disabled">Activităţi suspendate.</string><!--Tasks suspended.-->
+    
+<!-- preferences tab strings -->
+    <string name="prefs_loading">Se citesc preferinţele&#8230;</string><!--Reading preferences&#8230;-->
+    <string name="prefs_submit_button">Salvare</string><!--Save-->
+    <string name="prefs_dialog_title">Introduceţi valoarea nouă</string><!--Enter new value-->
+    <string name="prefs_dialog_title_selection">Selectare</string><!--Select-->
+    <string name="prefs_category_general">Generale</string><!--General-->
+    <string name="prefs_category_network">Reţea</string><!--Network-->
+    <string name="prefs_category_power">Alimentare</string><!--Power-->
+    <string name="prefs_category_cpu">CPU</string><!--CPU-->
+    <string name="prefs_category_storage">Stocare</string><!--Storage-->
+    <string name="prefs_category_memory">Memorie</string><!--Memory-->
+    <string name="prefs_category_debug">Depanare</string><!--Debug-->
+    <string name="prefs_show_advanced_header">Afişare preferinţe şi comenzi complexe&#8230;</string><!--Show advanced preferences and controls&#8230;-->
+    <string name="prefs_suspend_when_screen_on">Pauză procesare când ecranul este pornit</string><!--Pause computation when screen is on-->
+	<string name="prefs_stationary_device_mode_header">Mod dispozitiv staţionar</string><!--Stationary device mode-->
+	<string name="prefs_stationary_device_mode_description">Se permite procesarea indiferent de preferinţele de alimentare. Se activează numai dacă dispozitivul nu are baterie.</string><!--Allows computation regardless of Power preferences. Only enable if device does not have a battery.-->
+    <string name="prefs_power_source_header">Surse de alimentare pentru procesare</string><!--Power sources for computation-->
+<!-- Not translate HTC Power To Give -->
+    <string name="prefs_power_source_description">Selectează sursele de alimentare pe care HTC Power To Give le poate folosi pentru procesare.</string><!--Selects power sources HTC Power To Give is allowed to use for computation.-->
+    <string name="prefs_power_source_ac">Priză</string><!--Wall socket-->
+    <string name="prefs_power_source_usb">Conexiune USB</string><!--USB connection-->
+    <string name="prefs_power_source_wireless">Încărcător wireless</string><!--Wireless charger-->
+    <string name="prefs_power_source_battery">Baterie</string><!--Battery-->
+    <string name="battery_charge_min_pct_header">Nivel min. baterie</string><!--Min. battery level-->
+<!-- Not translate HTC Power To Give -->
+    <string name="battery_charge_min_pct_description">HTC Power To Give suspendă procesarea sub nivelul de încărcare definit al bateriei.</string><!--HTC Power To Give suspends computation below defined battery charge level.-->
+    <string name="battery_temperature_max_header">Temperatură max. baterie</string><!--Max. battery temperature-->
+<!-- Not translate HTC Power To Give -->
+    <string name="battery_temperature_max_description">HTC Power To Give suspendă procesarea peste temperatura definită a bateriei. Nu se recomandă modificarea acestei valori.</string><!--HTC Power To Give suspends computation above defined battery temperature. It is not recommended to change this value.-->
+    <string name="prefs_disk_max_pct_header">Spaţiu de stocare max. utilizat</string><!--Max. used storage space-->
+<!-- Not translate HTC Power To Give -->
+    <string name="prefs_disk_max_pct_description">Ce procent din spaţiul de stocare al dispozitivului dvs. poate fi folosit de HTC Power To Give?</string><!--How many percent of your device\'s storage space is HTC Power To Give allowed to use?-->
+    <string name="prefs_disk_min_free_gb_header">Spaţiu de stocare min. liber</string><!--Min. spare storage-->
+    <string name="prefs_disk_min_free_gb_description">Cât spaţiu de stocare trebuie să rămână liber pe dispozitiv?</string><!--How much of your device\'s storage space shall stay free?-->
+    <string name="prefs_disk_access_interval_header">Interval de acces</string><!--Access interval-->
+    <string name="prefs_disk_access_interval_description">Sugerează un interval între accesările discului</string><!--Suggests an interval between disk accesses-->
+    <string name="prefs_network_daily_xfer_limit_mb_header">Limită de transfer zilnic</string><!--Daily transfer limit-->
+<!-- Not translate HTC Power To Give -->
+    <string name="prefs_network_daily_xfer_limit_mb_description">Limitează traficul de date zilnic produs de HTC Power To Give.</string><!--Limits the daily data traffic caused by HTC Power To Give.-->
+    <string name="prefs_network_wifi_only_header">Transfer activităţi numai prin Wi-Fi</string><!--Transfer tasks on WiFi only-->
+    <string name="prefs_autostart_header">Pornire automată</string><!--Autostart-->
+    <string name="prefs_show_notification_header">Afişare notificare la suspendare</string><!--Show notification when suspended-->
+    <string name="prefs_cpu_number_cpus_header">Nuclee CPU folosite</string><!--Used CPU cores-->
+<!-- Not translate HTC Power To Give -->
+    <string name="prefs_cpu_number_cpus_description">Limitează numărul de nuclee CPU folosite de HTC Power To Give pentru procesare.</string><!--Limits the number of CPU cores HTC Power To Give uses for computation.-->
+    <string name="prefs_cpu_other_load_suspension_header">Pauză la utilizare CPU peste</string><!--Pause at CPU usage above-->
+<!-- Not translate HTC Power To Give -->
+    <string name="prefs_cpu_other_load_suspension_description">Determină când HTC Power To Give face pauză de procesare datorită utilizării CPU de către alte aplicaţii.</string><!--Determines when HTC Power To Give pauses computation due to other app\'s CPU usage.-->
+    <string name="prefs_cpu_time_max_header">Limită CPU</string><!--CPU limit-->
+<!-- Not translate HTC Power To Give -->
+    <string name="prefs_cpu_time_max_description">Limitează timpul CPU folosit de HTC Power To Give pentru procesare.</string><!--Limits the CPU time HTC Power To Give uses for computation.-->
+    <string name="prefs_memory_max_idle_header">Limită RAM</string><!--RAM limit-->
+    <string name="prefs_memory_max_idle_description">Limitează cantitatea de RAM care poate fi ocupată de activităţi.</string><!--Limits the amount of RAM tasks are allowed to occupy.-->
+<!-- Do not translate -->
+	<!--<string name="prefs_client_log_flags_header">HTC Power To Give Client log flags</string>-->
+<!-- Do not translate -->
+	<!--<string name="prefs_gui_log_level_header">GUI log level</string>-->
+<!-- Do not translate -->
+	<!--<string name="prefs_gui_log_level_description">Specifies verbosity of GUI log messages.</string>-->
+<!-- Do not translate -->
+	<!--<string name="prefs_unit_mb">MB</string>-->
+<!-- Do not translate -->
+	<!--<string name="prefs_unit_gb">GB</string>-->
+<!-- Do not translate -->
+	<!--<string name="prefs_unit_pct">%</string>-->
+<!-- Do not translate -->
+	<!--<string name="prefs_unit_celcius">&#0176;C</string>-->
+<!-- seconds -->
+    <string name="prefs_unit_seconds">s</string><!--s-->
+    <string name="prefs_romaing_option_alert">Pot apărea taxe suplimentare în funcţie de abonamentul de date.</string><!--Additional charges may apply per data plan.-->
+<!-- preferences confirm dialog -->
+    <string name="prefs_confirm_uncheck_wifi_only_title">Avertisment taxă de date</string><!--Data fee warning-->
+    <string name="prefs_confirm_uncheck_wifi_only_message">Utilizarea acestui serviciu prin conexiunea mobilă poate implica taxe suplimentare de la furnizorul dvs. dacă nu aveţi un abonament de date nelimitat. Doriţi să continuaţi?</string><!--Using this service over your mobile network connection may result in additional fees from your wireless provider if you do not have an unlimited data plan. Do you want to continue?-->
+
+<!-- projects tab strings -->
+    <string name="projects_loading">Se citesc proiectele&#8230;</string><!--Reading projects&#8230;-->
+    <string name="projects_add">Adăugare proiect</string><!--Add project-->
+    <string name="projects_icon">Pictogramă proiect</string><!--Project icon-->
+    <string name="projects_credits_header">Credit:</string><!--Credit:-->
+    <string name="projects_credits_host_header">(pe acest dispozitiv)</string><!--(on this device)-->
+    <string name="projects_credits_user_header">(total)</string><!--(total)-->
+<!-- project status strings -->
+    <string name="projects_status_suspendedviagui">Suspendat de utilizator</string><!--Suspended by user-->
+    <string name="projects_status_dontrequestmorework">Nu se vor obţine activităţi noi</string><!--Won\'t get new tasks-->
+    <string name="projects_status_ended">Proiect încheiat - se poate elimina</string><!--Project ended -/ OK to remove-->
+    <string name="projects_status_detachwhendone">Se va elimina la terminarea activităţilor</string><!--Will remove when tasks done-->
+    <string name="projects_status_schedrpcpending">Solicitare programator în aşteptare</string><!--Scheduler request pending-->
+    <string name="projects_status_schedrpcinprogress">Solicitare programator în curs</string><!--Scheduler request in progress-->
+    <string name="projects_status_trickleuppending">Mesaj trickle up în aşteptare</string><!--Trickle up message pending-->
+    <string name="projects_status_backoff">Comunicare programată în:</string><!--Communication scheduled in:-->
+<!-- project controls -->
+    <string name="projects_control_dialog_title">Comenzi proiect:</string><!--Project commands:-->
+    <string name="projects_control_visit_website">Vizitare site web</string><!--Visit website-->
+    <string name="projects_control_update">Actualizare</string><!--Update-->
+    <string name="projects_control_remove">Eliminare</string><!--Remove-->
+    <string name="projects_control_suspend">Suspendare</string><!--Suspend-->
+    <string name="projects_control_resume">Reluare</string><!--Resume-->
+    <string name="projects_control_nonewtasks">Nicio activitate nouă</string><!--No new tasks-->
+    <string name="projects_control_allownewtasks">Permitere activităţi noi</string><!--Allow new tasks-->
+    <string name="projects_control_reset">Resetare</string><!--Reset-->
+    <string name="projects_control_dialog_title_acctmgr">Comenzi manager cont:</string><!--Account manager commands:-->
+    <string name="projects_control_sync_acctmgr">Sincronizare</string><!--Synchronize-->
+    <string name="projects_control_remove_acctmgr">Dezactivare</string><!--Disable-->
+<!-- project confirm dialog -->
+    <string name="projects_confirm_detach_title">Eliminare proiect?</string><!--Remove project?-->
+<!-- Not translate HTC Power To Give -->
+    <string name="projects_confirm_detach_message">Sigur eliminaţi %1$s din HTC Power To Give?</string><!--Are you sure you want to remove %1$s from HTC Power To Give?-->
+    <string name="projects_confirm_detach_confirm">Eliminare</string><!--Remove-->
+    <string name="projects_confirm_reset_title">Resetare proiect</string><!--Reset project-->
+    <string name="projects_confirm_reset_message">Sigur resetaţi %1$s\?</string><!--Are you sure you want to reset %1$s\?-->
+    <string name="projects_confirm_reset_confirm">Resetare</string><!--Reset-->
+    <string name="projects_confirm_remove_acctmgr_title">Dezactivare manager cont</string><!--Disable account manager-->
+    <string name="projects_confirm_remove_acctmgr_message">Sigur încetaţi utilizarea %1$s\?</string><!--Are you sure you want to stop using %1$s\?-->
+    <string name="projects_confirm_remove_acctmgr_confirm">Dezactivare</string><!--Disable-->
+
+<!-- tasks tab strings -->
+    <string name="tasks_header_name">Nume activitate:</string><!--Task Name:-->
+    <string name="tasks_header_elapsed_time">Durată:</string><!--Elapsed time:-->
+    <string name="tasks_header_project_paused">(suspendat)</string><!--(suspended)-->
+    <string name="tasks_header_deadline">Termen:</string><!--Deadline:-->
+    <string name="tasks_result_new">nou</string><!--new-->
+    <string name="tasks_result_files_downloading">se aşteaptă descărcarea</string><!--waiting for download-->
+    <string name="tasks_result_files_downloaded">descărcare terminată</string><!--download complete-->
+    <string name="tasks_result_compute_error">eroare de procesare</string><!--computation error-->
+    <string name="tasks_result_files_uploading">se încarcă</string><!--uploading-->
+    <string name="tasks_result_files_uploaded">încărcare terminată</string><!--upload complete-->
+    <string name="tasks_result_aborted">abandonat</string><!--aborted-->
+    <string name="tasks_result_upload_failed">încărcare nereuşită</string><!--upload failed-->
+    <string name="tasks_result_overdue">overdue</string>
+    <string name="tasks_active_uninitialized">pregătit</string><!--ready-->
+    <string name="tasks_active_executing">în execuţie</string><!--running-->
+    <string name="tasks_active_suspended">suspendat</string><!--suspended-->
+    <string name="tasks_active_abort_pending">se suspendă</string><!--suspending-->
+    <string name="tasks_active_quit_pending">se suspendă</string><!--suspending-->
+    <string name="tasks_custom_suspended_via_gui">suspendat</string><!--suspended-->
+    <string name="tasks_custom_project_suspended_via_gui">proiect suspendat</string><!--project suspended-->
+    <string name="tasks_custom_ready_to_report">gata de raportare</string><!--ready to report-->
+    <string name="tasks_cmd_pause_task">Pauză activitate</string><!--Pause Task-->
+    <string name="tasks_cmd_resume_task">Reluare activitate</string><!--Resume Task-->
+    <string name="tasks_cmd_delete_task">Ştergere activitate</string><!--Delete Task-->
+
+<!-- confirmation dialog -->
+    <string name="confirm_abort_task_title">Abandonare activitate?</string><!--Abort task?-->
+    <string name="confirm_abort_task_message">Abandonare activitate:</string><!--Abort task:-->
+    <string name="confirm_abort_task_confirm">Abandonare</string><!--Abort-->
+    <string name="confirm_cancel">Anulare</string><!--Cancel-->
+    <string name="confirm_image_desc">Dialog de confirmare</string><!--Confirmation dialog-->
+
+<!-- transfers tab strings -->
+    <string name="trans_loading">Se citesc transferurile&#8230;</string><!--Reading transfers&#8230;-->
+    <string name="trans_upload">Încărcare</string><!--Upload-->
+    <string name="trans_download">Descărcare</string><!--Download-->
+    <string name="trans_retryin">reîncercare în</string><!--retry in-->
+    <string name="trans_failed">eşec</string><!--failed-->
+    <string name="trans_suspended">suspendat</string><!--suspended-->
+    <string name="trans_active">activ</string><!--active-->
+    <string name="trans_pending">în aşteptare</string><!--pending-->
+    <string name="trans_projectbackoff">retragere proiect</string><!--project backoff-->
+    <string name="trans_header_name">Fişier:</string><!--File:-->
+    <string name="trans_control_retry">Reîncercare transferuri</string><!--Retry transfers-->
+    <string name="confirm_abort_trans_title">Abandonare transfer?</string><!--Abort transfer?-->
+    <string name="confirm_abort_trans_message">Abandonare fişier:</string><!--Abort File:-->
+    <string name="confirm_abort_trans_confirm">Abandonare</string><!--Abort-->
+
+<!-- notices tab strings -->
+    <string name="notices_loading">Se citesc notele&#8230;</string><!--Reading notices&#8230;-->
+
+<!-- eventlog tab strings -->
+    <string name="eventlog_loading">Se încarcă mesajele din jurnal&#8230;</string><!--Loading log messages&#8230;-->
+<!-- Do not translate -->
+	<!--<string name="eventlog_client_header">Client Messages</string>-->
+<!-- Do not translate -->
+	<!--<string name="eventlog_gui_header">GUI Messages</string>-->
+    <string name="eventlog_copy_toast">Jurnal copiat în clipboard.</string><!--Log copied to clipboard.-->
+<!-- Not translate HTC Power To Give, Android -->
+    <string name="eventlog_email_subject">Jurnal de evenimente pentru HTC Power To Give pe Android:</string><!--Event Log for HTC Power To Give on Android:-->
+
+<!-- suspend reasons -->
+    <string name="suspend_unknown">Procesare suspendată.</string><!--Computation suspended.-->
+    <string name="suspend_batteries">Conectaţi dispozitivul la un încărcător pentru a continua procesarea.</string><!--Connect your device to a charger to continue computing.-->
+    <string name="suspend_screen_on">Opriţi ecranul pentru a continua procesarea.</string><!--Turn screen off to continue computing.-->
+    <string name="suspend_useractive">Utilizatorul este activ.</string><!--User is active.-->
+    <string name="suspend_tod">Intervalul de timp pentru procesare a fost depăşit.</string><!--Out of computation time-/frame.-->
+<!-- Not translate HTC Power To Give -->
+    <string name="suspend_bm">HTC Power To Give vă testează dispozitivul&#8230;</string><!--HTC Power To Give is benchmarking your device&#8230;-->
+    <string name="suspend_disksize">Spaţiu insuficient pe disc.</string><!--Out of disk space.-->
+    <string name="suspend_cputhrottle">Accelerare CPU programată.</string><!--Scheduled CPU throttle.-->
+    <string name="suspend_noinput">Nicio activitate recentă a utilizatorului.</string><!--No recent user activity.-->
+    <string name="suspend_delay">Decalaj iniţializare.</string><!--Initialization delay.-->
+    <string name="suspend_exclusiveapp">O aplicaţie exclusivă este în execuţie.</string><!--An exclusive app is running.-->
+    <string name="suspend_cpu">Dispozitivul este ocupat cu alte aplicaţii.</string><!--Your device is busy with other apps.-->
+<!-- Not translate HTC Power To Give -->
+    <string name="suspend_network_quota">HTC Power To Give a atins limita de transfer prin reţea.</string><!--HTC Power To Give reached network transfer limit.-->
+    <string name="suspend_os">Oprit de Android.</string><!--Stopped by Android.-->
+    <string name="suspend_wifi">Nu este conectat la Wi-Fi.</string><!--Not connected to WiFi.-->
+    <string name="suspend_battery_charging">Bateria trebuie să se încarce înainte de a relua procesarea.</string><!--Battery needs to charge before resuming computation.-->
+    <string name="suspend_battery_charging_long">Procesarea se va relua când nivelul bateriei ajunge la %1$d%% (în prezent este %2$d%%)</string><!--Computing will resume when battery charge reaches %1$d%% (currently %2$d%%)-->
+    <string name="suspend_battery_overheating">Se aşteaptă răcirea bateriei</string><!--Waiting for battery to cool down-->
+    <string name="suspend_user_req">Se reia procesarea&#8230;</string><!--Resuming computation&#8230;-->
+    <string name="suspend_network_user_req">manual.</string><!--manually.-->
+
+<!-- rpc reasons -->
+    <string name="rpcreason_userreq">Solicitat de utilizator</string><!--Requested by user-->
+    <string name="rpcreason_needwork">Pentru a prelua lucru</string><!--To fetch work-->
+    <string name="rpcreason_resultsdue">Pentru a raporta activităţi finalizate</string><!--To report completed tasks-->
+    <string name="rpcreason_trickleup">Pentru a trimite un mesaj trickle-up</string><!--To send trickle-/up message-->
+    <string name="rpcreason_acctmgrreq">Solicitat de managerul contului</string><!--Requested by account manager-->
+    <string name="rpcreason_init">Iniţializare proiect</string><!--Project initialization-->
+    <string name="rpcreason_projectreq">Solicitat de proiect</string><!--Requested by project-->
+    <string name="rpcreason_unknown">Motiv necunoscut</string><!--Unknown reason-->
+
+<!-- menu -->
+    <string name="menu_refresh">Reîmprospătare</string><!--Refresh-->
+    <string name="menu_emailto">Trimitere ca e-mail</string><!--Send as Email-->
+    <string name="menu_copy">Copiere în clipboard</string><!--Copy to Clipboard-->
+    <string name="menu_eventlog">Jurnal de evenimente</string><!--Event Log-->
+    <string name="menu_exit">Ieşire</string><!--Exit-->
+    <string name="menu_run_mode_disable">Suspendare</string><!--Suspend-->
+    <string name="menu_run_mode_enable">Reluare</string><!--Resume-->
+    <string name="menu_about">Despre</string><!--About-->
+    <string name="menu_help">Ajutor</string><!--Help-->
+
+<!-- about dialog -->
+    <string name="about_button">Revenire</string><!--Return-->
+    <string name="about_title">Despre</string><!--About-->
+<!-- Do not translate -->
+	<!--<string name="about_name">HTC Power To Give</string>-->
+    <string name="about_version">Versiune</string><!--Version-->
+<!-- Not translate HTC Power To Give, BOINC -->
+    <string name="about_name_desc">HTC, sigla HTC şi HTC Power To Give sunt mărci comerciale ale HTC Corporation.\n\nHTC Power To Give a fost realizat folosind BOINC (Berkeley Open Infrastructure for Network Computing), software open source dezvoltat la University of California, Berkeley, SUA cu finanţare de la National Science Foundation.</string><!--HTC, the HTC logo, and HTC Power To Give are trademarks of HTC Corporation.\n\nHTC Power To Give was built using BOINC (Berkeley Open Infrastructure for Network Computing), open source software developed at University of California, Berkeley, USA with funding from the National Science Foundation.-->
+    <string name="about_copyright">Copyright \u00A9 2014 HTC Corporation. Toate drepturile rezervate.</string><!--Copyright \u00A9 2014 HTC Corporation. All Rights Reserved.-->
+    
+<!-- welcome -->
+    <string name="welcome_title">Bun venit</string><!--Welcome-->
+<!-- Not translate HTC Power To Give, Web Url -->
+    <string name="welcome_message">Bun venit la aplicaţia HTC Power To Give. Faceţi acum parte din cea mai mare reţea mondială de procesare voluntară distribuită.\n\nParticipând la HTC Power To Give, realizaţi ceva uimitor.\n\nAceastă aplicaţie vă permite să puneţi puterea de procesare nefolosită în slujba unor proiecte din întreaga lume, inclusiv cercetare ştiinţifică, de mediu şi medicală, care ar putea să aibă un impact profund asupra viitorului nostru.\n\nTot ce trebuie să faceţi acum este să alegeţi proiectele pe care doriţi să le susţineţi, să vă înregistraţi în acestea şi - după ce telefonul dvs. este conectat la Wi-Fi şi se încarcă - va începe să primească porţiuni mici din proiecte mari de cercetare, le va rezolva şi le va trimite înapoi.\n\nUrmărind ultimele ştiri de pe canalele HTC, veţi fi la curent cu cele mai noi ştiri, veţi descoperi noi proiecte disponibile prin platforma HTC Power To Give şi veţi vedea progresele uluitoare ale cercetării care nu ar fi fost posibile fără eforturile noastre colective.\n\nVă rugăm aşadar să vă conectaţi şi să vă implicaţi în viitor.\n\nPentru informaţii suplimentare, vizitaţi <a href="http://www.htc.com/ptg">www.htc.com/ptg/</a>.</string><!--Welcome to the HTC Power To Give app. You are now part of the world\'s largest distributed volunteer computing network.\n\nBy participating in HTC Power To Give you are doing something amazing.\n\nThis app allows you to contribute your spare processing power to projects all around the world, including scientific, environmental and medical research, which could have a profound effect on all of our futures.\n\nAll you need to do now is choose the projects you want to support, register with them, and -/ once your phone is connected to WiFi and being charged -/ it will start receiving small pieces of big research projects, works them out and sends them back.\n\nBy following the latest news on HTC\'s channels, you can keep up to date on the latest news, discover new projects available through the HTC Power To Give platform, and see the amazing developments in research that without our collective efforts wouldn\'t be possible.\n\nSo please, plug in and be a part of the future.\n\nFor more information, please visit <a href="http://www.htc.com/ptg">www.htc.com/ptg/</a>.-->
+    <string name="welcome_begin">ÎNCEPE</string><!--BEGIN-->
+    
+<!-- terms of use -->
+    <string name="terms_of_use_title">Termeni de utilizare</string><!--Terms of Use-->
+    <string name="terms_of_use_agree">DE ACORD</string><!--AGREE-->
+    <string name="terms_of_use_disagree">NU SUNT DE ACORD</string><!--DISAGREE-->
+    
+<!-- generic -->
+    <string name="generic_yes">DA</string><!--YES-->
+    <string name="generic_no">NU</string><!--NO-->
+
+</resources>

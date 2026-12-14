@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<resources>
+    <!-- Sense 4.0 start -->
+    <dimen name="htc_list_item_height">96px</dimen>
+    <dimen name="htc_list_item_height_auto_motive">120px</dimen>
+    <dimen name="htc_list_item_height_popup_menu">84px</dimen>
+</resources>

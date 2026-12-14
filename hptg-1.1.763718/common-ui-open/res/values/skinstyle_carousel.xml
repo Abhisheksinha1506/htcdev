@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="CarouselStyle">
+        <!-- skinable attribute -->
+        <item name="android:drawable">@array/carousel_drawables</item>
+        <!-- skinable attribute -->
+        <item name="android:color">@array/carousel_colors</item>
+    </style>
+</resources>

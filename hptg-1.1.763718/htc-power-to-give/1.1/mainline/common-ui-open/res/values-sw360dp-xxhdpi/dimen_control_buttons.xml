@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<resources>
+    <!-- To define the diameter and strok of HtcProgressButton -->
+    <dimen name="progress_button_diameter_small">124px</dimen>
+    <dimen name="progress_button_diameter_middle">148px</dimen>
+    <dimen name="progress_button_stroke_small">12px</dimen>
+    <dimen name="progress_button_stroke_middle">12px</dimen>
+    <!-- To define the diameter and strok of HtcProgressButton -->
+    <dimen name="color_button_border_width">2px</dimen>
+</resources> 

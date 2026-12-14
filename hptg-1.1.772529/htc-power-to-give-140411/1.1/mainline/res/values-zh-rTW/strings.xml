@@ -1,0 +1,375 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- This file is part of BOINC. http://boinc.berkeley.edu Copyright (C) 2012 University of California  BOINC is free software; you can redistribute it and/or modify it under the terms of the GNU Lesser General Public License as published by the Free Software Foundation, either version 3 of the License, or (at your option) any later version.  BOINC is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the GNU Lesser General Public License for more details.  You should have received a copy of the GNU Lesser General Public License along with BOINC.  If not, see <http://www.gnu.org/licenses/>. -->
+<resources>
+<!-- Do not translate -->
+	<!--<string name="app_name">HTC Power To Give</string>-->
+<!-- Do not translate -->
+	<!--<string name="app_name_in_launcher">Power To Give</string>-->
+
+<!-- generic. used by multiple Activities/tabs -->
+    <string name="generic_loading">正在載入！請稍候&#8230;</string><!--Loading! Please wait&#8230;-->
+
+<!-- attach project -->
+<!-- project list -->
+    <string name="attachproject_list_header">選擇一個專案</string><!--Choose a project-->
+    <string name="attachproject_list_manual_button">依 URL 新增專案</string><!--Add project by URL-->
+    <string name="attachproject_list_manual_dialog_title">輸入專案 URL</string><!--Enter project URL-->
+    <string name="attachproject_list_manual_dialog_button">新增專案</string><!--Add project-->
+    <string name="attachproject_list_manual_no_url">請輸入專案 URL</string><!--Please enter project URL-->
+    <string name="attachproject_list_acctmgr_button">新增帳號管理員</string><!--Add account manager-->
+    <string name="attachproject_list_no_internet">沒有網際網路連線</string><!--No Internet connection-->
+
+<!-- project login -->
+    <string name="attachproject_login_loading">正在聯絡專案伺服器&#8230;</string><!--Contacting project server&#8230;-->
+    <string name="attachproject_login_image_description">專案標誌。</string><!--Project logo.-->
+    <string name="attachproject_login_header_general_area">一般區域：</string><!--General area:-->
+    <string name="attachproject_login_header_specific_area">特定區域：</string><!--Specific area:-->
+    <string name="attachproject_login_header_description">說明</string><!--Description-->
+    <string name="attachproject_login_header_categories">類別</string><!--Categories-->
+    <string name="attachproject_login_header_home">首頁：</string><!--Home:-->
+    <string name="attachproject_login_header_url">網站：</string><!--Website:-->
+    <string name="attachproject_login_header_platform">Android：</string><!--Android:-->
+    <string name="attachproject_login_platform_supported">此專案支援此裝置類型</string><!--Device type is supported by this project-->
+    <string name="attachproject_login_platform_not_supported">此專案不支援裝置</string><!--Device is not supported by this project-->
+    <string name="attachproject_login_category_terms_of_use">使用條款：</string><!--Terms of use for-->
+    <string name="attachproject_login_accept_terms_of_use">建立此專案的帳號即表示您接受以上所示的使用條款。</string><!--By creating an account with this project, you accept the terms of use as shown above.-->
+    <string name="attachproject_login_category_login">使用現有帳號登入</string><!--Sign in with existing account-->
+    <string name="attachproject_login_header_id_email">電子郵件</string><!--Email-->
+    <string name="attachproject_login_header_id_name">姓名</string><!--Name-->
+    <string name="attachproject_login_header_id_username">使用者名稱</string><!--Username-->
+    <string name="attachproject_login_header_pwd">密碼</string><!--Password-->
+<!-- ex. New to Einstein project?-->
+    <string name="attachproject_login_category_creation">初次使用</string><!--New to -->
+    <string name="attachproject_login_header_creation_enabled">註冊要參與的帳號：</string><!--Register an account to participate:-->
+    <string name="attachproject_login_header_creation_client_disabled">造訪專案網站以建立帳號：</string><!--Visit project website to create an account:-->
+    <string name="attachproject_login_header_creation_disabled">專案目前不允許建立新帳號！</string><!--Project does currently not allow creation of new accounts!-->
+    <string name="attachproject_login_button_registration">註冊</string><!--Register-->
+    <string name="attachproject_login_button_login">登入</string><!--Sign in-->
+    <string name="attachproject_login_button_forgotpw">忘記密碼</string><!--Forgot Password-->
+    <string name="attachproject_login_error_toast">無法聯絡專案伺服器！</string><!--Contacting project failed!-->
+    <string name="attachproject_login_attached">已附加</string><!--Attached-->
+<!-- project registration -->
+<!-- ex. Account registration for Einstein project?-->
+    <string name="attachproject_registration_header">帳號註冊：</string><!--Account registration for -->
+    <string name="attachproject_registration_header_url">專案</string><!--Project-->
+    <string name="attachproject_registration_header_email">電子郵件</string><!--Email-->
+    <string name="attachproject_registration_header_username">姓名</string><!--Name-->
+    <string name="attachproject_registration_header_teamname">團隊</string><!--Team-->
+    <string name="attachproject_registration_header_pwd">密碼</string><!--Password-->
+<!-- Retype password -->
+    <string name="attachproject_registration_header_pwd_confirm">重新輸入</string><!--Retype-->
+<!-- Create account -->
+    <string name="attachproject_registration_button">建立</string><!--Create-->
+<!-- account manager -->
+    <string name="attachproject_acctmgr_header">新增帳號管理員</string><!--Add account manager-->
+    <string name="attachproject_acctmgr_header_url">URL</string><!--URL-->
+    <string name="attachproject_acctmgr_header_name">使用者</string><!--User-->
+    <string name="attachproject_acctmgr_header_pwd">密碼</string><!--Password-->
+    <string name="attachproject_acctmgr_header_pwd_confirm">重新輸入</string><!--Retype-->
+    <string name="attachproject_acctmgr_button">新增</string><!--Add-->
+<!-- error strings -->
+    <string name="attachproject_error_wrong_name">找不到使用者</string><!--User not found-->
+    <string name="attachproject_error_short_pwd">密碼過短</string><!--Password too short-->
+    <string name="attachproject_error_no_internet">連線失敗</string><!--Connection failure-->
+    <string name="attachproject_error_pwd_no_match">密碼不符</string><!--Passwords do not match-->
+    <string name="attachproject_error_no_url">請輸入 URL</string><!--Please enter URL-->
+    <string name="attachproject_error_no_email">請輸入電子郵件地址</string><!--Please enter Email address-->
+    <string name="attachproject_error_no_pwd">請輸入密碼</string><!--Please enter a password-->
+    <string name="attachproject_error_no_name">請輸入使用者名稱</string><!--Please enter user name-->
+    <string name="attachproject_error_unknown">失敗</string><!--failed-->
+    <string name="attachproject_error_bad_username">使用者名稱被拒絕</string><!--User name refused-->
+    <string name="attachproject_error_email_in_use">電子郵件已在使用</string><!--Email is already in use-->
+    <string name="attachproject_error_project_down">專案已離線</string><!--Project is offline-->
+    <string name="attachproject_error_email_bad_syntax">電子郵件被拒絕</string><!--Email refused-->
+    <string name="attachproject_error_bad_pwd">密碼被拒絕</string><!--Password refused-->
+    <string name="attachproject_error_creation_disabled">對於此專案已停用帳號建立</string><!--Account creation is disabled on this project-->
+    <string name="attachproject_error_invalid_url">無效的 URL</string><!--Invalid URL-->
+<!-- working activity -->
+    <string name="attachproject_working_back_button">上一步</string><!--Back-->
+    <string name="attachproject_working_finish_button">完成</string><!--Finish-->
+    <string name="attachproject_working_check_desc">成功</string><!--Successful-->
+    <string name="attachproject_working_failed_desc">失敗</string><!--Failed-->
+    <string name="attachproject_working_ongoing">&#8230;</string>
+    <string name="attachproject_working_finished">.</string>
+    <string name="attachproject_working_description">:</string>
+    <string name="attachproject_working_connect">連線</string><!--Connect-->
+    <string name="attachproject_working_verify">驗證帳號</string><!--Verify account-->
+    <string name="attachproject_working_register">註冊帳號</string><!--Register account-->
+    <string name="attachproject_working_login">登入</string><!--Log in-->
+    <string name="attachproject_working_acctmgr">新增帳號管理員</string><!--Add account manager-->
+    <string name="attachproject_working_acctmgr_sync">同步</string><!--Synchronize-->
+
+<!-- tab names -->
+    <string name="tab_status">狀態</string><!--Status-->
+    <string name="tab_projects">專案</string><!--Projects-->
+    <string name="tab_tasks">工作</string><!--Tasks-->
+    <string name="tab_transfers">傳送</string><!--Transfers-->
+    <string name="tab_preferences">偏好設定</string><!--Preferences-->
+    <string name="tab_notices">通知</string><!--Notices-->
+    <string name="tab_desc">導航</string><!--Navigation-->
+
+<!-- status strings -->
+    <string name="status_running">計算</string><!--Computing-->
+    <string name="status_running_long">感謝您的參與。</string><!--Thank you for participating.-->
+    <string name="status_paused">已暫停</string><!--Suspended-->
+    <string name="status_idle">閒置</string><!--Nothing to do-->
+    <string name="status_idle_long">正在等待工作&#8230;</string><!--Waiting for tasks&#8230;-->
+    <string name="status_computing_disabled">已暫停</string><!--Suspended-->
+    <string name="status_computing_disabled_long">按下「播放」將恢復網路並繼續計算。</string><!--Press play to resume network and computation.-->
+    <string name="status_launching">啟動中&#8230;</string><!--Starting&#8230;-->
+    <string name="status_noproject">選擇要參與的專案。</string><!--Choose a project to participate in.-->
+    <string name="status_closing">正在關閉&#8230;</string><!--Closing&#8230;-->
+    <string name="status_benchmarking">正在進行基準評量&#8230;</string><!--Benchmarking&#8230;-->
+    <string name="status_image_description">專案影像</string><!--project image-->
+    <string name="status_task_paused">工作已暫停。</string><!--Tasks suspended.-->
+    <string name="status_task_idle">閒置。</string><!--Nothing to do.-->
+    <string name="status_task_computing_disabled">工作已暫停。</string><!--Tasks suspended.-->
+    
+<!-- preferences tab strings -->
+    <string name="prefs_loading">正在讀取偏好設定&#8230;</string><!--Reading preferences&#8230;-->
+    <string name="prefs_submit_button">儲存</string><!--Save-->
+    <string name="prefs_dialog_title">輸入新的值</string><!--Enter new value-->
+    <string name="prefs_dialog_title_selection">選取</string><!--Select-->
+    <string name="prefs_category_general">一般</string><!--General-->
+    <string name="prefs_category_network">網路</string><!--Network-->
+    <string name="prefs_category_power">電源</string><!--Power-->
+    <string name="prefs_category_cpu">CPU</string><!--CPU-->
+    <string name="prefs_category_storage">儲存空間</string><!--Storage-->
+    <string name="prefs_category_memory">記憶體</string><!--Memory-->
+    <string name="prefs_category_debug">除錯</string><!--Debug-->
+    <string name="prefs_show_advanced_header">顯示進階偏好設定和控制項&#8230;</string><!--Show advanced preferences and controls&#8230;-->
+    <string name="prefs_suspend_when_screen_on">螢幕開啟時暫停計算</string><!--Pause computation when screen is on-->
+	<string name="prefs_stationary_device_mode_header">定點裝置模式</string><!--Stationary device mode-->
+	<string name="prefs_stationary_device_mode_description">無論電源偏好設定為何均允許計算。只在裝置沒有電池時啟用。</string><!--Allows computation regardless of Power preferences. Only enable if device does not have a battery.-->
+    <string name="prefs_power_source_header">供計算使用的電源</string><!--Power sources for computation-->
+<!-- Not translate HTC Power To Give -->
+    <string name="prefs_power_source_description">選取 HTC Power To Give 能夠用來計算的電源。</string><!--Selects power sources HTC Power To Give is allowed to use for computation.-->
+    <string name="prefs_power_source_ac">牆面插座</string><!--Wall socket-->
+    <string name="prefs_power_source_usb">USB 連線</string><!--USB connection-->
+    <string name="prefs_power_source_wireless">無線充電器</string><!--Wireless charger-->
+    <string name="prefs_power_source_battery">電池</string><!--Battery-->
+    <string name="battery_charge_min_pct_header">電池電量下限</string><!--Min. battery level-->
+<!-- Not translate HTC Power To Give -->
+    <string name="battery_charge_min_pct_description">HTC Power To Give 在低於所定義的電池電量時將暫停計算。</string><!--HTC Power To Give suspends computation below defined battery charge level.-->
+    <string name="battery_temperature_max_header">電池溫度上限</string><!--Max. battery temperature-->
+<!-- Not translate HTC Power To Give -->
+    <string name="battery_temperature_max_description">HTC Power To Give 在高於所定義的電池溫度時將暫停計算。不建議變更此數值。</string><!--HTC Power To Give suspends computation above defined battery temperature. It is not recommended to change this value.-->
+    <string name="prefs_disk_max_pct_header">使用儲存空間上限</string><!--Max. used storage space-->
+<!-- Not translate HTC Power To Give -->
+    <string name="prefs_disk_max_pct_description">允許 HTC Power To Give 使用多少百分比的裝置儲存空間？</string><!--How many percent of your device\'s storage space is HTC Power To Give allowed to use?-->
+    <string name="prefs_disk_min_free_gb_header">備用儲存空間下限</string><!--Min. spare storage-->
+    <string name="prefs_disk_min_free_gb_description">裝置應該保留多少可用儲存空間？</string><!--How much of your device\'s storage space shall stay free?-->
+    <string name="prefs_disk_access_interval_header">存取間隔時間</string><!--Access interval-->
+    <string name="prefs_disk_access_interval_description">建議磁碟存取間的間隔時間</string><!--Suggests an interval between disk accesses-->
+    <string name="prefs_network_daily_xfer_limit_mb_header">每日傳輸限制</string><!--Daily transfer limit-->
+<!-- Not translate HTC Power To Give -->
+    <string name="prefs_network_daily_xfer_limit_mb_description">限制 HTC Power To Give 進行的每日資料傳輸量。</string><!--Limits the daily data traffic caused by HTC Power To Give.-->
+    <string name="prefs_network_wifi_only_header">只透過 Wi-Fi 進行傳輸工作</string><!--Transfer tasks on WiFi only-->
+    <string name="prefs_autostart_header">自動開始</string><!--Autostart-->
+    <string name="prefs_show_notification_header">暫停時顯示通知</string><!--Show notification when suspended-->
+    <string name="prefs_cpu_number_cpus_header">使用的 CPU 核心</string><!--Used CPU cores-->
+<!-- Not translate HTC Power To Give -->
+    <string name="prefs_cpu_number_cpus_description">限制 HTC Power To Give 進行計算所使用的 CPU 核心數量。</string><!--Limits the number of CPU cores HTC Power To Give uses for computation.-->
+    <string name="prefs_cpu_other_load_suspension_header">超出以下 CPU 使用量時將暫停</string><!--Pause at CPU usage above-->
+<!-- Not translate HTC Power To Give -->
+    <string name="prefs_cpu_other_load_suspension_description">測量 HTC Power To Give 因為其他應用程式的 CPU 使用量而暫停計算的時間點。</string><!--Determines when HTC Power To Give pauses computation due to other app\'s CPU usage.-->
+    <string name="prefs_cpu_time_max_header">CPU 限制</string><!--CPU limit-->
+<!-- Not translate HTC Power To Give -->
+    <string name="prefs_cpu_time_max_description">限制 HTC Power To Give 用於計算的 CPU 時間。</string><!--Limits the CPU time HTC Power To Give uses for computation.-->
+    <string name="prefs_memory_max_idle_header">RAM 限制</string><!--RAM limit-->
+    <string name="prefs_memory_max_idle_description">限制 RAM 工作所允許占用的數量。</string><!--Limits the amount of RAM tasks are allowed to occupy.-->
+<!-- Do not translate -->
+	<!--<string name="prefs_client_log_flags_header">HTC Power To Give Client log flags</string>-->
+<!-- Do not translate -->
+	<!--<string name="prefs_gui_log_level_header">GUI log level</string>-->
+<!-- Do not translate -->
+	<!--<string name="prefs_gui_log_level_description">Specifies verbosity of GUI log messages.</string>-->
+<!-- Do not translate -->
+	<!--<string name="prefs_unit_mb">MB</string>-->
+<!-- Do not translate -->
+	<!--<string name="prefs_unit_gb">GB</string>-->
+<!-- Do not translate -->
+	<!--<string name="prefs_unit_pct">%</string>-->
+<!-- Do not translate -->
+	<!--<string name="prefs_unit_celcius">&#0176;C</string>-->
+<!-- seconds -->
+    <string name="prefs_unit_seconds">秒</string><!--s-->
+    <string name="prefs_romaing_option_alert">依據上網方案的不同，可能需支付額外費用。</string><!--Additional charges may apply per data plan.-->
+<!-- preferences confirm dialog -->
+    <string name="prefs_confirm_uncheck_wifi_only_title">數據費用警告</string><!--Data fee warning-->
+    <string name="prefs_confirm_uncheck_wifi_only_message">如果您不是採用無限上網方案，透過行動網路連線使用此服務可能需支付電信業者額外的費用。是否要繼續？</string><!--Using this service over your mobile network connection may result in additional fees from your wireless provider if you do not have an unlimited data plan. Do you want to continue?-->
+
+<!-- projects tab strings -->
+    <string name="projects_loading">正在讀取專案&#8230;</string><!--Reading projects&#8230;-->
+    <string name="projects_add">新增專案</string><!--Add project-->
+    <string name="projects_icon">專案圖示</string><!--Project icon-->
+    <string name="projects_credits_header">點數：</string><!--Credit:-->
+    <string name="projects_credits_host_header">（在此裝置上）</string><!--(on this device)-->
+    <string name="projects_credits_user_header">（總計）</string><!--(total)-->
+<!-- project status strings -->
+    <string name="projects_status_suspendedviagui">使用者已暫停</string><!--Suspended by user-->
+    <string name="projects_status_dontrequestmorework">將不會取得新的工作</string><!--Won\'t get new tasks-->
+    <string name="projects_status_ended">專案已結束 - 可以移除</string><!--Project ended -/ OK to remove-->
+    <string name="projects_status_detachwhendone">將在工作完成時移除</string><!--Will remove when tasks done-->
+    <string name="projects_status_schedrpcpending">排程器要求尚未處理</string><!--Scheduler request pending-->
+    <string name="projects_status_schedrpcinprogress">排程器要求正在進行</string><!--Scheduler request in progress-->
+    <string name="projects_status_trickleuppending">等待更新運算狀態至伺服器</string><!--Trickle up message pending-->
+    <string name="projects_status_backoff">已於下列時間內排定通訊：</string><!--Communication scheduled in:-->
+<!-- project controls -->
+    <string name="projects_control_dialog_title">專案指令：</string><!--Project commands:-->
+    <string name="projects_control_visit_website">造訪網站</string><!--Visit website-->
+    <string name="projects_control_update">更新</string><!--Update-->
+    <string name="projects_control_remove">移除</string><!--Remove-->
+    <string name="projects_control_suspend">暫停</string><!--Suspend-->
+    <string name="projects_control_resume">繼續</string><!--Resume-->
+    <string name="projects_control_nonewtasks">沒有新工作</string><!--No new tasks-->
+    <string name="projects_control_allownewtasks">允許新工作</string><!--Allow new tasks-->
+    <string name="projects_control_reset">重設</string><!--Reset-->
+    <string name="projects_control_dialog_title_acctmgr">帳號管理員指令：</string><!--Account manager commands:-->
+    <string name="projects_control_sync_acctmgr">同步</string><!--Synchronize-->
+    <string name="projects_control_remove_acctmgr">停用</string><!--Disable-->
+<!-- project confirm dialog -->
+    <string name="projects_confirm_detach_title">移除專案？</string><!--Remove project?-->
+<!-- Not translate HTC Power To Give -->
+    <string name="projects_confirm_detach_message">您確定要從 HTC Power To Give 中刪除 %1$s 嗎？</string><!--Are you sure you want to remove %1$s from HTC Power To Give?-->
+    <string name="projects_confirm_detach_confirm">移除</string><!--Remove-->
+    <string name="projects_confirm_reset_title">重設專案</string><!--Reset project-->
+    <string name="projects_confirm_reset_message">您確定要重設 %1$s 嗎\？</string><!--Are you sure you want to reset %1$s\?-->
+    <string name="projects_confirm_reset_confirm">重設</string><!--Reset-->
+    <string name="projects_confirm_remove_acctmgr_title">停用帳號管理員</string><!--Disable account manager-->
+    <string name="projects_confirm_remove_acctmgr_message">您確定要停止使用 %1$s 嗎\？</string><!--Are you sure you want to stop using %1$s\?-->
+    <string name="projects_confirm_remove_acctmgr_confirm">停用</string><!--Disable-->
+
+<!-- tasks tab strings -->
+    <string name="tasks_header_name">工作名稱：</string><!--Task Name:-->
+    <string name="tasks_header_elapsed_time">經過時間：</string><!--Elapsed time:-->
+    <string name="tasks_header_project_paused">（已暫停）</string><!--(suspended)-->
+    <string name="tasks_header_deadline">期限：</string><!--Deadline:-->
+    <string name="tasks_result_new">新增</string><!--new-->
+    <string name="tasks_result_files_downloading">正在等待下載</string><!--waiting for download-->
+    <string name="tasks_result_files_downloaded">下載完成</string><!--download complete-->
+    <string name="tasks_result_compute_error">計算錯誤</string><!--computation error-->
+    <string name="tasks_result_files_uploading">正在上傳</string><!--uploading-->
+    <string name="tasks_result_files_uploaded">上傳完成</string><!--upload complete-->
+    <string name="tasks_result_aborted">已中止</string><!--aborted-->
+    <string name="tasks_result_upload_failed">上傳失敗</string><!--upload failed-->
+    <string name="tasks_result_overdue">overdue</string>
+    <string name="tasks_active_uninitialized">準備就緒</string><!--ready-->
+    <string name="tasks_active_executing">正在執行</string><!--running-->
+    <string name="tasks_active_suspended">已暫停</string><!--suspended-->
+    <string name="tasks_active_abort_pending">正在暫停</string><!--suspending-->
+    <string name="tasks_active_quit_pending">正在暫停</string><!--suspending-->
+    <string name="tasks_custom_suspended_via_gui">已暫停</string><!--suspended-->
+    <string name="tasks_custom_project_suspended_via_gui">專案已暫停</string><!--project suspended-->
+    <string name="tasks_custom_ready_to_report">準備報告</string><!--ready to report-->
+    <string name="tasks_cmd_pause_task">暫停工作</string><!--Pause Task-->
+    <string name="tasks_cmd_resume_task">繼續工作</string><!--Resume Task-->
+    <string name="tasks_cmd_delete_task">刪除工作</string><!--Delete Task-->
+
+<!-- confirmation dialog -->
+    <string name="confirm_abort_task_title">中止工作？</string><!--Abort task?-->
+    <string name="confirm_abort_task_message">中止工作：</string><!--Abort task:-->
+    <string name="confirm_abort_task_confirm">中止</string><!--Abort-->
+    <string name="confirm_cancel">取消</string><!--Cancel-->
+    <string name="confirm_image_desc">確認對話方塊</string><!--Confirmation dialog-->
+
+<!-- transfers tab strings -->
+    <string name="trans_loading">正在讀取傳輸&#8230;</string><!--Reading transfers&#8230;-->
+    <string name="trans_upload">上傳</string><!--Upload-->
+    <string name="trans_download">下載</string><!--Download-->
+    <string name="trans_retryin">重試於：</string><!--retry in-->
+    <string name="trans_failed">失敗</string><!--failed-->
+    <string name="trans_suspended">已暫停</string><!--suspended-->
+    <string name="trans_active">使用中</string><!--active-->
+    <string name="trans_pending">尚未處理</string><!--pending-->
+    <string name="trans_projectbackoff">專案延遲</string><!--project backoff-->
+    <string name="trans_header_name">檔案：</string><!--File:-->
+    <string name="trans_control_retry">重試傳輸</string><!--Retry transfers-->
+    <string name="confirm_abort_trans_title">中止傳輸？</string><!--Abort transfer?-->
+    <string name="confirm_abort_trans_message">中止檔案：</string><!--Abort File:-->
+    <string name="confirm_abort_trans_confirm">中止</string><!--Abort-->
+
+<!-- notices tab strings -->
+    <string name="notices_loading">正在讀取通知&#8230;</string><!--Reading notices&#8230;-->
+
+<!-- eventlog tab strings -->
+    <string name="eventlog_loading">正在載入記錄訊息&#8230;</string><!--Loading log messages&#8230;-->
+<!-- Do not translate -->
+	<!--<string name="eventlog_client_header">Client Messages</string>-->
+<!-- Do not translate -->
+	<!--<string name="eventlog_gui_header">GUI Messages</string>-->
+    <string name="eventlog_copy_toast">記錄複製到剪貼簿。</string><!--Log copied to clipboard.-->
+<!-- Not translate HTC Power To Give, Android -->
+    <string name="eventlog_email_subject">Android 版的 HTC Power To Give 活動記錄：</string><!--Event Log for HTC Power To Give on Android:-->
+
+<!-- suspend reasons -->
+    <string name="suspend_unknown">計算已暫停。</string><!--Computation suspended.-->
+    <string name="suspend_batteries">將您的裝置連接到充電器，以便繼續計算。</string><!--Connect your device to a charger to continue computing.-->
+    <string name="suspend_screen_on">關閉畫面，以便繼續計算。</string><!--Turn screen off to continue computing.-->
+    <string name="suspend_useractive">使用者已啟動。</string><!--User is active.-->
+    <string name="suspend_tod">超出計算時間範圍。</string><!--Out of computation time-/frame.-->
+<!-- Not translate HTC Power To Give -->
+    <string name="suspend_bm">HTC Power To Give 正在評量您的裝置&#8230;</string><!--HTC Power To Give is benchmarking your device&#8230;-->
+    <string name="suspend_disksize">磁碟空間不足。</string><!--Out of disk space.-->
+    <string name="suspend_cputhrottle">達到 CPU 資源設定上限。</string><!--Scheduled CPU throttle.-->
+    <string name="suspend_noinput">沒有最近的使用者活動。</string><!--No recent user activity.-->
+    <string name="suspend_delay">初始化延遲。</string><!--Initialization delay.-->
+    <string name="suspend_exclusiveapp">獨佔應用程式正在執行。</string><!--An exclusive app is running.-->
+    <string name="suspend_cpu">您的裝置正在執行其他應用程式。</string><!--Your device is busy with other apps.-->
+<!-- Not translate HTC Power To Give -->
+    <string name="suspend_network_quota">HTC Power To Give 已達到網路傳輸限制。</string><!--HTC Power To Give reached network transfer limit.-->
+    <string name="suspend_os">被 Android 停止。</string><!--Stopped by Android.-->
+    <string name="suspend_wifi">未連線到 Wi-Fi。</string><!--Not connected to WiFi.-->
+    <string name="suspend_battery_charging">電池需要充電，才能恢復計算。</string><!--Battery needs to charge before resuming computation.-->
+    <string name="suspend_battery_charging_long">電池電量達到 %1$d%%（目前為 %2$d%%）時才能繼續計算</string><!--Computing will resume when battery charge reaches %1$d%% (currently %2$d%%)-->
+    <string name="suspend_battery_overheating">正在等待電池降溫</string><!--Waiting for battery to cool down-->
+    <string name="suspend_user_req">正在恢復計算&#8230;</string><!--Resuming computation&#8230;-->
+    <string name="suspend_network_user_req">手動。</string><!--manually.-->
+
+<!-- rpc reasons -->
+    <string name="rpcreason_userreq">使用者要求</string><!--Requested by user-->
+    <string name="rpcreason_needwork">擷取工作</string><!--To fetch work-->
+    <string name="rpcreason_resultsdue">報告已完成的工作</string><!--To report completed tasks-->
+    <string name="rpcreason_trickleup">更新運算狀態至伺服器</string><!--To send trickle-/up message-->
+    <string name="rpcreason_acctmgrreq">帳號管理員要求</string><!--Requested by account manager-->
+    <string name="rpcreason_init">專案初始化</string><!--Project initialization-->
+    <string name="rpcreason_projectreq">專案要求</string><!--Requested by project-->
+    <string name="rpcreason_unknown">未知的原因</string><!--Unknown reason-->
+
+<!-- menu -->
+    <string name="menu_refresh">重新整理</string><!--Refresh-->
+    <string name="menu_emailto">以電子郵件傳送</string><!--Send as Email-->
+    <string name="menu_copy">複製到剪貼簿</string><!--Copy to Clipboard-->
+    <string name="menu_eventlog">活動記錄</string><!--Event Log-->
+    <string name="menu_exit">離開</string><!--Exit-->
+    <string name="menu_run_mode_disable">暫停</string><!--Suspend-->
+    <string name="menu_run_mode_enable">繼續</string><!--Resume-->
+    <string name="menu_about">關於</string><!--About-->
+    <string name="menu_help">說明</string><!--Help-->
+
+<!-- about dialog -->
+    <string name="about_button">返回</string><!--Return-->
+    <string name="about_title">關於</string><!--About-->
+<!-- Do not translate -->
+	<!--<string name="about_name">HTC Power To Give</string>-->
+    <string name="about_version">版本</string><!--Version-->
+<!-- Not translate HTC Power To Give, BOINC -->
+    <string name="about_name_desc">HTC、HTC 標誌及 HTC Power To Give 是 HTC Corporation 的商標。\n\nHTC Power To Give 採用 BOINC (Berkeley Open Infrastructure for Network Computing) 製作而成，是美國加州大學柏克萊分校獲得國家科學基金會的基金所開發的開放原始碼軟體。</string><!--HTC, the HTC logo, and HTC Power To Give are trademarks of HTC Corporation.\n\nHTC Power To Give was built using BOINC (Berkeley Open Infrastructure for Network Computing), open source software developed at University of California, Berkeley, USA with funding from the National Science Foundation.-->
+    <string name="about_copyright">版權所有 \u00A9 2014 HTC Corporation。保留一切權利。</string><!--Copyright \u00A9 2014 HTC Corporation. All Rights Reserved.-->
+    
+<!-- welcome -->
+    <string name="welcome_title">歡迎使用</string><!--Welcome-->
+<!-- Not translate HTC Power To Give, Web Url -->
+    <string name="welcome_message">歡迎使用 HTC Power To Give 應用程式。您現在已經成為全球最大分散式志願者計算網路的一份子了。\n\n參與 HTC Power To Give 將有絕佳的體驗。\n\n此應用程式能夠讓您將可用的處理能力提供給全世界的專案使用，包括科學、環境和醫學研究，對於我們所有人的未來將有深刻的影響。\n\n您現在所要做的就是選擇想要支援的專案，並註冊這些專案，且一旦您的手機連線到 Wi-Fi 並充飽電，就會開始接收到大型研究專案的許多小部份資料，在完成處理後即可回傳。\n\n注意 HTC 頻道發佈的最新消息，即可獲得最新資訊，透過 HTC Power To Give 平台得知新的專案，並看見驚人的研究進展，這如果沒有我們彼此共同的合作是無法完成的。\n\n因此，請連線共創未來。\n\n如需更多資訊，請造訪<a href="http://www.htc.com/ptg">www.htc.com/ptg/</a>.</string><!--Welcome to the HTC Power To Give app. You are now part of the world\'s largest distributed volunteer computing network.\n\nBy participating in HTC Power To Give you are doing something amazing.\n\nThis app allows you to contribute your spare processing power to projects all around the world, including scientific, environmental and medical research, which could have a profound effect on all of our futures.\n\nAll you need to do now is choose the projects you want to support, register with them, and -/ once your phone is connected to WiFi and being charged -/ it will start receiving small pieces of big research projects, works them out and sends them back.\n\nBy following the latest news on HTC\'s channels, you can keep up to date on the latest news, discover new projects available through the HTC Power To Give platform, and see the amazing developments in research that without our collective efforts wouldn\'t be possible.\n\nSo please, plug in and be a part of the future.\n\nFor more information, please visit <a href="http://www.htc.com/ptg">www.htc.com/ptg/</a>.-->
+    <string name="welcome_begin">開始</string><!--BEGIN-->
+    
+<!-- terms of use -->
+    <string name="terms_of_use_title">使用條款</string><!--Terms of Use-->
+    <string name="terms_of_use_agree">同意</string><!--AGREE-->
+    <string name="terms_of_use_disagree">不同意</string><!--DISAGREE-->
+    
+<!-- generic -->
+    <string name="generic_yes">是</string><!--YES-->
+    <string name="generic_no">否</string><!--NO-->
+
+</resources>

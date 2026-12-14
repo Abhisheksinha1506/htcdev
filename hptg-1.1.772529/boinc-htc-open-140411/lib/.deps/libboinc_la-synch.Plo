@@ -1,0 +1,1 @@
+libboinc_la-synch.lo: synch.cpp

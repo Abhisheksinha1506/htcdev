@@ -1,0 +1,21 @@
+libboinc_la-md5.lo: md5.c md5.h \
+ /home/aska/androidarm-tc/sysroot/usr/include/string.h \
+ /home/aska/androidarm-tc/sysroot/usr/include/sys/cdefs.h \
+ /home/aska/androidarm-tc/sysroot/usr/include/sys/cdefs_elf.h \
+ /home/aska/androidarm-tc/sysroot/usr/include/android/api-level.h \
+ /home/aska/androidarm-tc/bin/../lib/gcc/arm-linux-androideabi/4.6/include/stddef.h \
+ /home/aska/androidarm-tc/sysroot/usr/include/malloc.h
+
+md5.h:
+
+/home/aska/androidarm-tc/sysroot/usr/include/string.h:
+
+/home/aska/androidarm-tc/sysroot/usr/include/sys/cdefs.h:
+
+/home/aska/androidarm-tc/sysroot/usr/include/sys/cdefs_elf.h:
+
+/home/aska/androidarm-tc/sysroot/usr/include/android/api-level.h:
+
+/home/aska/androidarm-tc/bin/../lib/gcc/arm-linux-androideabi/4.6/include/stddef.h:
+
+/home/aska/androidarm-tc/sysroot/usr/include/malloc.h:

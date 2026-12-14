@@ -1,0 +1,375 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- This file is part of BOINC. http://boinc.berkeley.edu Copyright (C) 2012 University of California  BOINC is free software; you can redistribute it and/or modify it under the terms of the GNU Lesser General Public License as published by the Free Software Foundation, either version 3 of the License, or (at your option) any later version.  BOINC is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the GNU Lesser General Public License for more details.  You should have received a copy of the GNU Lesser General Public License along with BOINC.  If not, see <http://www.gnu.org/licenses/>. -->
+<resources>
+<!-- Do not translate -->
+	<!--<string name="app_name">HTC Power To Give</string>-->
+<!-- Do not translate -->
+	<!--<string name="app_name_in_launcher">Power To Give</string>-->
+
+<!-- generic. used by multiple Activities/tabs -->
+    <string name="generic_loading">Nalaganje. Prosimo, počakajte &#8230;</string><!--Loading! Please wait&#8230;-->
+
+<!-- attach project -->
+<!-- project list -->
+    <string name="attachproject_list_header">Izberite projekt</string><!--Choose a project-->
+    <string name="attachproject_list_manual_button">Dodaj projekt po URL-ju</string><!--Add project by URL-->
+    <string name="attachproject_list_manual_dialog_title">Vnesite URL projekta</string><!--Enter project URL-->
+    <string name="attachproject_list_manual_dialog_button">Dodaj projekt</string><!--Add project-->
+    <string name="attachproject_list_manual_no_url">Vnesite URL projekta</string><!--Please enter project URL-->
+    <string name="attachproject_list_acctmgr_button">Dodaj Upravitelja računov</string><!--Add account manager-->
+    <string name="attachproject_list_no_internet">Internetna povezava ni na voljo</string><!--No Internet connection-->
+
+<!-- project login -->
+    <string name="attachproject_login_loading">Povezovanje s strežnikom projektov &#8230;</string><!--Contacting project server&#8230;-->
+    <string name="attachproject_login_image_description">Logotip projekta.</string><!--Project logo.-->
+    <string name="attachproject_login_header_general_area">Splošno področje:</string><!--General area:-->
+    <string name="attachproject_login_header_specific_area">Specifično področje:</string><!--Specific area:-->
+    <string name="attachproject_login_header_description">Opis</string><!--Description-->
+    <string name="attachproject_login_header_categories">Kategorije</string><!--Categories-->
+    <string name="attachproject_login_header_home">Domači zaslon:</string><!--Home:-->
+    <string name="attachproject_login_header_url">Spletno mesto:</string><!--Website:-->
+    <string name="attachproject_login_header_platform">Android:</string><!--Android:-->
+    <string name="attachproject_login_platform_supported">Ta projekt podpira vrsto naprave</string><!--Device type is supported by this project-->
+    <string name="attachproject_login_platform_not_supported">Ta projekt ne podpira naprave</string><!--Device is not supported by this project-->
+    <string name="attachproject_login_category_terms_of_use">Pogoji uporabe za</string><!--Terms of use for-->
+    <string name="attachproject_login_accept_terms_of_use">Če za ta projekt ustvarite račun, sprejmete pogoje uporabe, prikazane zgoraj.</string><!--By creating an account with this project, you accept the terms of use as shown above.-->
+    <string name="attachproject_login_category_login">Prijava z obstoječim računom</string><!--Sign in with existing account-->
+    <string name="attachproject_login_header_id_email">Elektronski naslov</string><!--Email-->
+    <string name="attachproject_login_header_id_name">Ime</string><!--Name-->
+    <string name="attachproject_login_header_id_username">Uporabniško ime</string><!--Username-->
+    <string name="attachproject_login_header_pwd">Geslo</string><!--Password-->
+<!-- ex. New to Einstein project?-->
+    <string name="attachproject_login_category_creation">Nov v</string><!--New to -->
+    <string name="attachproject_login_header_creation_enabled">Registrirajte račun za sodelovanje:</string><!--Register an account to participate:-->
+    <string name="attachproject_login_header_creation_client_disabled">Obiščite spletno mesto projekta, da ustvarite račun:</string><!--Visit project website to create an account:-->
+    <string name="attachproject_login_header_creation_disabled">Projekt trenutno ne omogoča ustvarjanja novih računov!</string><!--Project does currently not allow creation of new accounts!-->
+    <string name="attachproject_login_button_registration">Registrirajte se</string><!--Register-->
+    <string name="attachproject_login_button_login">Prijava</string><!--Sign in-->
+    <string name="attachproject_login_button_forgotpw">Pozabljeno geslo</string><!--Forgot Password-->
+    <string name="attachproject_login_error_toast">S projektom se ni bilo mogoče povezati.</string><!--Contacting project failed!-->
+    <string name="attachproject_login_attached">Priloženo</string><!--Attached-->
+<!-- project registration -->
+<!-- ex. Account registration for Einstein project?-->
+    <string name="attachproject_registration_header">Registracija računa za</string><!--Account registration for -->
+    <string name="attachproject_registration_header_url">Projekt</string><!--Project-->
+    <string name="attachproject_registration_header_email">E-pošta</string><!--Email-->
+    <string name="attachproject_registration_header_username">Ime</string><!--Name-->
+    <string name="attachproject_registration_header_teamname">Skupina</string><!--Team-->
+    <string name="attachproject_registration_header_pwd">Geslo</string><!--Password-->
+<!-- Retype password -->
+    <string name="attachproject_registration_header_pwd_confirm">Znova vnesite</string><!--Retype-->
+<!-- Create account -->
+    <string name="attachproject_registration_button">Ustvari</string><!--Create-->
+<!-- account manager -->
+    <string name="attachproject_acctmgr_header">Dodaj Upravitelja računov</string><!--Add account manager-->
+    <string name="attachproject_acctmgr_header_url">URL</string><!--URL-->
+    <string name="attachproject_acctmgr_header_name">Uporabnik</string><!--User-->
+    <string name="attachproject_acctmgr_header_pwd">Geslo</string><!--Password-->
+    <string name="attachproject_acctmgr_header_pwd_confirm">Znova vnesite</string><!--Retype-->
+    <string name="attachproject_acctmgr_button">Dodaj</string><!--Add-->
+<!-- error strings -->
+    <string name="attachproject_error_wrong_name">Uporabnika ni bilo mogoče najti</string><!--User not found-->
+    <string name="attachproject_error_short_pwd">Geslo je prekratko</string><!--Password too short-->
+    <string name="attachproject_error_no_internet">Napaka v povezavi</string><!--Connection failure-->
+    <string name="attachproject_error_pwd_no_match">Gesli se ne ujemata</string><!--Passwords do not match-->
+    <string name="attachproject_error_no_url">Vnesite URL</string><!--Please enter URL-->
+    <string name="attachproject_error_no_email">Vnesite elektronski naslov</string><!--Please enter Email address-->
+    <string name="attachproject_error_no_pwd">Vnesite geslo</string><!--Please enter a password-->
+    <string name="attachproject_error_no_name">Vnesite uporabniško ime</string><!--Please enter user name-->
+    <string name="attachproject_error_unknown">ni uspelo</string><!--failed-->
+    <string name="attachproject_error_bad_username">Uporabniško ime je bilo zavrnjeno</string><!--User name refused-->
+    <string name="attachproject_error_email_in_use">Elektronski naslov je že v uporabi</string><!--Email is already in use-->
+    <string name="attachproject_error_project_down">Projekt nima povezave</string><!--Project is offline-->
+    <string name="attachproject_error_email_bad_syntax">Elektronski naslov je bil zavrnjen</string><!--Email refused-->
+    <string name="attachproject_error_bad_pwd">Geslo je bilo zavrnjeno</string><!--Password refused-->
+    <string name="attachproject_error_creation_disabled">Ustvarjanje računa za ta projekt je onemogočeno</string><!--Account creation is disabled on this project-->
+    <string name="attachproject_error_invalid_url">Neveljaven URL</string><!--Invalid URL-->
+<!-- working activity -->
+    <string name="attachproject_working_back_button">Nazaj</string><!--Back-->
+    <string name="attachproject_working_finish_button">Končaj</string><!--Finish-->
+    <string name="attachproject_working_check_desc">Uspešno</string><!--Successful-->
+    <string name="attachproject_working_failed_desc">Neuspešno</string><!--Failed-->
+    <string name="attachproject_working_ongoing">&#8230;</string>
+    <string name="attachproject_working_finished">.</string>
+    <string name="attachproject_working_description">:</string>
+    <string name="attachproject_working_connect">Vzpostavi povezavo</string><!--Connect-->
+    <string name="attachproject_working_verify">Preveri račun</string><!--Verify account-->
+    <string name="attachproject_working_register">Registriraj račun</string><!--Register account-->
+    <string name="attachproject_working_login">Prijava</string><!--Log in-->
+    <string name="attachproject_working_acctmgr">Dodaj Upravitelja računov</string><!--Add account manager-->
+    <string name="attachproject_working_acctmgr_sync">Sinhroniziraj</string><!--Synchronize-->
+
+<!-- tab names -->
+    <string name="tab_status">Stanje</string><!--Status-->
+    <string name="tab_projects">Projekti</string><!--Projects-->
+    <string name="tab_tasks">Opravila</string><!--Tasks-->
+    <string name="tab_transfers">Prenosi</string><!--Transfers-->
+    <string name="tab_preferences">Nastavitve</string><!--Preferences-->
+    <string name="tab_notices">Obvestila</string><!--Notices-->
+    <string name="tab_desc">Navigacija</string><!--Navigation-->
+
+<!-- status strings -->
+    <string name="status_running">Obdelava</string><!--Computing-->
+    <string name="status_running_long">Hvala za sodelovanje.</string><!--Thank you for participating.-->
+    <string name="status_paused">Začasno prekinjeno</string><!--Suspended-->
+    <string name="status_idle">Nič ni za narediti</string><!--Nothing to do-->
+    <string name="status_idle_long">Čakanje na opravila &#8230;</string><!--Waiting for tasks&#8230;-->
+    <string name="status_computing_disabled">Začasno prekinjeno</string><!--Suspended-->
+    <string name="status_computing_disabled_long">Za obnovitev omrežja in obdelave pritisnite Predvajaj.</string><!--Press play to resume network and computation.-->
+    <string name="status_launching">Zaganjanje &#8230;</string><!--Starting&#8230;-->
+    <string name="status_noproject">Izberite projekt, v katerem želite sodelovati.</string><!--Choose a project to participate in.-->
+    <string name="status_closing">Zapiranje &#8230;</string><!--Closing&#8230;-->
+    <string name="status_benchmarking">Izdelovanje primerjalnega preskusa &#8230;</string><!--Benchmarking&#8230;-->
+    <string name="status_image_description">slika projekta</string><!--project image-->
+    <string name="status_task_paused">Opravila so začasno prekinjena.</string><!--Tasks suspended.-->
+    <string name="status_task_idle">Nič ni za narediti.</string><!--Nothing to do.-->
+    <string name="status_task_computing_disabled">Opravila so začasno prekinjena.</string><!--Tasks suspended.-->
+    
+<!-- preferences tab strings -->
+    <string name="prefs_loading">Branje nastavitev &#8230;</string><!--Reading preferences&#8230;-->
+    <string name="prefs_submit_button">Shrani</string><!--Save-->
+    <string name="prefs_dialog_title">Vnesite novo vrednost</string><!--Enter new value-->
+    <string name="prefs_dialog_title_selection">Izberite</string><!--Select-->
+    <string name="prefs_category_general">Splošno</string><!--General-->
+    <string name="prefs_category_network">Omrežje</string><!--Network-->
+    <string name="prefs_category_power">Napajanje</string><!--Power-->
+    <string name="prefs_category_cpu">CPE</string><!--CPU-->
+    <string name="prefs_category_storage">Shramba</string><!--Storage-->
+    <string name="prefs_category_memory">Pomnilnik</string><!--Memory-->
+    <string name="prefs_category_debug">Odpravi napake</string><!--Debug-->
+    <string name="prefs_show_advanced_header">Pokaži napredne nastavitve in kontrolnike &#8230;</string><!--Show advanced preferences and controls&#8230;-->
+    <string name="prefs_suspend_when_screen_on">Prekini obdelavo, ko je zaslon vklopljen</string><!--Pause computation when screen is on-->
+	<string name="prefs_stationary_device_mode_header">Način stacionarne naprave</string><!--Stationary device mode-->
+	<string name="prefs_stationary_device_mode_description">Omogoča obdelavo ne glede na nastavitve napajanja. Omogočite samo, če naprava nima baterije.</string><!--Allows computation regardless of Power preferences. Only enable if device does not have a battery.-->
+    <string name="prefs_power_source_header">Viri napajanja za obdelavo</string><!--Power sources for computation-->
+<!-- Not translate HTC Power To Give -->
+    <string name="prefs_power_source_description">Izbere vire napajanja, ki jih lahko uporablja storitev HTC Power To Give za obdelavo.</string><!--Selects power sources HTC Power To Give is allowed to use for computation.-->
+    <string name="prefs_power_source_ac">Zidna vtičnica</string><!--Wall socket-->
+    <string name="prefs_power_source_usb">Povezava USB</string><!--USB connection-->
+    <string name="prefs_power_source_wireless">Brezžični polnilec</string><!--Wireless charger-->
+    <string name="prefs_power_source_battery">Baterija</string><!--Battery-->
+    <string name="battery_charge_min_pct_header">Minimalna raven baterije</string><!--Min. battery level-->
+<!-- Not translate HTC Power To Give -->
+    <string name="battery_charge_min_pct_description">HTC Power To Give začasno prekine obdelavo, če je baterija pod definirano ravnijo napolnjenosti.</string><!--HTC Power To Give suspends computation below defined battery charge level.-->
+    <string name="battery_temperature_max_header">Največja temperatura baterije</string><!--Max. battery temperature-->
+<!-- Not translate HTC Power To Give -->
+    <string name="battery_temperature_max_description">HTC Power To Give začasno prekine obdelavo, če je temperatura baterije nad definirano. Priporočamo, da te vrednosti ne spreminjate.</string><!--HTC Power To Give suspends computation above defined battery temperature. It is not recommended to change this value.-->
+    <string name="prefs_disk_max_pct_header">Največja količina uporabljenega pomnilniškega prostora</string><!--Max. used storage space-->
+<!-- Not translate HTC Power To Give -->
+    <string name="prefs_disk_max_pct_description">Koliko odstotkov pomnilniškega prostora vaše naprave lahko uporablja HTC Power To Give?</string><!--How many percent of your device\'s storage space is HTC Power To Give allowed to use?-->
+    <string name="prefs_disk_min_free_gb_header">Najmanjši odvečni prostor</string><!--Min. spare storage-->
+    <string name="prefs_disk_min_free_gb_description">Kolikšen del pomnilniškega prostora naprave naj ostane prost?</string><!--How much of your device\'s storage space shall stay free?-->
+    <string name="prefs_disk_access_interval_header">Interval dostopa</string><!--Access interval-->
+    <string name="prefs_disk_access_interval_description">Predlaga interval med dostopanji do diska</string><!--Suggests an interval between disk accesses-->
+    <string name="prefs_network_daily_xfer_limit_mb_header">Dnevna omejitev prenosa</string><!--Daily transfer limit-->
+<!-- Not translate HTC Power To Give -->
+    <string name="prefs_network_daily_xfer_limit_mb_description">Omeji dnevni podatkovni promet, ki ga povzroča HTC Power To Give.</string><!--Limits the daily data traffic caused by HTC Power To Give.-->
+    <string name="prefs_network_wifi_only_header">Opravila prenašaj samo prek povezave Wi-Fi</string><!--Transfer tasks on WiFi only-->
+    <string name="prefs_autostart_header">Samodejno zaženi</string><!--Autostart-->
+    <string name="prefs_show_notification_header">Ob začasni prekinitvi prikaži obvestilo</string><!--Show notification when suspended-->
+    <string name="prefs_cpu_number_cpus_header">Uporabljena jedra CPE</string><!--Used CPU cores-->
+<!-- Not translate HTC Power To Give -->
+    <string name="prefs_cpu_number_cpus_description">Omeji število jeder CPE, ki jih uporablja HTC Power To Give za izračunavanje.</string><!--Limits the number of CPU cores HTC Power To Give uses for computation.-->
+    <string name="prefs_cpu_other_load_suspension_header">Prekini pri uporabe CPE-ja nad</string><!--Pause at CPU usage above-->
+<!-- Not translate HTC Power To Give -->
+    <string name="prefs_cpu_other_load_suspension_description">Določa, kdaj HTC Power To Give prekine obdelavo, ker CPE uporablja druga aplikacija.</string><!--Determines when HTC Power To Give pauses computation due to other app\'s CPU usage.-->
+    <string name="prefs_cpu_time_max_header">Omejitev CPE-ja</string><!--CPU limit-->
+<!-- Not translate HTC Power To Give -->
+    <string name="prefs_cpu_time_max_description">Omeji čas CPE-ja, ki ga uporablja HTC Power To Give za obdelavo.</string><!--Limits the CPU time HTC Power To Give uses for computation.-->
+    <string name="prefs_memory_max_idle_header">Omejitev RAM-a</string><!--RAM limit-->
+    <string name="prefs_memory_max_idle_description">Omeji količino RAM-a, ki jo lahko uporabljajo opravila.</string><!--Limits the amount of RAM tasks are allowed to occupy.-->
+<!-- Do not translate -->
+	<!--<string name="prefs_client_log_flags_header">HTC Power To Give Client log flags</string>-->
+<!-- Do not translate -->
+	<!--<string name="prefs_gui_log_level_header">GUI log level</string>-->
+<!-- Do not translate -->
+	<!--<string name="prefs_gui_log_level_description">Specifies verbosity of GUI log messages.</string>-->
+<!-- Do not translate -->
+	<!--<string name="prefs_unit_mb">MB</string>-->
+<!-- Do not translate -->
+	<!--<string name="prefs_unit_gb">GB</string>-->
+<!-- Do not translate -->
+	<!--<string name="prefs_unit_pct">%</string>-->
+<!-- Do not translate -->
+	<!--<string name="prefs_unit_celcius">&#0176;C</string>-->
+<!-- seconds -->
+    <string name="prefs_unit_seconds">s</string><!--s-->
+    <string name="prefs_romaing_option_alert">Glede na zakupljeni paket bodo lahko v veljavi dodatni stroški.</string><!--Additional charges may apply per data plan.-->
+<!-- preferences confirm dialog -->
+    <string name="prefs_confirm_uncheck_wifi_only_title">Opozorilo o stroških prenosa podatkov</string><!--Data fee warning-->
+    <string name="prefs_confirm_uncheck_wifi_only_message">Uporaba te storitve prek mobilne omrežne povezave bo morda povzročila dodatne stroške pri vašem ponudniku brezžičnih storitev, če nimate zakupljene neomejene količine. Želite nadaljevati?</string><!--Using this service over your mobile network connection may result in additional fees from your wireless provider if you do not have an unlimited data plan. Do you want to continue?-->
+
+<!-- projects tab strings -->
+    <string name="projects_loading">Branje projektov &#8230;</string><!--Reading projects&#8230;-->
+    <string name="projects_add">Dodaj projekt</string><!--Add project-->
+    <string name="projects_icon">Ikona projekta</string><!--Project icon-->
+    <string name="projects_credits_header">Kredit:</string><!--Credit:-->
+    <string name="projects_credits_host_header">(v tej napravi)</string><!--(on this device)-->
+    <string name="projects_credits_user_header">(skupaj)</string><!--(total)-->
+<!-- project status strings -->
+    <string name="projects_status_suspendedviagui">Začasno prekinil uporabnik</string><!--Suspended by user-->
+    <string name="projects_status_dontrequestmorework">Ne pridobi novih opravil</string><!--Won\'t get new tasks-->
+    <string name="projects_status_ended">Projekt se je končal – V redu za odstranitev</string><!--Project ended -/ OK to remove-->
+    <string name="projects_status_detachwhendone">Odstrani, ko se opravila končajo</string><!--Will remove when tasks done-->
+    <string name="projects_status_schedrpcpending">Čakajoča zahteva razporejevalnika</string><!--Scheduler request pending-->
+    <string name="projects_status_schedrpcinprogress">Zahteva razporejevalnika v teku</string><!--Scheduler request in progress-->
+    <string name="projects_status_trickleuppending">Čakajoče sporočilo za strežnik</string><!--Trickle up message pending-->
+    <string name="projects_status_backoff">Komunikacije so načrtovane čez:</string><!--Communication scheduled in:-->
+<!-- project controls -->
+    <string name="projects_control_dialog_title">Ukazi projekta:</string><!--Project commands:-->
+    <string name="projects_control_visit_website">Obišči spletno stran</string><!--Visit website-->
+    <string name="projects_control_update">Posodobi</string><!--Update-->
+    <string name="projects_control_remove">Odstrani</string><!--Remove-->
+    <string name="projects_control_suspend">Začasno prekini</string><!--Suspend-->
+    <string name="projects_control_resume">Nadaljuj</string><!--Resume-->
+    <string name="projects_control_nonewtasks">Ni novih opravil</string><!--No new tasks-->
+    <string name="projects_control_allownewtasks">Dovoli nova opravila</string><!--Allow new tasks-->
+    <string name="projects_control_reset">Ponastavi</string><!--Reset-->
+    <string name="projects_control_dialog_title_acctmgr">Ukazi Upravitelja računov:</string><!--Account manager commands:-->
+    <string name="projects_control_sync_acctmgr">Sinhroniziraj</string><!--Synchronize-->
+    <string name="projects_control_remove_acctmgr">Onemogoči</string><!--Disable-->
+<!-- project confirm dialog -->
+    <string name="projects_confirm_detach_title">Želite odstraniti projekt?</string><!--Remove project?-->
+<!-- Not translate HTC Power To Give -->
+    <string name="projects_confirm_detach_message">Ali ste prepričani, da želite odstraniti %1$s iz storitve HTC Power To Give?</string><!--Are you sure you want to remove %1$s from HTC Power To Give?-->
+    <string name="projects_confirm_detach_confirm">Odstrani</string><!--Remove-->
+    <string name="projects_confirm_reset_title">Ponastavi projekt</string><!--Reset project-->
+    <string name="projects_confirm_reset_message">Ali ste prepričani, da želite ponastaviti %1$s\?</string><!--Are you sure you want to reset %1$s\?-->
+    <string name="projects_confirm_reset_confirm">Ponastavi</string><!--Reset-->
+    <string name="projects_confirm_remove_acctmgr_title">Onemogoči Upravitelja računov</string><!--Disable account manager-->
+    <string name="projects_confirm_remove_acctmgr_message">Ali ste prepričani, da želite prenehati uporabljati %1$s\?</string><!--Are you sure you want to stop using %1$s\?-->
+    <string name="projects_confirm_remove_acctmgr_confirm">Onemogoči</string><!--Disable-->
+
+<!-- tasks tab strings -->
+    <string name="tasks_header_name">Ime opravila:</string><!--Task Name:-->
+    <string name="tasks_header_elapsed_time">Pretečeni čas:</string><!--Elapsed time:-->
+    <string name="tasks_header_project_paused">(začasno prekinjeno)</string><!--(suspended)-->
+    <string name="tasks_header_deadline">Rok:</string><!--Deadline:-->
+    <string name="tasks_result_new">novo</string><!--new-->
+    <string name="tasks_result_files_downloading">čakanje na prenos</string><!--waiting for download-->
+    <string name="tasks_result_files_downloaded">prenos je končan</string><!--download complete-->
+    <string name="tasks_result_compute_error">napaka pri obdelavi</string><!--computation error-->
+    <string name="tasks_result_files_uploading">nalaganje</string><!--uploading-->
+    <string name="tasks_result_files_uploaded">nalaganje je končano</string><!--upload complete-->
+    <string name="tasks_result_aborted">prekinjeno</string><!--aborted-->
+    <string name="tasks_result_upload_failed">nalaganje ni uspelo</string><!--upload failed-->
+    <string name="tasks_result_overdue">overdue</string>
+    <string name="tasks_active_uninitialized">pripravljen</string><!--ready-->
+    <string name="tasks_active_executing">izvajanje</string><!--running-->
+    <string name="tasks_active_suspended">začasno prekinjeno</string><!--suspended-->
+    <string name="tasks_active_abort_pending">začasno prekinjanje</string><!--suspending-->
+    <string name="tasks_active_quit_pending">začasno prekinjanje</string><!--suspending-->
+    <string name="tasks_custom_suspended_via_gui">začasno prekinjeno</string><!--suspended-->
+    <string name="tasks_custom_project_suspended_via_gui">projekt je začasno prekinjen</string><!--project suspended-->
+    <string name="tasks_custom_ready_to_report">pripravljen za poročanje</string><!--ready to report-->
+    <string name="tasks_cmd_pause_task">Začasno ustavi opravilo</string><!--Pause Task-->
+    <string name="tasks_cmd_resume_task">Nadaljuj opravilo</string><!--Resume Task-->
+    <string name="tasks_cmd_delete_task">Izbriši opravilo</string><!--Delete Task-->
+
+<!-- confirmation dialog -->
+    <string name="confirm_abort_task_title">Želite prekiniti opravilo?</string><!--Abort task?-->
+    <string name="confirm_abort_task_message">Prekini opravilo:</string><!--Abort task:-->
+    <string name="confirm_abort_task_confirm">Prekini</string><!--Abort-->
+    <string name="confirm_cancel">Prekliči</string><!--Cancel-->
+    <string name="confirm_image_desc">Potrditveno pogovorno okno</string><!--Confirmation dialog-->
+
+<!-- transfers tab strings -->
+    <string name="trans_loading">Branje prenosov &#8230;</string><!--Reading transfers&#8230;-->
+    <string name="trans_upload">Naloži</string><!--Upload-->
+    <string name="trans_download">Prenesi</string><!--Download-->
+    <string name="trans_retryin">ponovi čez</string><!--retry in-->
+    <string name="trans_failed">ni uspelo</string><!--failed-->
+    <string name="trans_suspended">začasno prekinjeno</string><!--suspended-->
+    <string name="trans_active">aktivno</string><!--active-->
+    <string name="trans_pending">čakanje</string><!--pending-->
+    <string name="trans_projectbackoff">umik projekta</string><!--project backoff-->
+    <string name="trans_header_name">Datoteka:</string><!--File:-->
+    <string name="trans_control_retry">Ponovi prenose</string><!--Retry transfers-->
+    <string name="confirm_abort_trans_title">Želite prekiniti prenos?</string><!--Abort transfer?-->
+    <string name="confirm_abort_trans_message">Prekini datoteko:</string><!--Abort File:-->
+    <string name="confirm_abort_trans_confirm">Prekini</string><!--Abort-->
+
+<!-- notices tab strings -->
+    <string name="notices_loading">Branje obvestil &#8230;</string><!--Reading notices&#8230;-->
+
+<!-- eventlog tab strings -->
+    <string name="eventlog_loading">Nalaganje sporočil dnevnika &#8230;</string><!--Loading log messages&#8230;-->
+<!-- Do not translate -->
+	<!--<string name="eventlog_client_header">Client Messages</string>-->
+<!-- Do not translate -->
+	<!--<string name="eventlog_gui_header">GUI Messages</string>-->
+    <string name="eventlog_copy_toast">Dnevnik je bil kopiran v odložišče.</string><!--Log copied to clipboard.-->
+<!-- Not translate HTC Power To Give, Android -->
+    <string name="eventlog_email_subject">Dnevnik dogodkov za HTC Power To Give v sistemu Android:</string><!--Event Log for HTC Power To Give on Android:-->
+
+<!-- suspend reasons -->
+    <string name="suspend_unknown">Obdelava je začasno prekinjena.</string><!--Computation suspended.-->
+    <string name="suspend_batteries">Če želite nadaljevati z obdelavo, priključite napravo v polnilec.</string><!--Connect your device to a charger to continue computing.-->
+    <string name="suspend_screen_on">Če želite nadaljevati z obdelavo, izklopite zaslon.</string><!--Turn screen off to continue computing.-->
+    <string name="suspend_useractive">Uporabnik je aktiven.</string><!--User is active.-->
+    <string name="suspend_tod">Zunaj časovnega okvira obdelave.</string><!--Out of computation time-/frame.-->
+<!-- Not translate HTC Power To Give -->
+    <string name="suspend_bm">HTC Power To Give izvaja primerjalni preskus za vašo napravo &#8230;</string><!--HTC Power To Give is benchmarking your device&#8230;-->
+    <string name="suspend_disksize">Na disku ni več prostora.</string><!--Out of disk space.-->
+    <string name="suspend_cputhrottle">Načrtovana polna noč CPE-ja.</string><!--Scheduled CPU throttle.-->
+    <string name="suspend_noinput">Ni nedavne uporabniške dejavnosti.</string><!--No recent user activity.-->
+    <string name="suspend_delay">Zakasnitev inicializacije.</string><!--Initialization delay.-->
+    <string name="suspend_exclusiveapp">Izvaja se ekskluzivna aplikacija.</string><!--An exclusive app is running.-->
+    <string name="suspend_cpu">Vaša naprava je zasedena z drugimi aplikacijami.</string><!--Your device is busy with other apps.-->
+<!-- Not translate HTC Power To Give -->
+    <string name="suspend_network_quota">Storitev HTC Power To Give je dosegla omejitev omrežnega prenosa.</string><!--HTC Power To Give reached network transfer limit.-->
+    <string name="suspend_os">Zaustavil sistem Android.</string><!--Stopped by Android.-->
+    <string name="suspend_wifi">Niste povezani v omrežje Wi-Fi.</string><!--Not connected to WiFi.-->
+    <string name="suspend_battery_charging">Preden lahko nadaljujete z obdelavo, morate napolniti baterijo.</string><!--Battery needs to charge before resuming computation.-->
+    <string name="suspend_battery_charging_long">Obdelava se bo nadaljevala, ko baterija doseže %1$d%% (trenutno stanje je %2$d%%)</string><!--Computing will resume when battery charge reaches %1$d%% (currently %2$d%%)-->
+    <string name="suspend_battery_overheating">Čakanje na ohladitev baterije</string><!--Waiting for battery to cool down-->
+    <string name="suspend_user_req">Nadaljevanje obdelave &#8230;</string><!--Resuming computation&#8230;-->
+    <string name="suspend_network_user_req">ročno.</string><!--manually.-->
+
+<!-- rpc reasons -->
+    <string name="rpcreason_userreq">Zahteval uporabnik</string><!--Requested by user-->
+    <string name="rpcreason_needwork">Za prenos dela</string><!--To fetch work-->
+    <string name="rpcreason_resultsdue">Za poročanje o dokončanih opravilih</string><!--To report completed tasks-->
+    <string name="rpcreason_trickleup">Za pošiljanje sporočila strežniku</string><!--To send trickle-/up message-->
+    <string name="rpcreason_acctmgrreq">Zahteval Upravitelj računov</string><!--Requested by account manager-->
+    <string name="rpcreason_init">Inicializacija projekta</string><!--Project initialization-->
+    <string name="rpcreason_projectreq">Zahteval projekt</string><!--Requested by project-->
+    <string name="rpcreason_unknown">Neznan vzrok</string><!--Unknown reason-->
+
+<!-- menu -->
+    <string name="menu_refresh">Osveži</string><!--Refresh-->
+    <string name="menu_emailto">Pošlji kot e-pošto</string><!--Send as Email-->
+    <string name="menu_copy">Kopiraj v odložišče</string><!--Copy to Clipboard-->
+    <string name="menu_eventlog">Dnevnik dogodkov</string><!--Event Log-->
+    <string name="menu_exit">Izhod</string><!--Exit-->
+    <string name="menu_run_mode_disable">Začasno prekini</string><!--Suspend-->
+    <string name="menu_run_mode_enable">Nadaljuj</string><!--Resume-->
+    <string name="menu_about">O programu</string><!--About-->
+    <string name="menu_help">Pomoč</string><!--Help-->
+
+<!-- about dialog -->
+    <string name="about_button">Nazaj</string><!--Return-->
+    <string name="about_title">O programu</string><!--About-->
+<!-- Do not translate -->
+	<!--<string name="about_name">HTC Power To Give</string>-->
+    <string name="about_version">Različica</string><!--Version-->
+<!-- Not translate HTC Power To Give, BOINC -->
+    <string name="about_name_desc">HTC, logotip HTC in HTC Power To Give so blagovne znamke družbe HTC Corporation.\n\nStoritev HTC Power To Give je izdelana z infrastrukturo BOINC (Berkeley Open Infrastructure for Network Computing), odprtokodno programsko opremo, ki so jo razvili na University of California, Berkeley, ZDA s pomočjo državne znanstvene fundacije.</string><!--HTC, the HTC logo, and HTC Power To Give are trademarks of HTC Corporation.\n\nHTC Power To Give was built using BOINC (Berkeley Open Infrastructure for Network Computing), open source software developed at University of California, Berkeley, USA with funding from the National Science Foundation.-->
+    <string name="about_copyright">Copyright \u00A9 2014 HTC Corporation. Vse pravice pridržane.</string><!--Copyright \u00A9 2014 HTC Corporation. All Rights Reserved.-->
+    
+<!-- welcome -->
+    <string name="welcome_title">Dobrodošli</string><!--Welcome-->
+<!-- Not translate HTC Power To Give, Web Url -->
+    <string name="welcome_message">Dobrodošli v aplikaciji HTC Power To Give. Zdaj ste del največjega prostovoljnega distribuiranega omrežja za obdelavo na svetu.\n\nS sodelovanjem v storitvi HTC Power To Give počnete nekaj čudovitega.\n\nTa aplikacija omogoča, da prispevate svojo odvečno procesorsko moč za projekte po vsem svetu, vključno z znanstvenimi, okoljskimi in medicinskimi, kar lahko v veliki meri vpliva na našo prihodnost.\n\nZdaj morate samo izbrati projekte, ki jih želite podpirati, in se registrirati. Ko bo vaš telefon povezan v omrežje Wi-Fi in se bo polnil, bo začel prejemati majhne dele velikih raziskovalnih projektov, jih obdelal in poslal nazaj.\n\nNa HTC-jevih kanalih lahko spremljate novosti, odkrivate nove projekte, ki so na voljo prek platforme HTC Power To Give, in si ogledate presenetljiv razvoj, ki brez skupnega truda ne bi bil mogoč.\n\nProsimo, povežite se in postanite del prihodnosti.\n\nZa dodatne informacije obiščite <a href="http://www.htc.com/ptg">www.htc.com/ptg/</a>.</string><!--Welcome to the HTC Power To Give app. You are now part of the world\'s largest distributed volunteer computing network.\n\nBy participating in HTC Power To Give you are doing something amazing.\n\nThis app allows you to contribute your spare processing power to projects all around the world, including scientific, environmental and medical research, which could have a profound effect on all of our futures.\n\nAll you need to do now is choose the projects you want to support, register with them, and -/ once your phone is connected to WiFi and being charged -/ it will start receiving small pieces of big research projects, works them out and sends them back.\n\nBy following the latest news on HTC\'s channels, you can keep up to date on the latest news, discover new projects available through the HTC Power To Give platform, and see the amazing developments in research that without our collective efforts wouldn\'t be possible.\n\nSo please, plug in and be a part of the future.\n\nFor more information, please visit <a href="http://www.htc.com/ptg">www.htc.com/ptg/</a>.-->
+    <string name="welcome_begin">ZAČNI</string><!--BEGIN-->
+    
+<!-- terms of use -->
+    <string name="terms_of_use_title">Pogoji za uporabo</string><!--Terms of Use-->
+    <string name="terms_of_use_agree">STRINJAM SE</string><!--AGREE-->
+    <string name="terms_of_use_disagree">NE STRINJAM SE</string><!--DISAGREE-->
+    
+<!-- generic -->
+    <string name="generic_yes">DA</string><!--YES-->
+    <string name="generic_no">NE</string><!--NO-->
+
+</resources>

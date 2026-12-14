@@ -1,0 +1,375 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- This file is part of BOINC. http://boinc.berkeley.edu Copyright (C) 2012 University of California  BOINC is free software; you can redistribute it and/or modify it under the terms of the GNU Lesser General Public License as published by the Free Software Foundation, either version 3 of the License, or (at your option) any later version.  BOINC is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the GNU Lesser General Public License for more details.  You should have received a copy of the GNU Lesser General Public License along with BOINC.  If not, see <http://www.gnu.org/licenses/>. -->
+<resources>
+<!-- Do not translate -->
+	<!--<string name="app_name">HTC Power To Give</string>-->
+<!-- Do not translate -->
+	<!--<string name="app_name_in_launcher">Power To Give</string>-->
+
+<!-- generic. used by multiple Activities/tabs -->
+    <string name="generic_loading">Բեռնում: Սպասեք&#8230;</string><!--Loading! Please wait&#8230;-->
+
+<!-- attach project -->
+<!-- project list -->
+    <string name="attachproject_list_header">Ընտրեք նախագիծ</string><!--Choose a project-->
+    <string name="attachproject_list_manual_button">Հավելել նախագիծ URL-ի միջոցով</string><!--Add project by URL-->
+    <string name="attachproject_list_manual_dialog_title">Մուտքագրեք նախագծի URL</string><!--Enter project URL-->
+    <string name="attachproject_list_manual_dialog_button">Հավելել նախագիծ</string><!--Add project-->
+    <string name="attachproject_list_manual_no_url">Խնդրում ենք մուտքագրել նախագծի URL</string><!--Please enter project URL-->
+    <string name="attachproject_list_acctmgr_button">Հավելել հաշվի վարիչ</string><!--Add account manager-->
+    <string name="attachproject_list_no_internet">Չկա կապակցում Համացանցին</string><!--No Internet connection-->
+
+<!-- project login -->
+    <string name="attachproject_login_loading">Կապակցում նախագծի սերվերին&#8230;</string><!--Contacting project server&#8230;-->
+    <string name="attachproject_login_image_description">Նախագծի պատկերանշան:</string><!--Project logo.-->
+    <string name="attachproject_login_header_general_area">Հիմնական տարածք.</string><!--General area:-->
+    <string name="attachproject_login_header_specific_area">Հատուկ տարածք.</string><!--Specific area:-->
+    <string name="attachproject_login_header_description">Նկարագրությւոն</string><!--Description-->
+    <string name="attachproject_login_header_categories">Անվանակարգեր</string><!--Categories-->
+    <string name="attachproject_login_header_home">Գլխավոր.</string><!--Home:-->
+    <string name="attachproject_login_header_url">Կայք.</string><!--Website:-->
+    <string name="attachproject_login_header_platform">Android.</string><!--Android:-->
+    <string name="attachproject_login_platform_supported">Սարքի տեսակն աջակցվում է նախագծի կողմից</string><!--Device type is supported by this project-->
+    <string name="attachproject_login_platform_not_supported">Սարքի տեսակը չի աջակցվում նախագծի կողմից</string><!--Device is not supported by this project-->
+    <string name="attachproject_login_category_terms_of_use">Օգտագործման պայմաններ՝</string><!--Terms of use for-->
+    <string name="attachproject_login_accept_terms_of_use">Ստեղծելով հաշիվ այս նախագծով, դուք համաձայնվում եք վերը նշված օգտագործման պայմանների և դրույթների հետ:</string><!--By creating an account with this project, you accept the terms of use as shown above.-->
+    <string name="attachproject_login_category_login">Մուտք գործել առկա հաշվից</string><!--Sign in with existing account-->
+    <string name="attachproject_login_header_id_email">Էլ. փոստ</string><!--Email-->
+    <string name="attachproject_login_header_id_name">Անուն</string><!--Name-->
+    <string name="attachproject_login_header_id_username">Օգտվողի անուն</string><!--Username-->
+    <string name="attachproject_login_header_pwd">Գաղտնաբառ</string><!--Password-->
+<!-- ex. New to Einstein project?-->
+    <string name="attachproject_login_category_creation">Նոր`</string><!--New to -->
+    <string name="attachproject_login_header_creation_enabled">Գրանցեք հաշիվ՝ մասնակցելու համար</string><!--Register an account to participate:-->
+    <string name="attachproject_login_header_creation_client_disabled">Այցելեք նախգծի կայքը՝ հաշիվ ստեղծելու համար:</string><!--Visit project website to create an account:-->
+    <string name="attachproject_login_header_creation_disabled">Նախագիծն այժմ չի թույլատրում նոր հաշիվների ստեղծում:</string><!--Project does currently not allow creation of new accounts!-->
+    <string name="attachproject_login_button_registration">Գրանցվել</string><!--Register-->
+    <string name="attachproject_login_button_login">Մուտք գործել</string><!--Sign in-->
+    <string name="attachproject_login_button_forgotpw">Մոռացված գաղտնաբառ</string><!--Forgot Password-->
+    <string name="attachproject_login_error_toast">Նախագծին կապակցումը ձախողվեց:</string><!--Contacting project failed!-->
+    <string name="attachproject_login_attached">Կցված</string><!--Attached-->
+<!-- project registration -->
+<!-- ex. Account registration for Einstein project?-->
+    <string name="attachproject_registration_header">Հաշվի գրանցում՝</string><!--Account registration for -->
+    <string name="attachproject_registration_header_url">Նախագիծ</string><!--Project-->
+    <string name="attachproject_registration_header_email">Էլ. փոստ</string><!--Email-->
+    <string name="attachproject_registration_header_username">Անուն</string><!--Name-->
+    <string name="attachproject_registration_header_teamname">Թիմ</string><!--Team-->
+    <string name="attachproject_registration_header_pwd">Գաղտնաբառ</string><!--Password-->
+<!-- Retype password -->
+    <string name="attachproject_registration_header_pwd_confirm">Վերատպեք</string><!--Retype-->
+<!-- Create account -->
+    <string name="attachproject_registration_button">Ստեղծել</string><!--Create-->
+<!-- account manager -->
+    <string name="attachproject_acctmgr_header">Հավելել հաշվի վարիչ</string><!--Add account manager-->
+    <string name="attachproject_acctmgr_header_url">URL</string><!--URL-->
+    <string name="attachproject_acctmgr_header_name">Օգտվող</string><!--User-->
+    <string name="attachproject_acctmgr_header_pwd">Գաղտնաբառ</string><!--Password-->
+    <string name="attachproject_acctmgr_header_pwd_confirm">Վերատպեք</string><!--Retype-->
+    <string name="attachproject_acctmgr_button">Հավելել</string><!--Add-->
+<!-- error strings -->
+    <string name="attachproject_error_wrong_name">Օգտվող չի գտնվել:</string><!--User not found-->
+    <string name="attachproject_error_short_pwd">Գաղտնաբառը շատ կարճ է</string><!--Password too short-->
+    <string name="attachproject_error_no_internet">Կապակցման ձախողում</string><!--Connection failure-->
+    <string name="attachproject_error_pwd_no_match">Գաղտնաբառերը չեն համընկնում</string><!--Passwords do not match-->
+    <string name="attachproject_error_no_url">Խնդրում ենք մուտքագրել URL</string><!--Please enter URL-->
+    <string name="attachproject_error_no_email">Մուտքագրեք Էլ. հասցե</string><!--Please enter Email address-->
+    <string name="attachproject_error_no_pwd">Մուտքագրեք գաղտնաբառ</string><!--Please enter a password-->
+    <string name="attachproject_error_no_name">Մուտքագրեք օգտվողի անուն</string><!--Please enter user name-->
+    <string name="attachproject_error_unknown">ձախողված</string><!--failed-->
+    <string name="attachproject_error_bad_username">Օգտվողի անունը մերժվեց</string><!--User name refused-->
+    <string name="attachproject_error_email_in_use">Էլ. հասցեն արդեն օգտագործվում է</string><!--Email is already in use-->
+    <string name="attachproject_error_project_down">Նախագիծն անցանց է</string><!--Project is offline-->
+    <string name="attachproject_error_email_bad_syntax">Էլ. փոստը մերժվեց</string><!--Email refused-->
+    <string name="attachproject_error_bad_pwd">Գաղտնաբառը մերժվեց</string><!--Password refused-->
+    <string name="attachproject_error_creation_disabled">Այս նախագծում հաշվների ստեղծումը կասեցված է</string><!--Account creation is disabled on this project-->
+    <string name="attachproject_error_invalid_url">Անվավեր URL</string><!--Invalid URL-->
+<!-- working activity -->
+    <string name="attachproject_working_back_button">Հետ</string><!--Back-->
+    <string name="attachproject_working_finish_button">Ավարտել</string><!--Finish-->
+    <string name="attachproject_working_check_desc">Հաջող</string><!--Successful-->
+    <string name="attachproject_working_failed_desc">Ձախողվմած</string><!--Failed-->
+    <string name="attachproject_working_ongoing">&#8230;</string>
+    <string name="attachproject_working_finished">.</string>
+    <string name="attachproject_working_description">:</string>
+    <string name="attachproject_working_connect">Կապակցվել</string><!--Connect-->
+    <string name="attachproject_working_verify">Հաստատել հաշիվը</string><!--Verify account-->
+    <string name="attachproject_working_register">Գրանցել հաշիվ</string><!--Register account-->
+    <string name="attachproject_working_login">Մուտք գործել</string><!--Log in-->
+    <string name="attachproject_working_acctmgr">Հավելել հաշվի վարիչ</string><!--Add account manager-->
+    <string name="attachproject_working_acctmgr_sync">Համաժամել</string><!--Synchronize-->
+
+<!-- tab names -->
+    <string name="tab_status">Վիճակ</string><!--Status-->
+    <string name="tab_projects">Նախագծեր</string><!--Projects-->
+    <string name="tab_tasks">Խնդիրներ</string><!--Tasks-->
+    <string name="tab_transfers">Փոխանցումներ</string><!--Transfers-->
+    <string name="tab_preferences">Նախապատվություններ</string><!--Preferences-->
+    <string name="tab_notices">Նշումներ</string><!--Notices-->
+    <string name="tab_desc">Նավիգացիա</string><!--Navigation-->
+
+<!-- status strings -->
+    <string name="status_running">Հաշվարկում</string><!--Computing-->
+    <string name="status_running_long">Շնորհակալություն մասնակցության համար:</string><!--Thank you for participating.-->
+    <string name="status_paused">Ընդհատված</string><!--Suspended-->
+    <string name="status_idle">Անելիք չկա</string><!--Nothing to do-->
+    <string name="status_idle_long">Խնդիրների սպասում&#8230;</string><!--Waiting for tasks&#8230;-->
+    <string name="status_computing_disabled">Ընդհատված</string><!--Suspended-->
+    <string name="status_computing_disabled_long">Սեղմեք &quot;Վերարտադրել&quot;՝ ցանցն ու հաշվարկը վերսկսելու համար:</string><!--Press play to resume network and computation.-->
+    <string name="status_launching">Մեկնարկում&#8230;</string><!--Starting&#8230;-->
+    <string name="status_noproject">Ընտրեք մասնակցելու նախագիծ:</string><!--Choose a project to participate in.-->
+    <string name="status_closing">Փակում&#8230;</string><!--Closing&#8230;-->
+    <string name="status_benchmarking">Համեմատական&#8230;</string><!--Benchmarking&#8230;-->
+    <string name="status_image_description">նախագծի պատկեր</string><!--project image-->
+    <string name="status_task_paused">Խնդիրներն ընդհատված են:</string><!--Tasks suspended.-->
+    <string name="status_task_idle">Անելիք չկա:</string><!--Nothing to do.-->
+    <string name="status_task_computing_disabled">Խնդիրներն ընդհատված են:</string><!--Tasks suspended.-->
+    
+<!-- preferences tab strings -->
+    <string name="prefs_loading">Նախապատվությունների ընթերցում&#8230;</string><!--Reading preferences&#8230;-->
+    <string name="prefs_submit_button">Պահել</string><!--Save-->
+    <string name="prefs_dialog_title">Մուտքագրեք նոր արժեք</string><!--Enter new value-->
+    <string name="prefs_dialog_title_selection">Ընտրել</string><!--Select-->
+    <string name="prefs_category_general">Համընդհանուր</string><!--General-->
+    <string name="prefs_category_network">Ցանց</string><!--Network-->
+    <string name="prefs_category_power">Հոսանք</string><!--Power-->
+    <string name="prefs_category_cpu">CPU</string><!--CPU-->
+    <string name="prefs_category_storage">Պահեստ</string><!--Storage-->
+    <string name="prefs_category_memory">Հիշողություն</string><!--Memory-->
+    <string name="prefs_category_debug">Վրիպազերծել</string><!--Debug-->
+    <string name="prefs_show_advanced_header">Ցուցադրել լրացուցիչ նախապատվություններ և կառավարներ&#8230;</string><!--Show advanced preferences and controls&#8230;-->
+    <string name="prefs_suspend_when_screen_on">Դադարեցնել հաշվարկը, երբ էկրանը միացված է</string><!--Pause computation when screen is on-->
+	<string name="prefs_stationary_device_mode_header">Սարքի կայում կերպ</string><!--Stationary device mode-->
+	<string name="prefs_stationary_device_mode_description">Թույլատրել հաշվարկն անկախ Հոսանքի նախապատվություններից: Միացնել միայն, եթե սարքը չունի մարտկոց:</string><!--Allows computation regardless of Power preferences. Only enable if device does not have a battery.-->
+    <string name="prefs_power_source_header">Հոսանքի պաշարներ՝ հաշվարկի համար</string><!--Power sources for computation-->
+<!-- Not translate HTC Power To Give -->
+    <string name="prefs_power_source_description">Ընտրում է HTC Power To Give-ի կողմից հաշվարկման համար թույլատրված հոսանքի աղբյուրներ:</string><!--Selects power sources HTC Power To Give is allowed to use for computation.-->
+    <string name="prefs_power_source_ac">Պատի բնիկ</string><!--Wall socket-->
+    <string name="prefs_power_source_usb">USB կապակցում</string><!--USB connection-->
+    <string name="prefs_power_source_wireless">Անլար լիցքավորիչ</string><!--Wireless charger-->
+    <string name="prefs_power_source_battery">Մարտկոց</string><!--Battery-->
+    <string name="battery_charge_min_pct_header">Մարտկոցի լիցքավորման նվազ. մակարդակ</string><!--Min. battery level-->
+<!-- Not translate HTC Power To Give -->
+    <string name="battery_charge_min_pct_description">HTC Power To Give-ը ընդհատում է հաշվարկը՝ մարտկոցի նախանշված մակարդակից ցածր լինելու դեպքում:</string><!--HTC Power To Give suspends computation below defined battery charge level.-->
+    <string name="battery_temperature_max_header">Մարտկոցի առավ. ջերմաստիճան</string><!--Max. battery temperature-->
+<!-- Not translate HTC Power To Give -->
+    <string name="battery_temperature_max_description">HTC Power To Give-ը ընդհատում է հաշվարկը՝ մարտկոցի նախանշված ջերմաստիճանից բարձր լինելու դեպքում: Խորհուրդ չի տրվում փոխել այս արժեքը:</string><!--HTC Power To Give suspends computation above defined battery temperature. It is not recommended to change this value.-->
+    <string name="prefs_disk_max_pct_header">Առավ. օգտագործված պահեստի տարածք</string><!--Max. used storage space-->
+<!-- Not translate HTC Power To Give -->
+    <string name="prefs_disk_max_pct_description">Ձեր սարքի պահեստի որքա՞ն տոկոսն է թույլատրում օգտագործել HTC Power To Give-ը:</string><!--How many percent of your device\'s storage space is HTC Power To Give allowed to use?-->
+    <string name="prefs_disk_min_free_gb_header">Նվազ. պահեստի տարածք</string><!--Min. spare storage-->
+    <string name="prefs_disk_min_free_gb_description">Ձեր սարքի պահեստի որքա՞ն տոկոսը պետք է ազատ մնա:</string><!--How much of your device\'s storage space shall stay free?-->
+    <string name="prefs_disk_access_interval_header">Մատչման ժամանակամիջոց</string><!--Access interval-->
+    <string name="prefs_disk_access_interval_description">Առաջարկում է սկավառակտների մատչման ժամանակամիջոց</string><!--Suggests an interval between disk accesses-->
+    <string name="prefs_network_daily_xfer_limit_mb_header">Օրական փոխանցման սահմանաչափ</string><!--Daily transfer limit-->
+<!-- Not translate HTC Power To Give -->
+    <string name="prefs_network_daily_xfer_limit_mb_description">Սահմանափակում է HTC Power To Give-ի կողմից տվյալների փոխանցումը:</string><!--Limits the daily data traffic caused by HTC Power To Give.-->
+    <string name="prefs_network_wifi_only_header">Խնդիրները փոխանցել միայն Wi-Fi-ով</string><!--Transfer tasks on WiFi only-->
+    <string name="prefs_autostart_header">Ինքնամեկնարկում</string><!--Autostart-->
+    <string name="prefs_show_notification_header">Ընդհատման դեպքում ցուցադրել ծանուցումները</string><!--Show notification when suspended-->
+    <string name="prefs_cpu_number_cpus_header">Օգտագործված CPU միջուկներ</string><!--Used CPU cores-->
+<!-- Not translate HTC Power To Give -->
+    <string name="prefs_cpu_number_cpus_description">Սահմանափակում է HTC Power To Give-ի կողմից հաշվարկի համար օգտագործվող CPU միջուկների քանակը:</string><!--Limits the number of CPU cores HTC Power To Give uses for computation.-->
+    <string name="prefs_cpu_other_load_suspension_header">Ընդհատել՝ նշվածից ավել CPU-ի օգտագործման դեպքում</string><!--Pause at CPU usage above-->
+<!-- Not translate HTC Power To Give -->
+    <string name="prefs_cpu_other_load_suspension_description">Սահմանում է, երբ HTC Power To Give-ը պետք է ընդհատի հաշվարկը՝ այլ գործադիրի կոմղմից CPU-ն օգտագործելու պատճառով:</string><!--Determines when HTC Power To Give pauses computation due to other app\'s CPU usage.-->
+    <string name="prefs_cpu_time_max_header">CPU-ի սահմանաչափ</string><!--CPU limit-->
+<!-- Not translate HTC Power To Give -->
+    <string name="prefs_cpu_time_max_description">Սահմանում է CPU-ի ժամանակ, որը HTC Power To Give-ը կարող է օգտագործել հաշվարկի համար:</string><!--Limits the CPU time HTC Power To Give uses for computation.-->
+    <string name="prefs_memory_max_idle_header">RAM-ի սահմանաչափ</string><!--RAM limit-->
+    <string name="prefs_memory_max_idle_description">Սահմանում է RAM-ի ծավալը, որը թույլատրված է զբաղեցնել խնդիրներին:</string><!--Limits the amount of RAM tasks are allowed to occupy.-->
+<!-- Do not translate -->
+	<!--<string name="prefs_client_log_flags_header">HTC Power To Give Client log flags</string>-->
+<!-- Do not translate -->
+	<!--<string name="prefs_gui_log_level_header">GUI log level</string>-->
+<!-- Do not translate -->
+	<!--<string name="prefs_gui_log_level_description">Specifies verbosity of GUI log messages.</string>-->
+<!-- Do not translate -->
+	<!--<string name="prefs_unit_mb">MB</string>-->
+<!-- Do not translate -->
+	<!--<string name="prefs_unit_gb">GB</string>-->
+<!-- Do not translate -->
+	<!--<string name="prefs_unit_pct">%</string>-->
+<!-- Do not translate -->
+	<!--<string name="prefs_unit_celcius">&#0176;C</string>-->
+<!-- seconds -->
+    <string name="prefs_unit_seconds">վ</string><!--s-->
+    <string name="prefs_romaing_option_alert">Լրացուցիչ վճարներ կարող են պահանջվել կախված տվյալների ծրագրից:</string><!--Additional charges may apply per data plan.-->
+<!-- preferences confirm dialog -->
+    <string name="prefs_confirm_uncheck_wifi_only_title">Տվյալների միջնորդավճարի զգուշացում</string><!--Data fee warning-->
+    <string name="prefs_confirm_uncheck_wifi_only_message">Ծառայությունը բջջային ցանցի կապակցումով օգտագործելու դեպքում կարող են գանձվել լրացուցիչ միջնորդավճարներ, եթե չունեք անսահմանաչափ վճարային պլան: Ցանկանու՞մ եք շարունակել:</string><!--Using this service over your mobile network connection may result in additional fees from your wireless provider if you do not have an unlimited data plan. Do you want to continue?-->
+
+<!-- projects tab strings -->
+    <string name="projects_loading">Նախագծերի ընթերցում&#8230;</string><!--Reading projects&#8230;-->
+    <string name="projects_add">Հավելել նախագիծ</string><!--Add project-->
+    <string name="projects_icon">Նախագծի պատկերակ</string><!--Project icon-->
+    <string name="projects_credits_header">Կատարում.</string><!--Credit:-->
+    <string name="projects_credits_host_header">(այս սարքում)</string><!--(on this device)-->
+    <string name="projects_credits_user_header">(ընդամենը)</string><!--(total)-->
+<!-- project status strings -->
+    <string name="projects_status_suspendedviagui">Ընդհատված է օգտվողի կողմից</string><!--Suspended by user-->
+    <string name="projects_status_dontrequestmorework">Չի ստանա նոր խնդիրներ</string><!--Won\'t get new tasks-->
+    <string name="projects_status_ended">Նախագիծն ավարտվեց՝ կարելի է հեռացնել</string><!--Project ended -/ OK to remove-->
+    <string name="projects_status_detachwhendone">Կհեռացնի՝ խնդիրներն ավարտելուն պես</string><!--Will remove when tasks done-->
+    <string name="projects_status_schedrpcpending">Հերթագրիչի հարցման սպասում</string><!--Scheduler request pending-->
+    <string name="projects_status_schedrpcinprogress">Հերթագրիչի հարցումն ընթացքում է</string><!--Scheduler request in progress-->
+    <string name="projects_status_trickleuppending">Զանցված ուղերձի սպասումը</string><!--Trickle up message pending-->
+    <string name="projects_status_backoff">Հաղորդակցումը հերթագրված է.</string><!--Communication scheduled in:-->
+<!-- project controls -->
+    <string name="projects_control_dialog_title">Նախագծի հրամաններ.</string><!--Project commands:-->
+    <string name="projects_control_visit_website">Այցելել կայքը</string><!--Visit website-->
+    <string name="projects_control_update">Արդիացնել</string><!--Update-->
+    <string name="projects_control_remove">Հեռացնել</string><!--Remove-->
+    <string name="projects_control_suspend">Ընդհատել</string><!--Suspend-->
+    <string name="projects_control_resume">Վերսկսել</string><!--Resume-->
+    <string name="projects_control_nonewtasks">Չկան նոր խնդիրներ</string><!--No new tasks-->
+    <string name="projects_control_allownewtasks">Թույլատրել նոր խնդիրներ</string><!--Allow new tasks-->
+    <string name="projects_control_reset">Վերակայել</string><!--Reset-->
+    <string name="projects_control_dialog_title_acctmgr">Հաշվի վարիչի հրամաններ.</string><!--Account manager commands:-->
+    <string name="projects_control_sync_acctmgr">Համաժամել</string><!--Synchronize-->
+    <string name="projects_control_remove_acctmgr">Անջատել</string><!--Disable-->
+<!-- project confirm dialog -->
+    <string name="projects_confirm_detach_title">Հեռացնե՞լ նախագիծը:</string><!--Remove project?-->
+<!-- Not translate HTC Power To Give -->
+    <string name="projects_confirm_detach_message">Իրո՞ք ցանկանում եք ջնջել %1$s-ը HTC Power To Give-ից:</string><!--Are you sure you want to remove %1$s from HTC Power To Give?-->
+    <string name="projects_confirm_detach_confirm">Հեռացնել</string><!--Remove-->
+    <string name="projects_confirm_reset_title">Վերակայել նախագիծը</string><!--Reset project-->
+    <string name="projects_confirm_reset_message">Իրո՞ք ցանկանում եք վերակայել %1$s-ը\:</string><!--Are you sure you want to reset %1$s\?-->
+    <string name="projects_confirm_reset_confirm">Վերակայել</string><!--Reset-->
+    <string name="projects_confirm_remove_acctmgr_title">Անջատել հաշվի վարիչին</string><!--Disable account manager-->
+    <string name="projects_confirm_remove_acctmgr_message">Իրո՞ք ցանկանում եք կանգնեցնել%1$s-ի օգտագործումը\:</string><!--Are you sure you want to stop using %1$s\?-->
+    <string name="projects_confirm_remove_acctmgr_confirm">Անջատել</string><!--Disable-->
+
+<!-- tasks tab strings -->
+    <string name="tasks_header_name">Խնդրի անուն.</string><!--Task Name:-->
+    <string name="tasks_header_elapsed_time">Ծախսած ժամանակը.</string><!--Elapsed time:-->
+    <string name="tasks_header_project_paused">(ընդհատված)</string><!--(suspended)-->
+    <string name="tasks_header_deadline">Ժամկետ.</string><!--Deadline:-->
+    <string name="tasks_result_new">նոր</string><!--new-->
+    <string name="tasks_result_files_downloading">խնդիրների սպասում</string><!--waiting for download-->
+    <string name="tasks_result_files_downloaded">ներբեռնումն ավարտված է</string><!--download complete-->
+    <string name="tasks_result_compute_error">հաշվարկի սխալ</string><!--computation error-->
+    <string name="tasks_result_files_uploading">վերբեռնում</string><!--uploading-->
+    <string name="tasks_result_files_uploaded">վերբեռնումն ավարտվեց</string><!--upload complete-->
+    <string name="tasks_result_aborted">կասեցված</string><!--aborted-->
+    <string name="tasks_result_upload_failed">վերբեռնումը ձախողվեց</string><!--upload failed-->
+    <string name="tasks_result_overdue">overdue</string>
+    <string name="tasks_active_uninitialized">պատրաստ է</string><!--ready-->
+    <string name="tasks_active_executing">աշխատեցում</string><!--running-->
+    <string name="tasks_active_suspended">ընդհատված</string><!--suspended-->
+    <string name="tasks_active_abort_pending">ընդհատում</string><!--suspending-->
+    <string name="tasks_active_quit_pending">ընդհատում</string><!--suspending-->
+    <string name="tasks_custom_suspended_via_gui">ընդհատված</string><!--suspended-->
+    <string name="tasks_custom_project_suspended_via_gui">նախագիծն ընդհատված է</string><!--project suspended-->
+    <string name="tasks_custom_ready_to_report">պատրաստ է հաշվետվության համար</string><!--ready to report-->
+    <string name="tasks_cmd_pause_task">Ընդհատել խնդիրը</string><!--Pause Task-->
+    <string name="tasks_cmd_resume_task">Վերսկսել խնդիրը</string><!--Resume Task-->
+    <string name="tasks_cmd_delete_task">Ջնջնել խնդիրը</string><!--Delete Task-->
+
+<!-- confirmation dialog -->
+    <string name="confirm_abort_task_title">Կասեցնե՞լ խնդիրը:</string><!--Abort task?-->
+    <string name="confirm_abort_task_message">Կասեցնել խնդիրը.</string><!--Abort task:-->
+    <string name="confirm_abort_task_confirm">Կասեցնել</string><!--Abort-->
+    <string name="confirm_cancel">Չեղարկել</string><!--Cancel-->
+    <string name="confirm_image_desc">Հաստատման երկխոսություն</string><!--Confirmation dialog-->
+
+<!-- transfers tab strings -->
+    <string name="trans_loading">Փոխանցումների ընթերցում&#8230;</string><!--Reading transfers&#8230;-->
+    <string name="trans_upload">Վերբեռնել</string><!--Upload-->
+    <string name="trans_download">Ներբեռնել</string><!--Download-->
+    <string name="trans_retryin">վերափորձել</string><!--retry in-->
+    <string name="trans_failed">ձախողված</string><!--failed-->
+    <string name="trans_suspended">ընդհատված</string><!--suspended-->
+    <string name="trans_active">ակտիվ</string><!--active-->
+    <string name="trans_pending">սպասող</string><!--pending-->
+    <string name="trans_projectbackoff">նախագծի հետաձգում</string><!--project backoff-->
+    <string name="trans_header_name">Նիշք.</string><!--File:-->
+    <string name="trans_control_retry">Վերափորձել փոխանցումները</string><!--Retry transfers-->
+    <string name="confirm_abort_trans_title">Կասեցնե՞լ փոխանցումը:</string><!--Abort transfer?-->
+    <string name="confirm_abort_trans_message">Դեն գցել նիշքը.</string><!--Abort File:-->
+    <string name="confirm_abort_trans_confirm">Կասեցնել</string><!--Abort-->
+
+<!-- notices tab strings -->
+    <string name="notices_loading">Նշումների ընթերցում&#8230;</string><!--Reading notices&#8230;-->
+
+<!-- eventlog tab strings -->
+    <string name="eventlog_loading">Մատյանի ուղերձների բեռնում&#8230;</string><!--Loading log messages&#8230;-->
+<!-- Do not translate -->
+	<!--<string name="eventlog_client_header">Client Messages</string>-->
+<!-- Do not translate -->
+	<!--<string name="eventlog_gui_header">GUI Messages</string>-->
+    <string name="eventlog_copy_toast">Մատյանը պատճենված է սեղմատախտակին:</string><!--Log copied to clipboard.-->
+<!-- Not translate HTC Power To Give, Android -->
+    <string name="eventlog_email_subject">Android-ում HTC Power To Give-ի իրադարձությունների մատյան.</string><!--Event Log for HTC Power To Give on Android:-->
+
+<!-- suspend reasons -->
+    <string name="suspend_unknown">Հաշվարկն ընդհատվեց:</string><!--Computation suspended.-->
+    <string name="suspend_batteries">Միացրեք սարքի լիցքավորիչը՝ հաշվարկը շարունակելու համար:</string><!--Connect your device to a charger to continue computing.-->
+    <string name="suspend_screen_on">Անջատել էկրանը՝ հաշվարկը շարունակելու համար:</string><!--Turn screen off to continue computing.-->
+    <string name="suspend_useractive">Օգտվողն ակտիվ է:</string><!--User is active.-->
+    <string name="suspend_tod">Հաշվարկի ժամանակային շրջանակներից դուրս է:</string><!--Out of computation time-/frame.-->
+<!-- Not translate HTC Power To Give -->
+    <string name="suspend_bm">HTC Power To Give-ը համեմատում է ձեր սարքը&#8230;</string><!--HTC Power To Give is benchmarking your device&#8230;-->
+    <string name="suspend_disksize">Տարածքն անբավարար է:</string><!--Out of disk space.-->
+    <string name="suspend_cputhrottle">CPU-ի հերթագրված արգելափակում:</string><!--Scheduled CPU throttle.-->
+    <string name="suspend_noinput">Չկա օգտվողի վերջին գործունեությունը:</string><!--No recent user activity.-->
+    <string name="suspend_delay">Սկզբնաբեռնման ուշացւոմ:</string><!--Initialization delay.-->
+    <string name="suspend_exclusiveapp">Աշխատեցված է այլ բացառիկ գործադիր:</string><!--An exclusive app is running.-->
+    <string name="suspend_cpu">Ձեր սարքը զբաղված է այլ գործադիրներով:</string><!--Your device is busy with other apps.-->
+<!-- Not translate HTC Power To Give -->
+    <string name="suspend_network_quota">HTC Power To Give-ը հասել է ցանցային փոխանցումների սահմանաչափին:</string><!--HTC Power To Give reached network transfer limit.-->
+    <string name="suspend_os">Կանգնեցված է Android-ի կողմից:</string><!--Stopped by Android.-->
+    <string name="suspend_wifi">Կապակցված չէ Wi-Fi-ին:</string><!--Not connected to WiFi.-->
+    <string name="suspend_battery_charging">Նախքան հաշվարկը վերսկսելն անհրաժեշտ է լիցքավորե/լ մարտկոցը:</string><!--Battery needs to charge before resuming computation.-->
+    <string name="suspend_battery_charging_long">Հաշվարկը կվերսկսվի, երբ մարտկոցի լիցքավորման մակարդակը հասնի %1$d%%-ի (ներկայում՝ %2$d%%)</string><!--Computing will resume when battery charge reaches %1$d%% (currently %2$d%%)-->
+    <string name="suspend_battery_overheating">Մարտկոցի սառեցման սպասում</string><!--Waiting for battery to cool down-->
+    <string name="suspend_user_req">Հաշվարկի վերսկսում&#8230;</string><!--Resuming computation&#8230;-->
+    <string name="suspend_network_user_req">ձեռքով:</string><!--manually.-->
+
+<!-- rpc reasons -->
+    <string name="rpcreason_userreq">Հարցված է օգտվողի կողմից</string><!--Requested by user-->
+    <string name="rpcreason_needwork">Աշխատանքը քաշելու համար</string><!--To fetch work-->
+    <string name="rpcreason_resultsdue">Կատարված խնդիրները զեկուցելու համար</string><!--To report completed tasks-->
+    <string name="rpcreason_trickleup">Զանցված ուղերձներն ուղարկելու համար</string><!--To send trickle-/up message-->
+    <string name="rpcreason_acctmgrreq">Հարցված է հաշվի վարիչի կողմից</string><!--Requested by account manager-->
+    <string name="rpcreason_init">Նախագծի սկզբնաբեռնում</string><!--Project initialization-->
+    <string name="rpcreason_projectreq">Հարցված է նախագծի կողմից</string><!--Requested by project-->
+    <string name="rpcreason_unknown">Անհայտ պատճառ</string><!--Unknown reason-->
+
+<!-- menu -->
+    <string name="menu_refresh">Թարմացնել</string><!--Refresh-->
+    <string name="menu_emailto">Ուղարկել որպես էլ. փոստ</string><!--Send as Email-->
+    <string name="menu_copy">Պատճենել Սեղմատախտակում</string><!--Copy to Clipboard-->
+    <string name="menu_eventlog">Իրադարձությունների մատյան</string><!--Event Log-->
+    <string name="menu_exit">Ելնել</string><!--Exit-->
+    <string name="menu_run_mode_disable">Ընդհատել</string><!--Suspend-->
+    <string name="menu_run_mode_enable">Վերսկսել</string><!--Resume-->
+    <string name="menu_about">Մասին</string><!--About-->
+    <string name="menu_help">Օգնություն</string><!--Help-->
+
+<!-- about dialog -->
+    <string name="about_button">Վերադառնալ</string><!--Return-->
+    <string name="about_title">Մասին</string><!--About-->
+<!-- Do not translate -->
+	<!--<string name="about_name">HTC Power To Give</string>-->
+    <string name="about_version">Տարբերակ</string><!--Version-->
+<!-- Not translate HTC Power To Give, BOINC -->
+    <string name="about_name_desc">HTC-ն, HTC-ի պատկերանշանը և HTC Power To Give-ը հանդիսանում են HTC Միավորման ապրանքանշաններ:\n\nHTC Power To Give-ը մշակվել է BOINC (Berkeley Open Infrastructure for Network Computing)-ի միջոցով՝ ԱՄՆ-ում՝ Կալիֆորնիայի համալսարանում մշակված բաց աղբյուր ծրագրաշարով՝ Ազգային գիտական հիմնադրամի աջակցությամբ:</string><!--HTC, the HTC logo, and HTC Power To Give are trademarks of HTC Corporation.\n\nHTC Power To Give was built using BOINC (Berkeley Open Infrastructure for Network Computing), open source software developed at University of California, Berkeley, USA with funding from the National Science Foundation.-->
+    <string name="about_copyright">Հեղինակային իրավունք \u00A9 2014 HTC Միավորում: Բոլոր իրավունքները պահպանված են:</string><!--Copyright \u00A9 2014 HTC Corporation. All Rights Reserved.-->
+    
+<!-- welcome -->
+    <string name="welcome_title">Բարի գալուստ</string><!--Welcome-->
+<!-- Not translate HTC Power To Give, Web Url -->
+    <string name="welcome_message">Բարի գալուստ HTC Power To Give գործադիր: Այժմ դուք աշխարհի ամենամեծ կամավորների հաշվարկ անող համայնքի անդամ եք:\n\nՄասնակցելով HTC Power To Give ծրագրում դուք զարմանալի գործ եք անում:\n\nԱյս գործադիրը թույլ է տալիս համախմբել մշակողկան ուժը համաշխարհային նախագծերի շուրջ՝ ներառյալ գիտական, էկոլոգիական և բժշկական հետազոտությունները, որոնք կարող են մեծ ներդրում ունենալ ապագայի համար:\n\nՊետք է պարզապես նշեք նախագծեր, որոնցք ցանկանում եք աջակցել, գրանցվել դրանցում և՝ հեռախոսը Wi-Fi-ին կապակցվելուն և լիցքավորվելուն պես, կսկսեք ստանալ մեծ հետազոտական նախագծերի փոքր կտորներ, մշակել դրանք և հետ ուղարկել:\n\nHTC-ի ալիքներով ամենավերջին լուրերին հետևելով՝ կարող եք տեղյակ լինել վերջին նորություններից, հայտնաբերել HTC Power To Give հենաձևում մատչելի նոր նախագծեր և դիտել զարմանահրաշ մշակումներ, որոնք անհնարին կլինեին առանց համախմբված ջանքերի:\n\nՈւստի միացեք և դարձեք ապագայի մի մաս:\n\nԼրացուցիչ տեղեկության համար այցելեք <a href="http://www.htc.com/ptg">www.htc.com/ptg/</a>.</string><!--Welcome to the HTC Power To Give app. You are now part of the world\'s largest distributed volunteer computing network.\n\nBy participating in HTC Power To Give you are doing something amazing.\n\nThis app allows you to contribute your spare processing power to projects all around the world, including scientific, environmental and medical research, which could have a profound effect on all of our futures.\n\nAll you need to do now is choose the projects you want to support, register with them, and -/ once your phone is connected to WiFi and being charged -/ it will start receiving small pieces of big research projects, works them out and sends them back.\n\nBy following the latest news on HTC\'s channels, you can keep up to date on the latest news, discover new projects available through the HTC Power To Give platform, and see the amazing developments in research that without our collective efforts wouldn\'t be possible.\n\nSo please, plug in and be a part of the future.\n\nFor more information, please visit <a href="http://www.htc.com/ptg">www.htc.com/ptg/</a>.-->
+    <string name="welcome_begin">ՍԿՍԵԼ</string><!--BEGIN-->
+    
+<!-- terms of use -->
+    <string name="terms_of_use_title">Օգտագործման պայմաններ</string><!--Terms of Use-->
+    <string name="terms_of_use_agree">ՀԱՄԱՁԱՅՆՎԵԼ</string><!--AGREE-->
+    <string name="terms_of_use_disagree">ՉՀԱՄԱՁԱՅՆՎԵԼ</string><!--DISAGREE-->
+    
+<!-- generic -->
+    <string name="generic_yes">ԱՅՈ</string><!--YES-->
+    <string name="generic_no">ՈՉ</string><!--NO-->
+
+</resources>

@@ -1,0 +1,197 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  This file is part of BOINC.
+  http://boinc.berkeley.edu
+  Copyright (C) 2012 University of California
+  
+  BOINC is free software; you can redistribute it and/or modify it
+  under the terms of the GNU Lesser General Public License
+  as published by the Free Software Foundation,
+  either version 3 of the License, or (at your option) any later version.
+  
+  BOINC is distributed in the hope that it will be useful,
+  but WITHOUT ANY WARRANTY; without even the implied warranty of
+  MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.
+  See the GNU Lesser General Public License for more details.
+  
+  You should have received a copy of the GNU Lesser General Public License
+  along with BOINC.  If not, see <http://www.gnu.org/licenses/>.
+-->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:minHeight="@dimen/htc_list_item_height"
+    android:orientation="horizontal"
+    android:paddingLeft="@dimen/margin_m"
+    android:paddingTop="@dimen/spacing_2" >
+
+    <LinearLayout
+        android:layout_width="0px"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:orientation="vertical">
+        
+        <TextView
+            android:id="@+id/taskHeader"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:singleLine="true"
+            style="@style/list_primary_m_bold" />
+        
+        <TextView
+            android:id="@+id/projectName"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            style="@style/info_primary_m"
+            android:singleLine="true" />
+        
+        <LinearLayout
+            android:id="@+id/statusTextWrapper"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="@dimen/margin_s"
+            android:orientation="horizontal">
+            
+            <TextView
+                android:id="@+id/taskStatus"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                style="@style/list_body_m"
+                android:singleLine="true" />
+            
+            <TextView
+                android:id="@+id/taskStatusPercentage"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                style="@style/list_body_m"
+                android:singleLine="true" />
+            
+        </LinearLayout>    
+        
+        <com.htc.sense.widget.HtcProgressBar
+            android:id="@+id/progressBar"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="@dimen/margin_xs_2" />
+
+        <LinearLayout 
+	        android:id="@+id/taskDetailWrapper"
+	        android:layout_width="wrap_content"
+	        android:layout_height="wrap_content"
+	        android:layout_marginBottom="@dimen/margin_xs_2"
+	        android:orientation="vertical"
+	        android:visibility="gone">
+             
+	        <LinearLayout
+	            android:layout_width="match_parent"
+	            android:layout_height="wrap_content"
+	        	android:orientation="horizontal" >
+	            
+	            <TextView
+	                android:id="@+id/taskTimeLabel"
+	                android:layout_width="wrap_content"
+	                android:layout_height="wrap_content"
+	                android:layout_marginRight="4dp"
+	                android:text="@string/tasks_header_elapsed_time"
+	                style="@style/list_secondary" />
+	            
+	            <TextView
+	                android:id="@+id/taskTime"
+	                android:layout_width="match_parent"
+	                android:layout_height="wrap_content"
+	                style="@style/list_secondary" />
+	        </LinearLayout>
+	        
+	        <LinearLayout
+	            android:layout_width="match_parent"
+	            android:layout_height="wrap_content"
+	        	android:orientation="horizontal" >
+	            
+	            <TextView
+	                android:id="@+id/taskNameLabel"
+	                android:layout_width="wrap_content"
+	                android:layout_height="wrap_content"
+	                android:layout_marginRight="4dp"
+	                android:text="@string/tasks_header_name"
+	                style="@style/list_secondary" />
+	            <TextView
+	                android:id="@+id/taskName"
+	                android:layout_width="wrap_content"
+	                android:layout_height="wrap_content"
+	                style="@style/list_secondary" />
+	        </LinearLayout>
+	        
+			<LinearLayout
+			    android:layout_width="match_parent"
+			    android:layout_height="wrap_content"
+	        	android:orientation="horizontal" >
+	            
+	            <TextView
+	                android:id="@+id/deadlineLabel"
+	                android:layout_width="wrap_content"
+	                android:layout_height="wrap_content"
+	                android:layout_marginRight="4dp"
+	                android:text="@string/tasks_header_deadline"
+	                style="@style/list_secondary" />
+	            
+	            <TextView
+	                android:id="@+id/deadline"
+	                android:layout_width="wrap_content"
+	                android:layout_height="wrap_content"
+	                style="@style/list_secondary" />
+			</LinearLayout>
+		
+		</LinearLayout>
+		
+        <FrameLayout
+            android:id="@+id/taskCommandWrapper"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="@dimen/margin_l"
+            android:orientation="horizontal"
+            android:visibility="gone">
+            
+            <LinearLayout
+	            android:layout_width="match_parent"
+	            android:layout_height="wrap_content"
+	            android:orientation="horizontal">
+	            
+	            <com.htc.sense.widget.HtcRimButton
+	                android:id="@+id/suspendResumeTask"
+	                android:layout_width="0dip"
+	                android:layout_height="wrap_content"
+	                android:layout_weight="1"
+	                android:layout_marginRight="@dimen/margin_m"
+	                android:focusable="false" />
+	            
+	            <com.htc.sense.widget.HtcRimButton
+	                android:id="@+id/abortTask"
+	                android:layout_width="0dip"
+	                android:layout_height="wrap_content"
+	                android:layout_weight="1"
+	                android:focusable="false" />
+	            
+            </LinearLayout>
+            
+            <ProgressBar
+			    android:layout_width="wrap_content"
+			    android:layout_height="wrap_content"
+			    android:layout_gravity="center_vertical"
+			    android:id="@+id/request_progressBar"
+			    style="?android:attr/progressBarStyleSmall"
+			    android:visibility="gone" />
+            
+        </FrameLayout>
+
+    </LinearLayout>
+    
+    <com.htc.sense.widget.HtcIconButton 
+        android:id="@+id/expansionMark"
+        android:layout_width="@dimen/list_item_right_control_width"
+        android:layout_height="67dp"
+        android:gravity="center"
+        android:clickable="false"
+        android:focusable="false"
+	    android:contentDescription="@string/projects_icon" />
+
+</LinearLayout>

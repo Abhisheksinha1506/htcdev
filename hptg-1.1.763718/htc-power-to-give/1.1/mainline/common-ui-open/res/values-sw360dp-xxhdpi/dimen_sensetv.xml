@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+ 
+<resources>
+    <dimen name="track_pad_inset_width">1040px</dimen>
+    <dimen name="track_pad_inset_height">1028px</dimen>
+    
+    <dimen name="track_pad_arrow_offset">50px</dimen>
+</resources>

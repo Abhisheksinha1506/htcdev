@@ -1,0 +1,10 @@
+<resources>	
+    <dimen name="ab_height">160px</dimen>
+    <dimen name="ab_automotive_height">160px</dimen>
+    <dimen name="ab_photoframe_size">100px</dimen>
+    <dimen name="ab_margin_for_footer">216px</dimen>
+	
+    <!-- control overall environment -->
+    <integer name="actionBar_activeItemPMax">3</integer>
+    <integer name="actionBar_activeItemLMax">3</integer>    
+</resources>

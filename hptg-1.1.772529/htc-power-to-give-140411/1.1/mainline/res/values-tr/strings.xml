@@ -1,0 +1,375 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- This file is part of BOINC. http://boinc.berkeley.edu Copyright (C) 2012 University of California  BOINC is free software; you can redistribute it and/or modify it under the terms of the GNU Lesser General Public License as published by the Free Software Foundation, either version 3 of the License, or (at your option) any later version.  BOINC is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the GNU Lesser General Public License for more details.  You should have received a copy of the GNU Lesser General Public License along with BOINC.  If not, see <http://www.gnu.org/licenses/>. -->
+<resources>
+<!-- Do not translate -->
+	<!--<string name="app_name">HTC Power To Give</string>-->
+<!-- Do not translate -->
+	<!--<string name="app_name_in_launcher">Power To Give</string>-->
+
+<!-- generic. used by multiple Activities/tabs -->
+    <string name="generic_loading">Yüklüyor! Lütfen bekleyin...</string><!--Loading! Please wait&#8230;-->
+
+<!-- attach project -->
+<!-- project list -->
+    <string name="attachproject_list_header">Bir proje seçin</string><!--Choose a project-->
+    <string name="attachproject_list_manual_button">Projeyi URL\'ye göre ekle</string><!--Add project by URL-->
+    <string name="attachproject_list_manual_dialog_title">Proje URL\'sini gir</string><!--Enter project URL-->
+    <string name="attachproject_list_manual_dialog_button">Proje ekle</string><!--Add project-->
+    <string name="attachproject_list_manual_no_url">Lütfen proje URL\'sini girin</string><!--Please enter project URL-->
+    <string name="attachproject_list_acctmgr_button">Hesap yöneticisi ekle</string><!--Add account manager-->
+    <string name="attachproject_list_no_internet">İnternet bağlantısı yok</string><!--No Internet connection-->
+
+<!-- project login -->
+    <string name="attachproject_login_loading">Proje sunucusuna bağlanılıyor...</string><!--Contacting project server&#8230;-->
+    <string name="attachproject_login_image_description">Proje logosu.</string><!--Project logo.-->
+    <string name="attachproject_login_header_general_area">Genel alan:</string><!--General area:-->
+    <string name="attachproject_login_header_specific_area">Özel alan:</string><!--Specific area:-->
+    <string name="attachproject_login_header_description">Tanım</string><!--Description-->
+    <string name="attachproject_login_header_categories">Kategoriler</string><!--Categories-->
+    <string name="attachproject_login_header_home">Giriş Ekranı:</string><!--Home:-->
+    <string name="attachproject_login_header_url">Web sitesi:</string><!--Website:-->
+    <string name="attachproject_login_header_platform">Android:</string><!--Android:-->
+    <string name="attachproject_login_platform_supported">Aygıt türü bu proje tarafından destekleniyor</string><!--Device type is supported by this project-->
+    <string name="attachproject_login_platform_not_supported">Aygıt bu proje tarafından desteklenmiyor</string><!--Device is not supported by this project-->
+    <string name="attachproject_login_category_terms_of_use">Kullanım koşulları</string><!--Terms of use for-->
+    <string name="attachproject_login_accept_terms_of_use">Bu projede bir hesap oluşturarak, yukarıda gösterildiği gibi kullanım koşullarını kabul edersiniz.</string><!--By creating an account with this project, you accept the terms of use as shown above.-->
+    <string name="attachproject_login_category_login">Varolan hesap ile oturum açın</string><!--Sign in with existing account-->
+    <string name="attachproject_login_header_id_email">E-posta</string><!--Email-->
+    <string name="attachproject_login_header_id_name">Ad</string><!--Name-->
+    <string name="attachproject_login_header_id_username">Kullanıcı Adı</string><!--Username-->
+    <string name="attachproject_login_header_pwd">Parola</string><!--Password-->
+<!-- ex. New to Einstein project?-->
+    <string name="attachproject_login_category_creation">Yeni</string><!--New to -->
+    <string name="attachproject_login_header_creation_enabled">Katılmak için bir hesaba kaydolun:</string><!--Register an account to participate:-->
+    <string name="attachproject_login_header_creation_client_disabled">Bir hesap oluşturmak için proje web sitesini ziyaret edin:</string><!--Visit project website to create an account:-->
+    <string name="attachproject_login_header_creation_disabled">Proje şu anda yeni hesaplar oluşturmaya izin vermiyor!</string><!--Project does currently not allow creation of new accounts!-->
+    <string name="attachproject_login_button_registration">Kaydet</string><!--Register-->
+    <string name="attachproject_login_button_login">Oturum aç</string><!--Sign in-->
+    <string name="attachproject_login_button_forgotpw">Parolayı Unuttum</string><!--Forgot Password-->
+    <string name="attachproject_login_error_toast">Projeyle irtibata geçme başarısız oldu!</string><!--Contacting project failed!-->
+    <string name="attachproject_login_attached">Ekli</string><!--Attached-->
+<!-- project registration -->
+<!-- ex. Account registration for Einstein project?-->
+    <string name="attachproject_registration_header">Hesap kaydı</string><!--Account registration for -->
+    <string name="attachproject_registration_header_url">Proje</string><!--Project-->
+    <string name="attachproject_registration_header_email">E-posta</string><!--Email-->
+    <string name="attachproject_registration_header_username">Ad</string><!--Name-->
+    <string name="attachproject_registration_header_teamname">Ekip</string><!--Team-->
+    <string name="attachproject_registration_header_pwd">Parola</string><!--Password-->
+<!-- Retype password -->
+    <string name="attachproject_registration_header_pwd_confirm">Yeniden Yaz</string><!--Retype-->
+<!-- Create account -->
+    <string name="attachproject_registration_button">Oluştur</string><!--Create-->
+<!-- account manager -->
+    <string name="attachproject_acctmgr_header">Hesap yöneticisi ekle</string><!--Add account manager-->
+    <string name="attachproject_acctmgr_header_url">URL</string><!--URL-->
+    <string name="attachproject_acctmgr_header_name">Kullanıcı</string><!--User-->
+    <string name="attachproject_acctmgr_header_pwd">Parola</string><!--Password-->
+    <string name="attachproject_acctmgr_header_pwd_confirm">Yeniden Yaz</string><!--Retype-->
+    <string name="attachproject_acctmgr_button">Ekle</string><!--Add-->
+<!-- error strings -->
+    <string name="attachproject_error_wrong_name">Kullanıcı bulunamadı</string><!--User not found-->
+    <string name="attachproject_error_short_pwd">Parola çok kısa</string><!--Password too short-->
+    <string name="attachproject_error_no_internet">Bağlantı hatası</string><!--Connection failure-->
+    <string name="attachproject_error_pwd_no_match">Parolalar eşleşmiyor</string><!--Passwords do not match-->
+    <string name="attachproject_error_no_url">Lütfen URL\'yi girin</string><!--Please enter URL-->
+    <string name="attachproject_error_no_email">Lütfen E-posta adresini girin</string><!--Please enter Email address-->
+    <string name="attachproject_error_no_pwd">Lütfen bir parola girin</string><!--Please enter a password-->
+    <string name="attachproject_error_no_name">Lütfen kullanıcı adını girin</string><!--Please enter user name-->
+    <string name="attachproject_error_unknown">başarısız</string><!--failed-->
+    <string name="attachproject_error_bad_username">Kullanıcı adı reddedildi</string><!--User name refused-->
+    <string name="attachproject_error_email_in_use">E-posta zaten kullanılıyor</string><!--Email is already in use-->
+    <string name="attachproject_error_project_down">Proje çevrim dışı</string><!--Project is offline-->
+    <string name="attachproject_error_email_bad_syntax">E-posta reddedildi</string><!--Email refused-->
+    <string name="attachproject_error_bad_pwd">Parola reddedildi</string><!--Password refused-->
+    <string name="attachproject_error_creation_disabled">Bu projede hesap oluşturma devre dışı bırakıldı</string><!--Account creation is disabled on this project-->
+    <string name="attachproject_error_invalid_url">Geçersiz URL</string><!--Invalid URL-->
+<!-- working activity -->
+    <string name="attachproject_working_back_button">Geri</string><!--Back-->
+    <string name="attachproject_working_finish_button">Son</string><!--Finish-->
+    <string name="attachproject_working_check_desc">Başarılı</string><!--Successful-->
+    <string name="attachproject_working_failed_desc">Başarısız</string><!--Failed-->
+    <string name="attachproject_working_ongoing">&#8230;</string>
+    <string name="attachproject_working_finished">.</string>
+    <string name="attachproject_working_description">:</string>
+    <string name="attachproject_working_connect">Bağlan</string><!--Connect-->
+    <string name="attachproject_working_verify">Hesabı doğrula</string><!--Verify account-->
+    <string name="attachproject_working_register">Hesaba kaydol</string><!--Register account-->
+    <string name="attachproject_working_login">Oturum aç</string><!--Log in-->
+    <string name="attachproject_working_acctmgr">Hesap yöneticisi ekle</string><!--Add account manager-->
+    <string name="attachproject_working_acctmgr_sync">Eşitle</string><!--Synchronize-->
+
+<!-- tab names -->
+    <string name="tab_status">Durum</string><!--Status-->
+    <string name="tab_projects">Projeler</string><!--Projects-->
+    <string name="tab_tasks">Görevler</string><!--Tasks-->
+    <string name="tab_transfers">Aktarımlar</string><!--Transfers-->
+    <string name="tab_preferences">Tercihler</string><!--Preferences-->
+    <string name="tab_notices">Bildirimler</string><!--Notices-->
+    <string name="tab_desc">Navigasyon</string><!--Navigation-->
+
+<!-- status strings -->
+    <string name="status_running">Hesaplama</string><!--Computing-->
+    <string name="status_running_long">Katıldığınız için teşekkür ederiz.</string><!--Thank you for participating.-->
+    <string name="status_paused">Askıya Alındı</string><!--Suspended-->
+    <string name="status_idle">Yapacak bir şey yok</string><!--Nothing to do-->
+    <string name="status_idle_long">Görevleri bekliyor...</string><!--Waiting for tasks&#8230;-->
+    <string name="status_computing_disabled">Askıya Alındı</string><!--Suspended-->
+    <string name="status_computing_disabled_long">Ağ ve hesaplamayı sürdürmek için yürüte basın.</string><!--Press play to resume network and computation.-->
+    <string name="status_launching">Başlatılıyor...</string><!--Starting&#8230;-->
+    <string name="status_noproject">Katılmak için bir proje seçin.</string><!--Choose a project to participate in.-->
+    <string name="status_closing">kapatılıyor...</string><!--Closing&#8230;-->
+    <string name="status_benchmarking">Karşılaştırılıyor...</string><!--Benchmarking&#8230;-->
+    <string name="status_image_description">proje görüntüsü</string><!--project image-->
+    <string name="status_task_paused">Görevler askıya alındı.</string><!--Tasks suspended.-->
+    <string name="status_task_idle">Yapacak bir şey yok.</string><!--Nothing to do.-->
+    <string name="status_task_computing_disabled">Görevler askıya alındı.</string><!--Tasks suspended.-->
+    
+<!-- preferences tab strings -->
+    <string name="prefs_loading">Tercihler okunuyor...</string><!--Reading preferences&#8230;-->
+    <string name="prefs_submit_button">Kaydet</string><!--Save-->
+    <string name="prefs_dialog_title">Yeni değer girin</string><!--Enter new value-->
+    <string name="prefs_dialog_title_selection">Seç</string><!--Select-->
+    <string name="prefs_category_general">Genel</string><!--General-->
+    <string name="prefs_category_network">Ağ</string><!--Network-->
+    <string name="prefs_category_power">Güç</string><!--Power-->
+    <string name="prefs_category_cpu">CPU</string><!--CPU-->
+    <string name="prefs_category_storage">Bellek</string><!--Storage-->
+    <string name="prefs_category_memory">Bellek</string><!--Memory-->
+    <string name="prefs_category_debug">Hata Ayıkla</string><!--Debug-->
+    <string name="prefs_show_advanced_header">Gelişmiş tercihler ve kontrolleri göster...</string><!--Show advanced preferences and controls&#8230;-->
+    <string name="prefs_suspend_when_screen_on">Ekran açıkken hesaplamayı duraklat</string><!--Pause computation when screen is on-->
+	<string name="prefs_stationary_device_mode_header">Sabit aygıt modu</string><!--Stationary device mode-->
+	<string name="prefs_stationary_device_mode_description">Güç tercihlerini dikkate almadan hesaplamaya izin verir. Yalnızca aygıtta pil yoksa etkinleştirin.</string><!--Allows computation regardless of Power preferences. Only enable if device does not have a battery.-->
+    <string name="prefs_power_source_header">Hesaplama için güç kaynakları</string><!--Power sources for computation-->
+<!-- Not translate HTC Power To Give -->
+    <string name="prefs_power_source_description">Hesaplama için izin verilen HTC Power To Give güç kaynaklarını seçer.</string><!--Selects power sources HTC Power To Give is allowed to use for computation.-->
+    <string name="prefs_power_source_ac">Elektrik prizi</string><!--Wall socket-->
+    <string name="prefs_power_source_usb">USB bağlantısı</string><!--USB connection-->
+    <string name="prefs_power_source_wireless">Kablosuz şarj cihazı</string><!--Wireless charger-->
+    <string name="prefs_power_source_battery">Pil</string><!--Battery-->
+    <string name="battery_charge_min_pct_header">Min. pil seviyesi</string><!--Min. battery level-->
+<!-- Not translate HTC Power To Give -->
+    <string name="battery_charge_min_pct_description">HTC Power To Give, tanımlanan pil şarj seviyesi altında hesaplamayı askıya alır.</string><!--HTC Power To Give suspends computation below defined battery charge level.-->
+    <string name="battery_temperature_max_header">Maks. pil sıcaklığı</string><!--Max. battery temperature-->
+<!-- Not translate HTC Power To Give -->
+    <string name="battery_temperature_max_description">HTC Power To Give, tanımlanan pil sıcaklığının üstünde hesaplamayı askıya alır. Bu değerin değiştirilmesi önerilmez.</string><!--HTC Power To Give suspends computation above defined battery temperature. It is not recommended to change this value.-->
+    <string name="prefs_disk_max_pct_header">Maks. kullanılan bellek alanı</string><!--Max. used storage space-->
+<!-- Not translate HTC Power To Give -->
+    <string name="prefs_disk_max_pct_description">HTC Power To Give\'in aygıt bellek alanının yüzde kaçını kullanmasını izin verilir?</string><!--How many percent of your device\'s storage space is HTC Power To Give allowed to use?-->
+    <string name="prefs_disk_min_free_gb_header">Min. yedek bellek</string><!--Min. spare storage-->
+    <string name="prefs_disk_min_free_gb_description">Aygıtınızın bellek alanının ne kadarı boş kalacak?</string><!--How much of your device\'s storage space shall stay free?-->
+    <string name="prefs_disk_access_interval_header">Erişim aralığı</string><!--Access interval-->
+    <string name="prefs_disk_access_interval_description">Disk erişimleri arasındaki aralığı önerir</string><!--Suggests an interval between disk accesses-->
+    <string name="prefs_network_daily_xfer_limit_mb_header">Günlük aktarım sınırı</string><!--Daily transfer limit-->
+<!-- Not translate HTC Power To Give -->
+    <string name="prefs_network_daily_xfer_limit_mb_description">HTC Power To Give\'in neden olduğu günlük veri trafiğini sınırlar.</string><!--Limits the daily data traffic caused by HTC Power To Give.-->
+    <string name="prefs_network_wifi_only_header">Görevleri yalnızca WiFi\'de aktar</string><!--Transfer tasks on WiFi only-->
+    <string name="prefs_autostart_header">Otomatik Başlat</string><!--Autostart-->
+    <string name="prefs_show_notification_header">Askıya alındığında bildirim göster</string><!--Show notification when suspended-->
+    <string name="prefs_cpu_number_cpus_header">Kullanılan CPU çekirdekleri</string><!--Used CPU cores-->
+<!-- Not translate HTC Power To Give -->
+    <string name="prefs_cpu_number_cpus_description">HTC Power To Give\'in hesaplama için kullandığı CPU çekirdeklerinin sayısını sınırlar.</string><!--Limits the number of CPU cores HTC Power To Give uses for computation.-->
+    <string name="prefs_cpu_other_load_suspension_header">CPU kullanımı üzerinde olduğunda duraklat</string><!--Pause at CPU usage above-->
+<!-- Not translate HTC Power To Give -->
+    <string name="prefs_cpu_other_load_suspension_description">Başka uygulamanın CPU kullanımı nedeniyle HTC Power To Give duraklatıldığında algılar.</string><!--Determines when HTC Power To Give pauses computation due to other app\'s CPU usage.-->
+    <string name="prefs_cpu_time_max_header">CPU sınırı</string><!--CPU limit-->
+<!-- Not translate HTC Power To Give -->
+    <string name="prefs_cpu_time_max_description">HTC Power To Give\'in hesaplama için kullandığı CPU zamanını sınırlar.</string><!--Limits the CPU time HTC Power To Give uses for computation.-->
+    <string name="prefs_memory_max_idle_header">RAM sınırı</string><!--RAM limit-->
+    <string name="prefs_memory_max_idle_description">Kullanılacak RAM görevleri miktarını sınırlar.</string><!--Limits the amount of RAM tasks are allowed to occupy.-->
+<!-- Do not translate -->
+	<!--<string name="prefs_client_log_flags_header">HTC Power To Give Client log flags</string>-->
+<!-- Do not translate -->
+	<!--<string name="prefs_gui_log_level_header">GUI log level</string>-->
+<!-- Do not translate -->
+	<!--<string name="prefs_gui_log_level_description">Specifies verbosity of GUI log messages.</string>-->
+<!-- Do not translate -->
+	<!--<string name="prefs_unit_mb">MB</string>-->
+<!-- Do not translate -->
+	<!--<string name="prefs_unit_gb">GB</string>-->
+<!-- Do not translate -->
+	<!--<string name="prefs_unit_pct">%</string>-->
+<!-- Do not translate -->
+	<!--<string name="prefs_unit_celcius">&#0176;C</string>-->
+<!-- seconds -->
+    <string name="prefs_unit_seconds">s</string><!--s-->
+    <string name="prefs_romaing_option_alert">Veri planına göre ek masraflar uygulanabilir.</string><!--Additional charges may apply per data plan.-->
+<!-- preferences confirm dialog -->
+    <string name="prefs_confirm_uncheck_wifi_only_title">Veri ücreti uyarısı</string><!--Data fee warning-->
+    <string name="prefs_confirm_uncheck_wifi_only_message">Sınırsız bir veri planında değilseniz bu hizmetin mobil ağ bağlantısı üzerinden kullanılması, kablosuz iletişim sağlayıcınızın sizden ek ücret almasına neden olabilir. Devam etmek istiyor musunuz?</string><!--Using this service over your mobile network connection may result in additional fees from your wireless provider if you do not have an unlimited data plan. Do you want to continue?-->
+
+<!-- projects tab strings -->
+    <string name="projects_loading">Projeler okunuyor...</string><!--Reading projects&#8230;-->
+    <string name="projects_add">Proje ekle</string><!--Add project-->
+    <string name="projects_icon">Proje simgesi</string><!--Project icon-->
+    <string name="projects_credits_header">Kredi:</string><!--Credit:-->
+    <string name="projects_credits_host_header">(bu aygıtta)</string><!--(on this device)-->
+    <string name="projects_credits_user_header">(toplam)</string><!--(total)-->
+<!-- project status strings -->
+    <string name="projects_status_suspendedviagui">Kullanıcı tarafından askıya alındı</string><!--Suspended by user-->
+    <string name="projects_status_dontrequestmorework">Yeni görevler alınmaz</string><!--Won\'t get new tasks-->
+    <string name="projects_status_ended">Proje sonlandırıldı - kaldırmak için Tamam</string><!--Project ended -/ OK to remove-->
+    <string name="projects_status_detachwhendone">Görevler bittiğinde kaldırılır</string><!--Will remove when tasks done-->
+    <string name="projects_status_schedrpcpending">Zamanlayıcı isteği bekliyor</string><!--Scheduler request pending-->
+    <string name="projects_status_schedrpcinprogress">Zamanlayıcı isteği devam ediyor</string><!--Scheduler request in progress-->
+    <string name="projects_status_trickleuppending">Yukarı çıkma iletisi bekliyor</string><!--Trickle up message pending-->
+    <string name="projects_status_backoff">İletişim zamanlaması:</string><!--Communication scheduled in:-->
+<!-- project controls -->
+    <string name="projects_control_dialog_title">Proje komutları:</string><!--Project commands:-->
+    <string name="projects_control_visit_website">Web sitesini ziyaret et</string><!--Visit website-->
+    <string name="projects_control_update">Güncelle</string><!--Update-->
+    <string name="projects_control_remove">Kaldır</string><!--Remove-->
+    <string name="projects_control_suspend">Beklet</string><!--Suspend-->
+    <string name="projects_control_resume">Sürdür</string><!--Resume-->
+    <string name="projects_control_nonewtasks">Yeni görevler yok</string><!--No new tasks-->
+    <string name="projects_control_allownewtasks">Yeni görevlere izin ver</string><!--Allow new tasks-->
+    <string name="projects_control_reset">Sıfırla</string><!--Reset-->
+    <string name="projects_control_dialog_title_acctmgr">Hesap yöneticisi komutları:</string><!--Account manager commands:-->
+    <string name="projects_control_sync_acctmgr">Eşitle</string><!--Synchronize-->
+    <string name="projects_control_remove_acctmgr">Devre dışı bırak</string><!--Disable-->
+<!-- project confirm dialog -->
+    <string name="projects_confirm_detach_title">Proje kaldırılsın mı?</string><!--Remove project?-->
+<!-- Not translate HTC Power To Give -->
+    <string name="projects_confirm_detach_message">%1$s öğesini HTC Power To Give\'den kaldırmak istediğinizden emin misiniz?</string><!--Are you sure you want to remove %1$s from HTC Power To Give?-->
+    <string name="projects_confirm_detach_confirm">Kaldır</string><!--Remove-->
+    <string name="projects_confirm_reset_title">Projeyi sıfırla</string><!--Reset project-->
+    <string name="projects_confirm_reset_message">%1$s\ sıfırlama istediğinizden emin misiniz?</string><!--Are you sure you want to reset %1$s\?-->
+    <string name="projects_confirm_reset_confirm">Sıfırla</string><!--Reset-->
+    <string name="projects_confirm_remove_acctmgr_title">Hesap yöneticisini devre dışı bırak</string><!--Disable account manager-->
+    <string name="projects_confirm_remove_acctmgr_message">%1$s\ kullanmayı bırakmak istediğinizden emin misiniz?</string><!--Are you sure you want to stop using %1$s\?-->
+    <string name="projects_confirm_remove_acctmgr_confirm">Devre dışı bırak</string><!--Disable-->
+
+<!-- tasks tab strings -->
+    <string name="tasks_header_name">Görev Adı:</string><!--Task Name:-->
+    <string name="tasks_header_elapsed_time">Geçen süre:</string><!--Elapsed time:-->
+    <string name="tasks_header_project_paused">(askıya alındı)</string><!--(suspended)-->
+    <string name="tasks_header_deadline">Son tarih:</string><!--Deadline:-->
+    <string name="tasks_result_new">yeni</string><!--new-->
+    <string name="tasks_result_files_downloading">indirmek için bekliyor</string><!--waiting for download-->
+    <string name="tasks_result_files_downloaded">indirme tamamlandı</string><!--download complete-->
+    <string name="tasks_result_compute_error">hesaplama hatası</string><!--computation error-->
+    <string name="tasks_result_files_uploading">yükleniyor</string><!--uploading-->
+    <string name="tasks_result_files_uploaded">yükleme tamamlandı</string><!--upload complete-->
+    <string name="tasks_result_aborted">iptal edildi</string><!--aborted-->
+    <string name="tasks_result_upload_failed">karşıya yüklenemedi</string><!--upload failed-->
+    <string name="tasks_result_overdue">overdue</string>
+    <string name="tasks_active_uninitialized">hazır</string><!--ready-->
+    <string name="tasks_active_executing">çalışıyor</string><!--running-->
+    <string name="tasks_active_suspended">askıya alındı</string><!--suspended-->
+    <string name="tasks_active_abort_pending">askıya alınıyor</string><!--suspending-->
+    <string name="tasks_active_quit_pending">askıya alınıyor</string><!--suspending-->
+    <string name="tasks_custom_suspended_via_gui">askıya alındı</string><!--suspended-->
+    <string name="tasks_custom_project_suspended_via_gui">proje askıya alındı</string><!--project suspended-->
+    <string name="tasks_custom_ready_to_report">raporlama için hazır</string><!--ready to report-->
+    <string name="tasks_cmd_pause_task">Görevi Duraklat</string><!--Pause Task-->
+    <string name="tasks_cmd_resume_task">Görevi Sürdür</string><!--Resume Task-->
+    <string name="tasks_cmd_delete_task">Görevi Sil</string><!--Delete Task-->
+
+<!-- confirmation dialog -->
+    <string name="confirm_abort_task_title">Görev iptal edilsin mi?</string><!--Abort task?-->
+    <string name="confirm_abort_task_message">Görevi iptal et:</string><!--Abort task:-->
+    <string name="confirm_abort_task_confirm">Durdur</string><!--Abort-->
+    <string name="confirm_cancel">İptal Et</string><!--Cancel-->
+    <string name="confirm_image_desc">Onay iletişim kutusu</string><!--Confirmation dialog-->
+
+<!-- transfers tab strings -->
+    <string name="trans_loading">Aktarımlar okunuyor...</string><!--Reading transfers&#8230;-->
+    <string name="trans_upload">Karşıya Yükle</string><!--Upload-->
+    <string name="trans_download">İndir</string><!--Download-->
+    <string name="trans_retryin">yeniden dene</string><!--retry in-->
+    <string name="trans_failed">başarısız</string><!--failed-->
+    <string name="trans_suspended">askıya alındı</string><!--suspended-->
+    <string name="trans_active">etkin</string><!--active-->
+    <string name="trans_pending">bekliyor</string><!--pending-->
+    <string name="trans_projectbackoff">projeyi geri alma</string><!--project backoff-->
+    <string name="trans_header_name">Dosya:</string><!--File:-->
+    <string name="trans_control_retry">Aktarımları yeniden dene</string><!--Retry transfers-->
+    <string name="confirm_abort_trans_title">Aktarım iptal edilsin mi?</string><!--Abort transfer?-->
+    <string name="confirm_abort_trans_message">Dosyayı İptal Et:</string><!--Abort File:-->
+    <string name="confirm_abort_trans_confirm">Durdur</string><!--Abort-->
+
+<!-- notices tab strings -->
+    <string name="notices_loading">Bildirimler okunuyor...</string><!--Reading notices&#8230;-->
+
+<!-- eventlog tab strings -->
+    <string name="eventlog_loading">Günlük iletileri yükleniyor...</string><!--Loading log messages&#8230;-->
+<!-- Do not translate -->
+	<!--<string name="eventlog_client_header">Client Messages</string>-->
+<!-- Do not translate -->
+	<!--<string name="eventlog_gui_header">GUI Messages</string>-->
+    <string name="eventlog_copy_toast">Günlük panoya kopyalandı</string><!--Log copied to clipboard.-->
+<!-- Not translate HTC Power To Give, Android -->
+    <string name="eventlog_email_subject">Android\'de HTC Power To Give Olay Günlüğü:</string><!--Event Log for HTC Power To Give on Android:-->
+
+<!-- suspend reasons -->
+    <string name="suspend_unknown">Hesaplama askıya alındı.</string><!--Computation suspended.-->
+    <string name="suspend_batteries">Hesaplamaya devam etmek için aygıtınızı şarj cihazına bağlayın.</string><!--Connect your device to a charger to continue computing.-->
+    <string name="suspend_screen_on">Hesaplamaya devam etmek için ekranı kapatın.</string><!--Turn screen off to continue computing.-->
+    <string name="suspend_useractive">Kullanıcı etkin.</string><!--User is active.-->
+    <string name="suspend_tod">Hesaplama süresi çerçevesi dışında.</string><!--Out of computation time-/frame.-->
+<!-- Not translate HTC Power To Give -->
+    <string name="suspend_bm">HTC Power To Give aygıtınızı karşılaştırıyor…</string><!--HTC Power To Give is benchmarking your device&#8230;-->
+    <string name="suspend_disksize">Disk alanı bitti</string><!--Out of disk space.-->
+    <string name="suspend_cputhrottle">Zamanlanmış CPU kısıtlaması.</string><!--Scheduled CPU throttle.-->
+    <string name="suspend_noinput">Son kullanıcı etkinliği yok.</string><!--No recent user activity.-->
+    <string name="suspend_delay">Başlatma gecikmesi.</string><!--Initialization delay.-->
+    <string name="suspend_exclusiveapp">Özel bir uygulama çalışıyor.</string><!--An exclusive app is running.-->
+    <string name="suspend_cpu">Aygıtınız diğer uygulamalarla meşgul.</string><!--Your device is busy with other apps.-->
+<!-- Not translate HTC Power To Give -->
+    <string name="suspend_network_quota">HTC Power To Give ağ aktarım sınırına ulaştı.</string><!--HTC Power To Give reached network transfer limit.-->
+    <string name="suspend_os">Android tarafından durduruldu.</string><!--Stopped by Android.-->
+    <string name="suspend_wifi">WiFi\'ye bağlanmadı.</string><!--Not connected to WiFi.-->
+    <string name="suspend_battery_charging">Hesaplamayı sürdürmeden önce pilin şarj edilmesi gerekiyor.</string><!--Battery needs to charge before resuming computation.-->
+    <string name="suspend_battery_charging_long">Pil şarjı %1$d%% değerine ulaştığında (şu an için %2$d%%) hesaplama devam edecek</string><!--Computing will resume when battery charge reaches %1$d%% (currently %2$d%%)-->
+    <string name="suspend_battery_overheating">Pilin soğuması bekleniyor</string><!--Waiting for battery to cool down-->
+    <string name="suspend_user_req">Hesaplama sürdürülüyor…</string><!--Resuming computation&#8230;-->
+    <string name="suspend_network_user_req">manüel olarak.</string><!--manually.-->
+
+<!-- rpc reasons -->
+    <string name="rpcreason_userreq">Kullanıcı tarafından istendi</string><!--Requested by user-->
+    <string name="rpcreason_needwork">İşi almak için</string><!--To fetch work-->
+    <string name="rpcreason_resultsdue">Tamamlanmış görevleri rapor etmek için</string><!--To report completed tasks-->
+    <string name="rpcreason_trickleup">Yukarı çıkma iletisi göndermek için</string><!--To send trickle-/up message-->
+    <string name="rpcreason_acctmgrreq">Hesap yöneticisi tarafından istendi</string><!--Requested by account manager-->
+    <string name="rpcreason_init">Projeyi başlatma</string><!--Project initialization-->
+    <string name="rpcreason_projectreq">Proje tarafından istendi</string><!--Requested by project-->
+    <string name="rpcreason_unknown">Bilinmeyen neden</string><!--Unknown reason-->
+
+<!-- menu -->
+    <string name="menu_refresh">Yenile</string><!--Refresh-->
+    <string name="menu_emailto">E-posta Olarak Gönder</string><!--Send as Email-->
+    <string name="menu_copy">Panoya Kopyala</string><!--Copy to Clipboard-->
+    <string name="menu_eventlog">Etkinlik Günlüğü</string><!--Event Log-->
+    <string name="menu_exit">Çıkış</string><!--Exit-->
+    <string name="menu_run_mode_disable">Beklet</string><!--Suspend-->
+    <string name="menu_run_mode_enable">Sürdür</string><!--Resume-->
+    <string name="menu_about">Hakkında</string><!--About-->
+    <string name="menu_help">Yardım</string><!--Help-->
+
+<!-- about dialog -->
+    <string name="about_button">Geri Dön</string><!--Return-->
+    <string name="about_title">Hakkında</string><!--About-->
+<!-- Do not translate -->
+	<!--<string name="about_name">HTC Power To Give</string>-->
+    <string name="about_version">Sürüm</string><!--Version-->
+<!-- Not translate HTC Power To Give, BOINC -->
+    <string name="about_name_desc">HTC, HTC logosu ve HTC Power To Give, HTC Corporation\'ın ticari markalarıdır.\n\nHTC Power To Give, Ulusal Bilim Fonu\'dan fonlanan Kaliforniya Üniversitesi, Berkeley, ABD\'de geliştirilen açık kaynak yazılımı BOINC (Berkeley Ağ Hesaplaması Açık Altyapısı) ile oluşturuldu.</string><!--HTC, the HTC logo, and HTC Power To Give are trademarks of HTC Corporation.\n\nHTC Power To Give was built using BOINC (Berkeley Open Infrastructure for Network Computing), open source software developed at University of California, Berkeley, USA with funding from the National Science Foundation.-->
+    <string name="about_copyright">Telif Hakkı \u00A9 2014 HTC Corporation. Tüm Hakları Saklıdır.</string><!--Copyright \u00A9 2014 HTC Corporation. All Rights Reserved.-->
+    
+<!-- welcome -->
+    <string name="welcome_title">Hoş geldiniz</string><!--Welcome-->
+<!-- Not translate HTC Power To Give, Web Url -->
+    <string name="welcome_message">HTC Power To Give uygulamasına hoş geldiniz. Şu anda dünyanın en büyük dağıtılmış gönüllü hesaplama ağının parçasısınız.\n\nHTC Power To Give\'e katılarak, müthiş bir şey yapıyorsunuz.\n\nBu uygulama, yedek işlem gücünüzü tüm geleceğimizde derinden etkili olabilen bilim, çevre ve tıp araştırmaları dahil olmak üzere tüm dünyadaki projelerle paylaşmanızı sağlar.\n\nŞimdi tek yapmanız gereken desteklemek istediğiniz belirtmek, bunlara kaydolmak ve telefonunuz WiFi\'ye bağlanıp şarj edildiğinde büyük araştırma projelerinin küçük parçalarını almaya başlar, bunların üzerinde çalışır ve geri gönderir.\n\nHTC kanallarındaki en son haberleri takip ederek, en son haberleri günlük olarak öğrenirsiniz, HTC Power To Give platformunda bulunan yeni projeleri keşfedersiniz ve araştırmalardaki ortak gayretimiz olmadan mümkün olamayacak muhteşem gelişmeleri görürsünüz.\n\nLütfen ekleyin ve geleceğin parçası olun.\n\nDaha fazla bilgi için, lütfen şu adresi ziyaret edin: <a href="http://www.htc.com/ptg">www.htc.com/ptg/</a>.</string><!--Welcome to the HTC Power To Give app. You are now part of the world\'s largest distributed volunteer computing network.\n\nBy participating in HTC Power To Give you are doing something amazing.\n\nThis app allows you to contribute your spare processing power to projects all around the world, including scientific, environmental and medical research, which could have a profound effect on all of our futures.\n\nAll you need to do now is choose the projects you want to support, register with them, and -/ once your phone is connected to WiFi and being charged -/ it will start receiving small pieces of big research projects, works them out and sends them back.\n\nBy following the latest news on HTC\'s channels, you can keep up to date on the latest news, discover new projects available through the HTC Power To Give platform, and see the amazing developments in research that without our collective efforts wouldn\'t be possible.\n\nSo please, plug in and be a part of the future.\n\nFor more information, please visit <a href="http://www.htc.com/ptg">www.htc.com/ptg/</a>.-->
+    <string name="welcome_begin">BAŞLA</string><!--BEGIN-->
+    
+<!-- terms of use -->
+    <string name="terms_of_use_title">Kullanım Koşulları</string><!--Terms of Use-->
+    <string name="terms_of_use_agree">KABUL EDİYORUM</string><!--AGREE-->
+    <string name="terms_of_use_disagree">KABUL ETMİYORUM</string><!--DISAGREE-->
+    
+<!-- generic -->
+    <string name="generic_yes">EVET</string><!--YES-->
+    <string name="generic_no">HAYIR</string><!--NO-->
+
+</resources>

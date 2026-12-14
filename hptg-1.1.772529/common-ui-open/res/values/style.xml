@@ -1,0 +1,234 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+/*
+* Copyright (C) 2008 Google Inc.
+*
+* Licensed under the Apache License, Version 2.0 (the "License");
+* you may not use this file except in compliance with the License.
+* You may obtain a copy of the License at
+*
+*      http://www.apache.org/licenses/LICENSE-2.0
+*
+* Unless required by applicable law or agreed to in writing, software
+* distributed under the License is distributed on an "AS IS" BASIS,
+* WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+* See the License for the specific language governing permissions and
+* limitations under the License.
+*/
+-->
+
+<resources>
+    <style name="AlertDialog">
+        <!-- skinable attribute -->
+        <item name="android:fullDark">@drawable/common_dialogbox_full_dark</item>
+        <!-- skinable attribute -->
+        <item name="android:topDark">@drawable/common_dialogbox_top_dark</item>
+        <!-- skinable attribute -->
+        <item name="android:centerDark">@drawable/common_dialogbox_center_dark</item>
+        <!-- skinable attribute -->
+        <item name="android:bottomDark">@drawable/common_dialogbox_bottom_dark</item>
+        <!-- skinable attribute -->
+        <item name="android:fullBright">@drawable/common_dialogbox_full_bright</item>
+        <!-- skinable attribute -->
+        <item name="android:topBright">@drawable/common_dialogbox_top_bright</item>
+        <!-- skinable attribute -->
+        <item name="android:centerBright">@drawable/common_dialogbox_center_bright</item>
+        <!-- skinable attribute -->
+        <item name="android:bottomBright">@drawable/common_dialogbox_bottom_bright</item>
+        <!-- skinable attribute -->
+        <item name="android:bottomMedium">@drawable/common_dialogbox_bottom_medium</item>
+    </style>
+    <!-- Above for skin function purpose -->
+    
+    <style name="LableInfoStyle">
+        <item name="android:textSize">18dip</item>
+        <item name="android:textStyle">normal</item>
+        <item name="android:textColor">#FF000000</item>
+    </style>
+    
+<!-- htc_list_item e:Ferro --> 
+	<style name="ListItemDivider">
+        <item name="android:textColor">#ffaaaaaa</item>
+        <item name="android:textSize">14sp</item>
+        <item name="android:paddingLeft">10px</item>
+	</style>
+
+    <!-- title bar style -->
+    <!--  Global  -->
+    <style name="title_text_shadow_style">
+        <item name="android:shadowColor">#FF000000</item>
+        <item name="android:shadowDx">-1</item>
+        <item name="android:shadowDy">-1</item>
+        <item name="android:shadowRadius">1.0</item>
+    </style>
+  
+    <!-- used by title_title_badge_control.xml -->
+    <style name="title_title_badge_control_text_Secondary_white">
+        <item name="android:textColor">#FFFFFFFF</item>
+        <item name="android:textSize">14px</item>
+    </style>
+
+    <style name="title_title_badge_control_titleBarStyle">
+        <item name="android:layout_height">35px</item>
+        <item name="android:layout_width">fill_parent</item>
+        <item name="android:textSize">18sp</item>
+        <item name="android:textColor">#FFFFFFFF</item>
+        <item name="android:layout_gravity">center</item>
+        <item name="android:gravity">center</item>
+        <item name="android:singleLine">true</item>
+        <item name="android:layout_centerInParent">true</item>
+    </style>
+
+    <!-- Used by title_2lines_text_tile.xml -->
+    <style name="text_percent">
+	<item name="android:textSize">@dimen/info_primary_m</item>
+        <item name="android:textColor">#FFFFFFFF</item>
+        <item name="android:shadowColor">#FF000000</item>
+        <item name="android:shadowDx">1</item>
+        <item name="android:shadowDy">1</item>
+        <item name="android:shadowRadius">1.0</item>
+        <item name="android:gravity">center|right</item>
+    </style>
+
+    <!-- Used by title_search_inputfield_button.xml -->
+    <style name="readscreen_label_1">
+        <item name="android:layout_gravity">left|center_vertical</item>
+        <item name="android:gravity">left|center_vertical</item>
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:textColor">#ffffffff</item>
+        <item name="android:layout_height">wrap_content</item>
+    </style>
+
+    <style name="bottom_Bar_Label">
+        <item name="android:textColor">#ffffffff</item>
+        <item name="android:textSize">13px</item>
+    </style>
+
+    <style name="compose_hero_label">
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:gravity">left|center_vertical</item>
+        <item name="android:textColor">#ffffffff</item>
+        <item name="android:textSize">14px</item>
+        <item name="android:singleLine">true</item>
+        <item name="android:layout_marginLeft">10px</item>
+        <item name="android:layout_marginRight">10px</item>
+    </style> 
+   
+    <style name="panel_view_margin">
+        <item name="android:layout_marginLeft">10px</item>
+        <item name="android:layout_marginRight">10px</item>
+    </style>
+    <!-- end of title bar style-->
+
+	<!-- only for calendar and mail widget-->
+	<style name="item_shadow">
+		<item name="android:shadowColor">#80000000</item>
+		<item name="android:shadowDx">-1.1</item>
+		<item name="android:shadowDy">-1.1</item>
+		<item name="android:shadowRadius">1.2</item>
+	</style>
+	<!-- end -->
+
+    <style name="title2_text_shadow_style">
+        <item name="android:shadowColor">#FF000000</item>
+        <item name="android:shadowDx">0</item>
+        <item name="android:shadowDy">0</item>
+        <item name="android:shadowRadius">1.0</item>
+    </style>
+
+
+    <style name="DropDownList">
+        <item name="android:windowEnterAnimation">@anim/grow_fade_in</item>
+        <item name="android:windowExitAnimation">@anim/shrink_fade_out</item>
+    </style>
+    
+    <style name="ReorderListViewDragWindow">
+        <item name="@android:windowEnterAnimation">@anim/fade_in</item>
+    </style>
+
+        <style name="HtcWidget">
+         <item name="android:textAppearance">@android:style/TextAppearance</item>
+        </style>
+
+        <!-- Base style for animations.  This style specifies no animations. -->
+        <style name="HtcAnimation" />
+
+    <!-- A special animation value used internally for popup windows. -->
+        <style name="HtcAnimation.PopuBubblepWindow" />
+
+        <style name="HtcWidget.PopupBubbleWindow">
+         <item name="popupBubbleBackground">@drawable/common_popupmenu</item>
+         <item name="popupBubbleTriangle">@drawable/common_popupmenu_arrow</item>
+         <item name="popupBubbleLeftTriangle">@drawable/common_popupmenu_arrow_land</item>
+         <item name="popupBubbleAnimationStyle">@style/HtcAnimation.PopuBubblepWindow</item>
+        </style>
+
+
+        <style name="HtcWidget.ListPopupBubbleWindow">
+        <item name="android:dropDownSelector">@android:drawable/list_selector_background</item>
+        <item name="popupBubbleBackground">@drawable/common_popupmenu</item>
+        <item name="popupBubbleTriangle">@drawable/common_popupmenu_arrow</item>
+        <item name="popupBubbleLeftTriangle">@drawable/common_popupmenu_arrow_land</item>
+        <item name="popupBubbleAnimationStyle">@style/HtcAnimation.PopuBubblepWindow</item>
+        <item name="android:dropDownVerticalOffset">-10dip</item>
+        <item name="android:dropDownHorizontalOffset">0dip</item>
+        <item name="android:dropDownWidth">wrap_content</item>
+        </style>
+
+        <style name="HtcWidget.AbsListView">
+        <item name="android:scrollbars">vertical</item>
+        <item name="android:fadingEdge">vertical</item>
+        </style>
+        
+        <style name="HtcWidget.ListView" parent="HtcWidget.AbsListView">
+        <item name="android:listSelector">@android:drawable/list_selector_background</item>
+        <item name="android:cacheColorHint">?android:attr/colorBackgroundCacheHint</item>
+        <item name="android:divider">?android:attr/listDivider</item>
+        </style>
+        
+        <style name="HtcWidget.ExpandableListView" parent="HtcWidget.ListView">
+        <item name="android:groupIndicator">@drawable/expander_group</item>
+        <item name="android:indicatorLeft">?android:attr/expandableListPreferredItemIndicatorLeft</item>
+        <item name="android:indicatorRight">?android:attr/expandableListPreferredItemIndicatorRight</item>
+        <item name="android:childDivider">?android:attr/listDivider</item>       
+        </style>
+        <style name="HtcWidget.ExpandableListView.DropDown">
+           <item name="android:cacheColorHint">@null</item>
+           <item name="android:divider">?android:attr/listDivider</item>
+           <item name="android:listSelector">?android:attr/listChoiceBackgroundIndicator</item>
+        </style>
+        <style name="HtcWidget.ListView.DropDown">
+            <item name="android:cacheColorHint">@null</item>
+            <item name="android:divider">?android:attr/listDivider</item>
+            <item name="android:listSelector">?android:attr/listChoiceBackgroundIndicator</item>
+        </style>
+
+		<style name="PopupBubbleWindow">
+			<item name="android:windowEnterAnimation">@anim/popup_fade_in</item>
+			<item name="android:windowExitAnimation">@anim/popup_fade_out</item>
+		</style>
+
+
+    <!-- Dennis Hsueh+ for MF, 20120109 -->
+    <style name="MfDialogExit" parent="@android:style/Animation.Dialog">
+        <item name="android:windowEnterAnimation">@null</item>
+        <item name="android:windowExitAnimation">@anim/mf_window_exit</item>
+    </style>
+
+    <style name="MfDialogEnter" parent="@android:style/Animation.Dialog">
+        <item name="android:windowEnterAnimation">@anim/mf_window_enter</item>
+        <item name="android:windowExitAnimation">@null</item>
+    </style>
+
+    <style name="MfDialogNo" parent="@android:style/Animation.Dialog">
+        <item name="android:windowEnterAnimation">@null</item>
+        <item name="android:windowExitAnimation">@null</item>
+    </style>
+    
+    <!-- Dennis Hsueh- -->
+    <style name="ActionBar" parent="@android:style/Widget.DeviceDefault.ActionBar">
+<!-- the transparent mode can't work reason -->
+		<item name="android:background">@null</item>
+    </style>
+</resources>
