@@ -8,6 +8,9 @@ A local archive of **HTCDev** open-source releases (2010–2015), including Andr
 
 ---
 
+
+![htcdev Architecture](docs/architecture.svg)
+
 ## Repository Contents
 
 ### 1. Android Kernel & Platform Sources
