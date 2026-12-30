@@ -7,29 +7,7 @@ A local archive of **HTCDev** open-source releases (2010–2015), including Andr
 > **Large Files:** Files exceeding GitHub's 100 MiB limit are excluded via `.gitignore` and documented in [LARGE_FILES.md](LARGE_FILES.md).
 
 
-![htcdev-open-source-archive Architecture](docs/architecture.svg)
-
-<details>
-<summary>Technical Architecture &amp; Audit Flowchart (Mermaid)</summary>
-
-```mermaid
-flowchart TB
-    subgraph Entry["1. Entry & Interface (C/C++)"]
-        UI["zipfile.c, zipfile.c"]
-    end
-    subgraph Core["2. Audited Code Modules"]
-        Logic["filterlist_struct, filelist_struct, flist, zlist"]
-    end
-    subgraph Data["3. State, Assets & Integrations"]
-        Store["Local Runtime"]
-        Audit["[AUDIT] No CI/CD workflow (.github/workflows)"]
-    end
-    UI -->|"Invokes / Events"| Logic
-    Logic -->|"Reads / Writes"| Store
-    Logic -.->|"Audit Finding"| Audit
-```
-
-</details>
+![Folder map of htcdev-open-source-archive](docs/folder-map.svg)
 
 ---
 ## Repository Contents
