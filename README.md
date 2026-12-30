@@ -7,7 +7,7 @@ A local archive of **HTCDev** open-source releases (2010–2015), including Andr
 > **Large Files:** Files exceeding GitHub's 100 MiB limit are excluded via `.gitignore` and documented in [LARGE_FILES.md](LARGE_FILES.md).
 
 
-![htcdev Architecture](docs/architecture.svg)
+![htcdev-open-source-archive Architecture](docs/architecture.svg)
 
 <details>
 <summary>Technical Architecture &amp; Audit Flowchart (Mermaid)</summary>
